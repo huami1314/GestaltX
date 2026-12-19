@@ -251,6 +251,7 @@
 				vi,
 				ru,
 				fa,
+				ar,
 				ko,
 				es,
 				ja,

@@ -50,6 +50,7 @@ LOCALE_SCRIPTS = {
     "vi": "LATIN",
     "ru": "CYRILLIC",
     "fa": "ARABIC",
+    "ar": "ARABIC",
     "ko": "HANGUL",
 }
 ALL_LOCALE_SCRIPTS = {
@@ -60,6 +61,7 @@ ALL_LOCALE_SCRIPTS = {
     "vi": {"LATIN"},
     "ru": {"LATIN", "CYRILLIC"},
     "fa": {"LATIN", "ARABIC"},
+    "ar": {"LATIN", "ARABIC"},
     "ko": {"LATIN", "HANGUL"},
     "es": {"LATIN"},
     "ja": {"LATIN", "CJK", "HIRAGANA", "KATAKANA", "KATAKANA-HIRAGANA", "IDEOGRAPHIC"},

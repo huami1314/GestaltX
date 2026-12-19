@@ -15,6 +15,12 @@
             "value": "请输入通知铃声的完整文件名，包含扩展名。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل اسم ملف صوت الإشعار بالضبط، مع الامتداد."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36,7 +42,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "확장자를 포함한 알림 소리의 정확한 파일 이름을 입력하세요."
+            "value": "확장자를 포함한 알림음의 정확한 파일 이름을 입력하십시오."
           }
         },
         "ru": {
@@ -85,6 +91,12 @@
             "value": "同名文件已存在，请从列表中选择后替换。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوجد ملف بهذا الاسم بالفعل. اختره من القائمة لاستبداله."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -106,7 +118,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "같은 이름의 파일이 이미 있습니다. 목록에서 선택하여 교체하세요."
+            "value": "같은 이름의 파일이 이미 있습니다. 목록에서 선택하여 교체하십시오."
           }
         },
         "ru": {
@@ -153,6 +165,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "App 通知音库"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مكتبة أصوات التطبيق"
           }
         },
         "es": {
@@ -225,6 +243,12 @@
             "value": "列表中的音频不一定是当前通知音，可先试听，确认后再替换。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليست كل الأصوات المدرجة هي صوت الإشعار الحالي. استمع إلى الأصوات قبل استبدال أحدها."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -246,7 +270,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "목록의 모든 소리가 현재 알림 소리는 아닙니다. 먼저 들어 보고 확인한 후 교체하세요."
+            "value": "목록에 표시된 사운드 중에는 현재 알림음이 아닌 것도 있습니다. 교체하기 전에 미리 재생해 보십시오."
           }
         },
         "ru": {
@@ -293,6 +317,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已替换音频。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم استبدال الصوت."
           }
         },
         "es": {
@@ -365,6 +395,12 @@
             "value": "分享日志"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاركة السجل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -435,6 +471,12 @@
             "value": "未找到通知音"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد أصوات إشعارات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -456,7 +498,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "알림 소리를 찾을 수 없음"
+            "value": "알림음 없음"
           }
         },
         "ru": {
@@ -503,6 +545,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "试听当前音频"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تشغيل الصوت الحالي"
           }
         },
         "es": {
@@ -575,6 +623,12 @@
             "value": "选择音频"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار صوت"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -643,6 +697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "试听替换音频"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تشغيل البديل"
           }
         },
         "es": {
@@ -715,6 +775,12 @@
             "value": "已恢复原始音频。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت استعادة الصوت الأصلي."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -783,6 +849,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "部分目录无法读取，或已达到扫描上限。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت قراءة بعض المجلدات أو تم بلوغ حد الفحص."
           }
         },
         "es": {
@@ -855,6 +927,12 @@
             "value": "请选择短于 30 秒且小于 32 MB 的通知音频。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر صوت إشعار أقصر من 30 ثانية وأصغر من 32 ميغابايت."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -876,7 +954,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "30초 미만, 32MB 미만의 알림 오디오를 선택하세요."
+            "value": "30초 미만, 32MB 미만의 알림 오디오를 선택하십시오."
           }
         },
         "ru": {
@@ -923,6 +1001,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "不支持此音频格式。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صيغة الصوت هذه غير مدعومة."
           }
         },
         "es": {
@@ -995,6 +1079,12 @@
             "value": "此格式暂不支持转换，请导入格式、采样率及声道数相同的音频。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن تحويل هذه الصيغة. استورد صوتًا بالصيغة نفسها ومعدل العينات نفسه وعدد القنوات نفسه."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1016,7 +1106,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 형식은 변환할 수 없습니다. 형식, 샘플률, 채널 수가 같은 오디오를 가져오세요."
+            "value": "이 형식은 변환할 수 없습니다. 형식, 샘플률, 채널 수가 같은 오디오를 가져오십시오."
           }
         },
         "ru": {
@@ -1063,6 +1153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "该文件已被 App 更新，现有备份已保留。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استبدل التطبيق هذا الملف. وقد احتُفظ بالنسخة الاحتياطية الموجودة."
           }
         },
         "es": {
@@ -1135,6 +1231,12 @@
             "value": "原始备份无效或属于其他文件，已保持不变。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النسخة الاحتياطية الأصلية غير صالحة أو تخص ملفًا آخر. وقد بقيت دون تغيير."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1156,7 +1258,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "원본 백업이 유효하지 않거나 다른 파일의 백업입니다. 변경하지 않고 보관했습니다."
+            "value": "원본 백업이 유효하지 않거나 다른 파일의 백업입니다. 기존 백업은 변경되지 않았습니다."
           }
         },
         "ru": {
@@ -1203,6 +1305,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "保存当前启动图"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ صورة التشغيل الحالية"
           }
         },
         "es": {
@@ -1275,6 +1383,12 @@
             "value": "请在“设置”中允许 GestaltX 添加照片，然后重试。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسمح لـ GestaltX بإضافة الصور من الإعدادات، ثم حاول مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1296,7 +1410,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "설정에서 GestaltX의 사진 추가를 허용한 후 다시 시도하세요."
+            "value": "설정에서 GestaltX의 사진 추가 권한을 허용한 후 다시 시도하십시오."
           }
         },
         "ru": {
@@ -1343,6 +1457,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "启动图已保存到相册。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ صورة التشغيل في تطبيق الصور."
           }
         },
         "es": {
@@ -1415,6 +1535,12 @@
             "value": "应用启动图"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صور تشغيل التطبيقات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1483,6 +1609,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "暂无启动图"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد صور تشغيل"
           }
         },
         "es": {
@@ -1555,6 +1687,12 @@
             "value": "仅显示能读取启动图的 App。iOS 可能会重新生成这些图片。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُعرض فقط التطبيقات التي يمكن قراءة صور تشغيلها. وقد يحدّث iOS هذه الصور."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1623,6 +1761,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "选择照片"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار صورة"
           }
         },
         "es": {
@@ -1695,6 +1839,12 @@
             "value": "仅在 App 启动时短暂显示。应用前请先关闭目标 App。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُعرض لحظة فتح التطبيق. أغلق التطبيق المحدد قبل التطبيق."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1716,7 +1866,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "앱이 열릴 때 잠깐 표시됩니다. 적용 전에 선택한 앱을 닫으세요."
+            "value": "앱이 실행될 때 잠시 표시됩니다. 적용하기 전에 선택한 앱을 종료해야 합니다."
           }
         },
         "ru": {
@@ -1763,6 +1913,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "应用前会备份原始启动图。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستُنسخ صور التشغيل الأصلية احتياطيًا قبل التطبيق."
           }
         },
         "es": {
@@ -1835,6 +1991,12 @@
             "value": "仅还原由 GestaltX 修改的启动图。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لن تُستعاد إلا صور التشغيل التي غيّرها GestaltX."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1905,6 +2067,12 @@
             "value": "启动图已保存，请关闭并重新打开该 App 查看。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ صورة التشغيل. أغلق التطبيق وأعد فتحه لرؤيتها."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1926,7 +2094,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "시작 이미지를 저장했습니다. 앱을 닫았다가 다시 열어 확인하세요."
+            "value": "시작 이미지를 저장했습니다. 앱을 종료 후 다시 실행하여 확인하십시오."
           }
         },
         "ru": {
@@ -1975,6 +2143,12 @@
             "value": "已还原；iOS 重新生成的启动图保持不变。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت الاستعادة. وبقيت صور التشغيل التي حدّثها iOS دون تغيير."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1996,7 +2170,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "복원했습니다. iOS가 다시 생성한 시작 이미지는 유지했습니다."
+            "value": "복원되었습니다. iOS가 다시 생성한 시작 이미지는 변경하지 않고 그대로 유지되었습니다."
           }
         },
         "ru": {
@@ -2045,6 +2219,12 @@
             "value": "未找到启动图。请先打开该 App 一次，关闭后重新读取。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تُعثر على صور تشغيل. افتح التطبيق مرة واحدة، ثم أغلقه وأعد القراءة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2066,7 +2246,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "시작 이미지를 찾지 못했습니다. 앱을 한 번 열고 닫은 후 다시 읽으세요."
+            "value": "시작 이미지를 찾지 못했습니다. 앱을 실행했다가 종료한 후 이미지를 다시 읽으십시오."
           }
         },
         "ru": {
@@ -2113,6 +2293,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "该 App 已重新安装，无法还原之前保存的启动图。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُعيد تثبيت التطبيق، ولا يمكن استعادة صور التشغيل المحفوظة له."
           }
         },
         "es": {
@@ -2185,6 +2371,12 @@
             "value": "无法使用这张图片，请选择其他图片。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر استخدام هذه الصورة. اختر صورة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2206,7 +2398,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 이미지를 사용할 수 없습니다. 다른 이미지를 선택하세요."
+            "value": "이 이미지를 사용할 수 없습니다. 다른 이미지를 선택하십시오."
           }
         },
         "ru": {
@@ -2253,6 +2445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在导入…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ الاستيراد…"
           }
         },
         "es": {
@@ -2325,6 +2523,12 @@
             "value": "一次仅分享一个文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شارك ملفًا واحدًا في كل مرة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2346,7 +2550,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "한 번에 파일 하나만 공유하세요."
+            "value": "파일은 한 번에 하나씩만 공유할 수 있습니다."
           }
         },
         "ru": {
@@ -2395,6 +2599,12 @@
             "value": "请选择 MobileGestalt plist 或壁纸包。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر ملف MobileGestalt بصيغة plist أو حزمة خلفيات."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2416,7 +2626,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "MobileGestalt plist 또는 배경화면 팩을 선택하세요."
+            "value": "MobileGestalt plist 또는 배경화면 팩을 선택하십시오."
           }
         },
         "ru": {
@@ -2465,6 +2675,12 @@
             "value": "打开 GestaltX 以确认导入壁纸包。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح GestaltX لتأكيد استيراد حزمة الخلفيات."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2486,7 +2702,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "GestaltX를 열어 배경화면 팩 가져오기를 확인하세요."
+            "value": "배경화면 팩 가져오기를 확인하려면 GestaltX를 실행하십시오."
           }
         },
         "ru": {
@@ -2535,6 +2751,12 @@
             "value": "导入这个壁纸包？导入后将添加到“壁纸设置”。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد استيراد حزمة الخلفيات هذه؟ ستُضاف إلى إعدادات الخلفية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2556,7 +2778,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 배경화면 팩을 가져올까요? 배경화면 설정에 추가됩니다."
+            "value": "이 배경화면 팩을 가져오겠습니까? 배경화면 설정에 추가됩니다."
           }
         },
         "ru": {
@@ -2605,6 +2827,12 @@
             "value": "有分享的文件等待导入，请先保存或放弃当前更改。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هناك ملف مشترك في الانتظار. احفظ تغييراتك الحالية أو تجاهلها، ثم استورده."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2626,7 +2854,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "공유된 파일이 대기 중입니다. 현재 변경 사항을 저장하거나 취소한 후 가져오세요."
+            "value": "공유된 파일이 대기 중입니다. 현재 변경 사항을 저장하거나 취소한 후 가져올 수 있습니다."
           }
         },
         "ru": {
@@ -2675,6 +2903,12 @@
             "value": "导入 .tendies 或 .zip 壁纸包，也可通过分享发送到 GestaltX。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استورد حزمة خلفيات بصيغة .tendies أو .zip. ويمكنك أيضًا مشاركتها مع GestaltX."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2696,7 +2930,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": ".tendies 또는 .zip 배경화면 팩을 가져오거나 GestaltX로 공유하세요."
+            "value": ".tendies 또는 .zip 배경화면 팩을 가져오거나 GestaltX로 공유할 수 있습니다."
           }
         },
         "ru": {
@@ -2743,6 +2977,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已应用"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مطبَّق"
           }
         },
         "es": {
@@ -2815,6 +3055,12 @@
             "value": "个性化"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التخصيص"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2883,6 +3129,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "导入壁纸"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد خلفية"
           }
         },
         "es": {
@@ -2955,6 +3207,12 @@
             "value": "暂无壁纸"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد خلفيات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3023,6 +3281,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "仅移除此包添加的壁纸。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لن تُزال إلا الخلفيات التي أضافتها هذه الحزمة."
           }
         },
         "es": {
@@ -3095,6 +3359,12 @@
             "value": "打开壁纸图库"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح معرض الخلفيات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3165,6 +3435,12 @@
             "value": "删除这个壁纸包？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد إزالة حزمة الخلفيات هذه؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3186,7 +3462,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 배경화면 팩을 삭제할까요?"
+            "value": "이 배경화면 팩을 삭제하겠습니까?"
           }
         },
         "ru": {
@@ -3235,6 +3511,12 @@
             "value": "部分文件未能恢复，备份已保留。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت استعادة بعض الملفات. وقد احتُفظ بالنسخة الاحتياطية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3256,7 +3538,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "일부 파일을 복원하지 못했습니다. 백업은 보관됩니다."
+            "value": "일부 파일을 복원하지 못했습니다. 기존 백업은 그대로 유지됩니다."
           }
         },
         "ru": {
@@ -3303,6 +3585,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "系统设置"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعدادات النظام"
           }
         },
         "es": {
@@ -3375,6 +3663,12 @@
             "value": "未能打开应用，请手动打开。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر فتح التطبيق. افتحه يدويًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3396,7 +3690,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "앱을 열지 못했습니다. 직접 열어 주세요."
+            "value": "앱을 실행하지 못했습니다. 직접 실행하십시오."
           }
         },
         "ru": {
@@ -3443,6 +3737,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "压缩包包含不安全的路径或链接。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتوي الأرشيف على مسارات أو روابط غير آمنة."
           }
         },
         "es": {
@@ -3515,6 +3815,12 @@
             "value": "压缩包无效或超过大小限制。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأرشيف غير صالح أو يتجاوز حد الحجم."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3585,6 +3891,12 @@
             "value": "未能定位设备容器，请重新读取。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر العثور على حاوية الجهاز. أعد القراءة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3606,7 +3918,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기기 컨테이너를 찾지 못했습니다. 다시 읽어 주세요."
+            "value": "기기 컨테이너를 찾을 수 없습니다. 기기 데이터를 다시 읽으십시오."
           }
         },
         "ru": {
@@ -3655,6 +3967,12 @@
             "value": "文件已变化，请重新读取后再应用。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيّرت الملفات. أعد القراءة قبل التطبيق."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3676,7 +3994,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "파일이 변경되었습니다. 적용 전에 다시 읽어 주세요."
+            "value": "파일이 변경되었습니다. 적용하기 전에 파일을 다시 읽으십시오."
           }
         },
         "ru": {
@@ -3725,6 +4043,12 @@
             "value": "未能备份原始文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر إنشاء نسخة احتياطية للملفات الأصلية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3746,7 +4070,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "원본 파일을 백업하지 못했습니다."
+            "value": "원본 파일을 백업할 수 없습니다."
           }
         },
         "ru": {
@@ -3793,6 +4117,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "将添加新壁纸，保留现有壁纸。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يضيف هذا خلفيات جديدة دون استبدال خلفياتك الحالية."
           }
         },
         "es": {
@@ -3865,6 +4195,12 @@
             "value": "此包中没有兼容的壁纸。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا تحتوي هذه الحزمة على خلفيات متوافقة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -3933,6 +4269,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "壁纸已被其他方式修改，未执行移除。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غُيّرت هذه الخلفية من خارج GestaltX، ولم تُزل."
           }
         },
         "es": {
@@ -4005,6 +4347,12 @@
             "value": "壁纸已添加，请打开图库选择。若未出现，可重新启动 PosterBoard 或执行注销。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُضيفت الخلفية. افتح معرض الخلفيات لاختيارها. وإذا لم تظهر، فأعد تشغيل PosterBoard أو أعد تحميل الواجهة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4026,7 +4374,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "배경화면을 추가했습니다. 갤러리에서 선택하세요. 표시되지 않으면 PosterBoard를 다시 시작하거나 리스프링하세요."
+            "value": "추가된 배경화면을 배경화면 갤러리에서 선택하십시오. 만약 표시되지 않는다면 PosterBoard 다시 시작 또는 리스프링이 필요합니다."
           }
         },
         "ru": {
@@ -4073,6 +4421,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "壁纸设置"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعدادات الخلفية"
           }
         },
         "es": {
@@ -4140,6 +4494,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WAPI"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "WAPI"
@@ -4215,6 +4575,12 @@
             "value": "关闭 WAPI"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعطيل WAPI"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4285,6 +4651,12 @@
             "value": "关闭后可能改为显示 Wi-Fi（而非 WLAN），部分网络选项可能随之变化。重启后生效。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يؤدي التعطيل إلى إظهار «Wi-Fi» بدلًا من «WLAN». أعد التشغيل للتطبيق."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4306,7 +4678,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "비활성화하면 Wi-Fi로 표시되고 일부 네트워크 옵션이 변경될 수 있습니다. 적용하려면 기기를 재시동하세요."
+            "value": "비활성화하면 WLAN 대신 Wi-Fi 항목이 표시될 수 있습니다. 적용하려면 기기를 재시동하십시오."
           }
         },
         "ru": {
@@ -4353,6 +4725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "恢复原值"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة الأصل"
           }
         },
         "es": {
@@ -4425,6 +4803,12 @@
             "value": "特别鸣谢"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شكر خاص"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4493,6 +4877,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "支持"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مدعوم"
           }
         },
         "es": {
@@ -4565,6 +4955,12 @@
             "value": "不支持"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير مدعوم"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4633,6 +5029,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "欢迎"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبًا"
           }
         },
         "es": {
@@ -4705,6 +5107,12 @@
             "value": "欢迎使用 GestaltX"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبًا بك في GestaltX"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4773,6 +5181,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "MobileGestalt 编辑工具"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محرر MobileGestalt"
           }
         },
         "es": {
@@ -4845,6 +5259,12 @@
             "value": "免责说明"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إخلاء المسؤولية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -4913,6 +5333,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "我已了解，继续"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فهمت، متابعة"
           }
         },
         "es": {
@@ -4985,6 +5411,12 @@
             "value": "系统文件访问和功能可用性因系统版本、设备与签名而异。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يختلف الوصول إلى النظام والميزات المتاحة باختلاف إصدار النظام والجهاز والتوقيع."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5053,6 +5485,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "修改 MobileGestalt 可能导致系统不稳定、功能异常或无法开机，严重时可能需要恢复设备。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يؤدي تغيير MobileGestalt إلى عدم استقرار النظام أو فقدان ميزات أو تكرار إعادة التشغيل. وقد تستلزم استعادة الجهاز إعادته إلى إعدادات المصنع."
           }
         },
         "es": {
@@ -5125,6 +5563,12 @@
             "value": "修改前请备份设备，并导出一份原始 plist，请谨慎操作。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انسخ جهازك احتياطيًا قبل إجراء التغييرات، وصدّر نسخة من ملف plist الأصلي."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5193,6 +5637,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "功能标记无法增加设备缺少的硬件，部分更改需要重新启动设备才能生效。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن لأعلام القدرات إضافة عتاد غير موجود. وبعض التغييرات تتطلب إعادة تشغيل الجهاز."
           }
         },
         "es": {
@@ -5265,6 +5715,12 @@
             "value": "仅在你拥有或获授权管理的设备上使用，并自行承担所选修改带来的风险。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدم فقط أجهزة تملكها أو تُصرَّح لك إدارتها. وأنت مسؤول عن التغييرات التي تختار تطبيقها."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5335,6 +5791,12 @@
             "value": "本软件不提供任何担保，使用前请阅读随附的开源许可证。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُقدَّم هذا البرنامج دون أي ضمان. اقرأ الترخيص المرفق قبل الاستخدام."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5356,7 +5818,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 소프트웨어는 어떠한 보증도 없이 제공됩니다. 사용하기 전에 포함된 라이선스를 읽어보십시오."
+            "value": "이 소프트웨어는 어떠한 보증도 없이 제공됩니다. 사용하기 전에 포함된 라이선스를 읽어 보십시오."
           }
         },
         "ru": {
@@ -5403,6 +5865,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "GitHub 仓库"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستودع GitHub"
           }
         },
         "es": {
@@ -5475,6 +5943,12 @@
             "value": "鸣谢与许可"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشكر والتراخيص"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5543,6 +6017,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "许可证"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الترخيص"
           }
         },
         "es": {
@@ -5615,6 +6095,12 @@
             "value": "注销方法"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقنية إعادة تحميل الواجهة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5683,6 +6169,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "重新读取"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة القراءة"
           }
         },
         "es": {
@@ -5755,6 +6247,12 @@
             "value": "可能需要重新启动设备才能生效。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يلزم إعادة تشغيل الجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5823,6 +6321,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更改地区后需要重新启动设备。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد تشغيل الجهاز بعد تغيير المنطقة."
           }
         },
         "es": {
@@ -5895,6 +6399,12 @@
             "value": "部分更改需要重新启动设备。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعض التغييرات تتطلب إعادة تشغيل الجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -5963,6 +6473,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "需要重新启动设备。Apple 智能还取决于机型与地区。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلزم إعادة التشغيل. وتعتمد Apple Intelligence أيضًا على الجهاز والمنطقة."
           }
         },
         "es": {
@@ -6035,6 +6551,12 @@
             "value": "重新启动设备后再打开“设置”，仍需要 Apple Pencil 硬件支持。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد تشغيل الجهاز ثم افتح الإعدادات مجددًا. ولا يزال دعم عتاد Pencil مطلوبًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6103,6 +6625,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "先执行注销，若未生效则重新启动设备。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد تحميل الواجهة أولًا. وإن لم يظهر التغيير، فأعد تشغيل الجهاز."
           }
         },
         "es": {
@@ -6175,6 +6703,12 @@
             "value": "写入已验证。部分功能需要重新启动设备才能生效。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التحقق من الكتابة. وبعض الميزات تتطلب إعادة تشغيل الجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6243,6 +6777,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "机型"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطراز"
           }
         },
         "es": {
@@ -6315,6 +6855,12 @@
             "value": "状态"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحالة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6383,6 +6929,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已连接"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متصل"
           }
         },
         "es": {
@@ -6455,6 +7007,12 @@
             "value": "本地文件"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف محلي"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6523,6 +7081,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "未读取"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير محمَّل"
           }
         },
         "es": {
@@ -6595,6 +7159,12 @@
             "value": "正在读取…"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ القراءة…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6663,6 +7233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "读取 MobileGestalt"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قراءة MobileGestalt"
           }
         },
         "es": {
@@ -6735,6 +7311,12 @@
             "value": "导入 plist"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد plist"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6803,6 +7385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "操作"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإجراءات"
           }
         },
         "es": {
@@ -6875,6 +7463,12 @@
             "value": "应用更改"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تطبيق التغييرات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -6943,6 +7537,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "需要注销"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلزم إعادة تحميل الواجهة"
           }
         },
         "es": {
@@ -7015,6 +7615,12 @@
             "value": "日志"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السجل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7083,6 +7689,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "实验性设置，请在应用前备份。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعدادات تجريبية. انسخ احتياطيًا قبل التطبيق."
           }
         },
         "es": {
@@ -7155,6 +7767,12 @@
             "value": "暂无备份"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد نسخ احتياطية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7223,6 +7841,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "每次写入前会自动备份。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُنشأ نسخة احتياطية قبل كل كتابة."
           }
         },
         "es": {
@@ -7295,6 +7919,12 @@
             "value": "将通过 NeoSpring 尝试重新启动 SpringBoard。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيحاول هذا إعادة تشغيل SpringBoard باستخدام NeoSpring."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7365,6 +7995,12 @@
             "value": "GitHub 项目"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاريع GitHub"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7430,6 +8066,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GNU GPL v3"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "GNU GPL v3"
@@ -7505,6 +8147,12 @@
             "value": "日期"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التاريخ"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7573,6 +8221,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请输入 ISO 8601 日期，例如 2026-11-09T12:00:00Z。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل تاريخًا بصيغة ISO 8601، مثل 2026-11-09T12:00:00Z."
           }
         },
         "es": {
@@ -7645,6 +8299,12 @@
             "value": "工具"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأدوات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7713,6 +8373,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "备份"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النسخ الاحتياطية"
           }
         },
         "es": {
@@ -7785,6 +8451,12 @@
             "value": "关于"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حول"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7850,6 +8522,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "GestaltX"
@@ -7925,6 +8603,12 @@
             "value": "好"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موافق"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -7993,6 +8677,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "取消"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
           }
         },
         "es": {
@@ -8065,6 +8755,12 @@
             "value": "应用"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تطبيق"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8133,6 +8829,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "完成"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم"
           }
         },
         "es": {
@@ -8205,6 +8907,12 @@
             "value": "关闭"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إغلاق"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8273,6 +8981,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更多"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المزيد"
           }
         },
         "es": {
@@ -8345,6 +9059,12 @@
             "value": "就绪"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جاهز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8413,6 +9133,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "启用"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل"
           }
         },
         "es": {
@@ -8485,6 +9211,12 @@
             "value": "停用"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعطيل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8553,6 +9285,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "停用（恢复原值）"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعطيل (استعادة الأصل)"
           }
         },
         "es": {
@@ -8625,6 +9363,12 @@
             "value": "移除新增字段"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة الحقول المضافة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8693,6 +9437,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "停用会恢复已记录的原值。确认原本不存在的字段，才使用“移除新增字段”。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعيد التعطيل القيم الأصلية المسجلة. ولا تستخدم «إزالة الحقول المضافة» إلا للحقول التي تعرف أنها كانت غائبة في الأصل."
           }
         },
         "es": {
@@ -8765,6 +9515,12 @@
             "value": "无法读取原值记录，未修改系统文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت قراءة القيم الأصلية. ولم يُجرَ أي تغيير في النظام."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8786,7 +9542,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "보관된 원본 값을 읽어오는 데 실패했습니다. 안전을 위해 시스템 파일은 전혀 변경되지 않았습니다."
+            "value": "보관된 원본 값을 읽어오는 데 실패했습니다. 시스템 파일은 전혀 변경되지 않았습니다."
           }
         },
         "ru": {
@@ -8833,6 +9589,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "原值记录属于其他设备。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سجل القيم الأصلية يخص جهازًا آخر."
           }
         },
         "es": {
@@ -8905,6 +9667,12 @@
             "value": "无法保存并验证原值记录，未开始写入系统文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر حفظ القيم الأصلية والتحقق منها. ولم تبدأ أي كتابة في النظام."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -8973,6 +9741,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请先移除选中的新增字段，再应用更改。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يجب إزالة الحقول المضافة المحددة قبل التطبيق."
           }
         },
         "es": {
@@ -9045,6 +9819,12 @@
             "value": "不能更改系统 plist 中的设备身份字段。如需编辑这些字段，请打开本地文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن تغيير حقول هوية الجهاز في ملف plist الخاص بالنظام. افتح ملفًا محليًا لتعديل هذه الحقول."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9066,7 +9846,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "시스템 plist의 기기 식별 필드는 변경할 수 없습니다. 이 필드를 편집하려면 로컬 파일을 여세요."
+            "value": "시스템 plist의 기기 식별 필드는 변경할 수 없습니다. 이 필드를 편집하려면 로컬 파일을 여십시오."
           }
         },
         "ru": {
@@ -9113,6 +9893,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "保持当前值"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإبقاء على الحالي"
           }
         },
         "es": {
@@ -9185,6 +9971,12 @@
             "value": "显示"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العرض"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9255,6 +10047,12 @@
             "value": "设备"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجهاز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9320,6 +10118,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPad"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "iPad"
@@ -9395,6 +10199,12 @@
             "value": "智能"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الذكاء"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9463,6 +10273,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "高级"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متقدم"
           }
         },
         "es": {
@@ -9535,6 +10351,12 @@
             "value": "字符串"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نص"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9603,6 +10425,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "整数"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد صحيح"
           }
         },
         "es": {
@@ -9675,6 +10503,12 @@
             "value": "浮点数"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد عشري"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9743,6 +10577,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "布尔值"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قيمة منطقية"
           }
         },
         "es": {
@@ -9815,6 +10655,12 @@
             "value": "数据"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بيانات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -9883,6 +10729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "数组"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مصفوفة"
           }
         },
         "es": {
@@ -9955,6 +10807,12 @@
             "value": "字典"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قاموس"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10023,6 +10881,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "让设备更合你意。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اجعل جهازك كما تريد."
           }
         },
         "es": {
@@ -10095,6 +10959,12 @@
             "value": "功能设置"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القدرات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10163,6 +11033,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "选择你想调整的功能。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر ما تريد تغييره."
           }
         },
         "es": {
@@ -10235,6 +11111,12 @@
             "value": "连接设备或打开 plist，开始编辑。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصل بالجهاز أو افتح ملف plist لبدء التعديل."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10303,6 +11185,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "快捷操作"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إجراءات سريعة"
           }
         },
         "es": {
@@ -10375,6 +11263,12 @@
             "value": "先留一份备份，准备好后再刷新。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احتفظ بنسخة. وحدّثها عندما تكون جاهزًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10443,6 +11337,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "备份"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ احتياطي"
           }
         },
         "es": {
@@ -10515,6 +11415,12 @@
             "value": "导出 plist"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير plist"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10583,6 +11489,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "注销"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة تحميل الواجهة"
           }
         },
         "es": {
@@ -10655,6 +11567,12 @@
             "value": "更改已验证，准备好后可执行注销。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التحقق من التغييرات. أعد تحميل الواجهة عندما تكون جاهزًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10723,6 +11641,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "操作日志"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سجل الجلسة"
           }
         },
         "es": {
@@ -10795,6 +11719,12 @@
             "value": "打开 plist…"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح plist…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -10863,6 +11793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "连接设备"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاتصال بالجهاز"
           }
         },
         "es": {
@@ -10935,6 +11871,12 @@
             "value": "待应用更改"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التغييرات المعلّقة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11003,6 +11945,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已更改 %lld 个字段"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيّر %lld من الحقول"
           }
         },
         "es": {
@@ -11075,6 +12023,12 @@
             "value": "查看更改"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11143,6 +12097,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "本机模式"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "على الجهاز"
           }
         },
         "es": {
@@ -11215,6 +12175,12 @@
             "value": "本地文稿"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مستند محلي"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11283,6 +12249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "你的设备"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهازك"
           }
         },
         "es": {
@@ -11355,6 +12327,12 @@
             "value": "未连接"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير متصل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11423,6 +12401,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld 个字段"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld حقول"
           }
         },
         "es": {
@@ -11495,6 +12479,12 @@
             "value": "当前快照"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لقطة حية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11563,6 +12553,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "读取系统缓存，或编辑“文件”中的 plist。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح ذاكرة النظام المؤقتة، أو اعمل على ملف plist من تطبيق الملفات."
           }
         },
         "es": {
@@ -11635,6 +12631,12 @@
             "value": "正在连接…"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ الاتصال…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11703,6 +12705,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "连接"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال"
           }
         },
         "es": {
@@ -11775,6 +12783,12 @@
             "value": "打开文件"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح ملف"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11843,6 +12857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "刷新"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديث"
           }
         },
         "es": {
@@ -11915,6 +12935,12 @@
             "value": "系统缓存的访问取决于系统版本与签名。上游仅列明 iOS 27 可访问 SystemGroup；iOS 26 可编辑本地文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعتمد الوصول إلى ذاكرة النظام المؤقتة على النظام والتوقيع. وتذكر المصادر الأصلية إتاحة الوصول إلى SystemGroup في iOS 27؛ أما iOS 26 فيمكنه استخدام ملفات محلية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -11983,6 +13009,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "灵动岛布局"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخطيط الجزيرة الديناميكية"
           }
         },
         "es": {
@@ -12055,6 +13087,12 @@
             "value": "更改布局可能影响状态栏与键盘，请保留备份。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يؤثر تخطيط مختلف في شريط الحالة ولوحة المفاتيح. احتفظ بنسخة احتياطية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12123,6 +13161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "设备标识"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هوية الجهاز"
           }
         },
         "es": {
@@ -12195,6 +13239,12 @@
             "value": "更改机型名称"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير اسم الطراز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12263,6 +13313,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "机型名称"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسم الطراز"
           }
         },
         "es": {
@@ -12335,6 +13391,12 @@
             "value": "销售地区"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منطقة البيع"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12403,6 +13465,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "地区代码"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز المنطقة"
           }
         },
         "es": {
@@ -12475,6 +13543,12 @@
             "value": "通常只需修改地区代码，无需更改销售地区。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عادةً يكفي تغيير رمز المنطقة، ولا حاجة لتغيير منطقة البيع."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12543,6 +13617,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "* 之前修改过销售地区的用户，请先改回设备原本的销售地区并应用。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "* إن كنت قد غيّرت منطقة البيع سابقًا، فأعد منطقة البيع الأصلية لجهازك وطبّقها أولًا."
           }
         },
         "es": {
@@ -12615,6 +13695,12 @@
             "value": "更改销售地区后缀可能导致验机工具提示与出厂信息不匹配。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يؤدي تغيير لاحقة منطقة البيع إلى أن تبلغ أدوات التحقق عن عدم تطابق مع معلومات المصنع."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12683,6 +13769,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更改地区标记并不保证可用 Apple 智能或受地区限制的服务。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير علم المنطقة لا يضمن Apple Intelligence ولا الخدمات المقيّدة جغرافيًا."
           }
         },
         "es": {
@@ -12755,6 +13847,12 @@
             "value": "实验性"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجريبي"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12823,6 +13921,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "预设"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات الجاهزة"
           }
         },
         "es": {
@@ -12895,6 +13999,12 @@
             "value": "所选更改会先暂存，查看后再统一应用。功能标记无法增加设备缺少的硬件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُحفظ الاختيارات مؤقتًا حتى تراجعها وتطبقها. ولا تضيف أعلام القدرات عتادًا غير موجود."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -12963,6 +14073,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "这些系统版本尚未开放 iPadOS CacheData 转换。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحويل CacheData في iPadOS غير مفعّل في إصدارات النظام هذه."
           }
         },
         "es": {
@@ -13035,6 +14151,12 @@
             "value": "未接入未经验证的偏移补丁。你可以使用已有预设或查看具体字段。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُستثنى تصحيحات إزاحة البايت غير المتحقق منها. استخدم الإعدادات الجاهزة المدعومة أو افحص الحقول فردًا فردًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13103,6 +14225,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "查看更改"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة التغييرات"
           }
         },
         "es": {
@@ -13175,6 +14303,12 @@
             "value": "尚未打开文稿"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد مستند مفتوح"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13243,6 +14377,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在“工具”中连接设备或打开 plist，即可查看字段。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصل بالجهاز أو افتح ملف plist من الأدوات لتصفح حقوله."
           }
         },
         "es": {
@@ -13315,6 +14455,12 @@
             "value": "%lld 字节"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld بايت"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13383,6 +14529,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "这里是原始系统字段，保存前请核对键名与类型。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حقول النظام الخام. راجع المفتاح والنوع قبل الحفظ."
           }
         },
         "es": {
@@ -13455,6 +14607,12 @@
             "value": "搜索键名与值"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بحث في المفاتيح والقيم"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13523,6 +14681,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "添加字段"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة حقل"
           }
         },
         "es": {
@@ -13595,6 +14759,12 @@
             "value": "删除"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13665,6 +14835,12 @@
             "value": "删除这个字段？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد حذف هذا الحقل؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13686,7 +14862,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 필드를 삭제하시겠습니까?"
+            "value": "이 필드를 삭제하겠습니까?"
           }
         },
         "ru": {
@@ -13733,6 +14909,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "删除操作会先暂存，应用后才会修改设备文件。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحذف محفوظ مؤقتًا. ولن يتغير ملف الجهاز إلا بعد التطبيق."
           }
         },
         "es": {
@@ -13805,6 +14987,12 @@
             "value": "键名"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المفتاح"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -13873,6 +15061,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "字段键名"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مفتاح الحقل"
           }
         },
         "es": {
@@ -13945,6 +15139,12 @@
             "value": "值"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القيمة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14013,6 +15213,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "类型"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النوع"
           }
         },
         "es": {
@@ -14085,6 +15291,12 @@
             "value": "请输入包含 array 或 dict 标签的 XML plist 片段。嵌套的数据与数字类型会被保留。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدم جزءًا من plist بصيغة XML مع وسوم array أو dict. وتبقى البيانات المتداخلة والأنواع الرقمية كما هي."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14153,6 +15365,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "数据值使用 Base64 编码。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُشفَّر قيم البيانات بترميز Base64."
           }
         },
         "es": {
@@ -14225,6 +15443,12 @@
             "value": "编辑字段"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل الحقل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14293,6 +15517,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "暂存"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ مؤقت"
           }
         },
         "es": {
@@ -14365,6 +15595,12 @@
             "value": "写入本机"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكتابة إلى هذا الجهاز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14433,6 +15669,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "保存本地文稿"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ المستند المحلي"
           }
         },
         "es": {
@@ -14505,6 +15747,12 @@
             "value": "写入前会创建备份，写入后会回读并比较内容。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُنشأ نسخة احتياطية قبل الكتابة، ثم تُقرأ النتيجة وتُقارن."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14573,6 +15821,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "仅编辑 GestaltX 中打开的文件。请导出以保存副本，系统文件不会被修改。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعدّل هذا الملف المفتوح داخل GestaltX. صدّره لحفظ نسخة؛ فملف النظام لا يتغير."
           }
         },
         "es": {
@@ -14645,6 +15899,12 @@
             "value": "应用到设备"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تطبيق على الجهاز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14713,6 +15973,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "保存本地更改"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ التغييرات المحلية"
           }
         },
         "es": {
@@ -14785,6 +16051,12 @@
             "value": "放弃更改"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجاهل التغييرات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14855,6 +16127,12 @@
             "value": "应用这些更改？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد تطبيق هذه التغييرات؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -14876,7 +16154,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 변경 사항을 적용하시겠습니까?"
+            "value": "이 변경 사항을 적용하겠습니까?"
           }
         },
         "ru": {
@@ -14923,6 +16201,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "错误的系统值可能影响设备运行。应用会保留经过验证的备份，且不会自动执行注销。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد تؤثر قيم النظام غير الصحيحة في سلوك الجهاز. وستُحفظ نسخة احتياطية متحقق منها. ولن تُعاد الواجهة تلقائيًا."
           }
         },
         "es": {
@@ -14995,6 +16279,12 @@
             "value": "保存更改前会先备份当前本地文稿。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيُنسخ المستند المحلي الحالي احتياطيًا قبل حفظ تعديلاتك."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15063,6 +16353,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "更改前"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبل"
           }
         },
         "es": {
@@ -15135,6 +16431,12 @@
             "value": "更改后"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعد"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15203,6 +16505,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "不存在"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير موجود"
           }
         },
         "es": {
@@ -15275,6 +16583,12 @@
             "value": "创建备份"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء نسخة احتياطية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15343,6 +16657,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "本机备份与本次安装关联，导入文件的备份会单独保存。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبقى نسخ الجهاز مرتبطة بهذا التثبيت. أما الملفات المستوردة فتُحفظ منفصلة."
           }
         },
         "es": {
@@ -15415,6 +16735,12 @@
             "value": "多一份保障"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شبكة الأمان لديك"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15483,6 +16809,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "每次写入前会自动备份，你也可以随时手动备份。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تظهر النسخ الاحتياطية هنا قبل كل كتابة. ويمكنك إنشاء واحدة في أي وقت."
           }
         },
         "es": {
@@ -15555,6 +16887,12 @@
             "value": "本机备份"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخة الجهاز الاحتياطية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15623,6 +16961,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "本地文件备份"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخة الملف المحلي الاحتياطية"
           }
         },
         "es": {
@@ -15695,6 +17039,12 @@
             "value": "打开"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15763,6 +17113,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "导出"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصدير"
           }
         },
         "es": {
@@ -15835,6 +17191,12 @@
             "value": "恢复"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -15903,6 +17265,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "首次备份"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النسخة الاحتياطية الأولى"
           }
         },
         "es": {
@@ -15975,6 +17343,12 @@
             "value": "修改前原值快照"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لقطة القيم الأصلية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16043,6 +17417,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "还原"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تراجع"
           }
         },
         "es": {
@@ -16115,6 +17495,12 @@
             "value": "已还原原值。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت استعادة القيم الأصلية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16136,7 +17522,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "안전하게 원본 값으로 복원되었습니다."
+            "value": "원본 값으로 복원되었습니다."
           }
         },
         "ru": {
@@ -16185,6 +17571,12 @@
             "value": "恢复这个备份？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد استعادة هذه النسخة الاحتياطية؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16206,7 +17598,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 백업을 복원하시겠습니까?"
+            "value": "이 백업을 복원하겠습니까?"
           }
         },
         "ru": {
@@ -16253,6 +17645,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "会先备份当前文稿。本机恢复会在写入后进行验证。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُنسخ المستند الحالي احتياطيًا أولًا، ثم تُتحقق عمليات الاستعادة على الجهاز بعد الكتابة."
           }
         },
         "es": {
@@ -16325,6 +17723,12 @@
             "value": "删除这个备份？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد حذف هذه النسخة الاحتياطية؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16346,7 +17750,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 백업을 삭제하시겠습니까?"
+            "value": "이 백업을 삭제하겠습니까?"
           }
         },
         "ru": {
@@ -16393,6 +17797,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "本地备份将被永久删除，设备文件不会被修改。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحذف هذا النسخة المحلية نهائيًا، ولا يغيّر ملف الجهاز."
           }
         },
         "es": {
@@ -16465,6 +17875,12 @@
             "value": "暂无操作记录。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا نشاط بعد."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16533,6 +17949,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "清空"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح"
           }
         },
         "es": {
@@ -16605,6 +18027,12 @@
             "value": "立即注销？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد إعادة تحميل الواجهة الآن؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16626,7 +18054,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "지금 리스프링하시겠습니까?"
+            "value": "지금 리스프링하겠습니까?"
           }
         },
         "ru": {
@@ -16673,6 +18101,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "NeoSpring 将尝试重新启动 SpringBoard，请先保存其他应用中的工作。部分系统版本可能不适用。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيحاول NeoSpring إعادة تشغيل SpringBoard. احفظ عملك أولًا. وقد لا ينجح في كل إصدارات النظام."
           }
         },
         "es": {
@@ -16745,6 +18179,12 @@
             "value": "灵动岛、全天候显示与液态玻璃"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجزيرة الديناميكية وAlways-On وLiquid Glass"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16813,6 +18253,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "充电、按键与设备标识"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشحن والأزرار وهوية الجهاز"
           }
         },
         "es": {
@@ -16885,6 +18331,12 @@
             "value": "台前调度与应用兼容性"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stage Manager وتوافق التطبيقات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -16953,6 +18405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "地区与生成式模型功能"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المنطقة وقدرات النماذج التوليدية"
           }
         },
         "es": {
@@ -17025,6 +18483,12 @@
             "value": "内部功能与研究设置"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الميزات الداخلية وإعدادات البحث"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17093,6 +18557,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "灵动岛"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجزيرة الديناميكية"
           }
         },
         "es": {
@@ -17165,6 +18635,12 @@
             "value": "启用备用灵动岛功能标记。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل قدرة الجزيرة الديناميكية البديلة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17233,6 +18709,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "全天候显示"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاشة Always-On"
           }
         },
         "es": {
@@ -17305,6 +18787,12 @@
             "value": "显示效果取决于屏幕硬件，可能增加耗电与烧屏风险。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعتمد سلوك العرض على الشاشة. وقد يزيد استهلاك الطاقة وخطر الأثر الثابت."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17373,6 +18861,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "全天候显示色彩"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حيوية AOD"
           }
         },
         "es": {
@@ -17445,6 +18939,12 @@
             "value": "调整全天候显示的渲染功能标记。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ضبط قدرات عرض Always-On."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17513,6 +19013,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "液态玻璃低性能渲染"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض Liquid Glass منخفض الطاقة"
           }
         },
         "es": {
@@ -17585,6 +19091,12 @@
             "value": "在 iOS 26 及以后版本启用低性能渲染标记。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدام قدرة العرض منخفض الأداء في iOS 26 وما بعده."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17606,7 +19118,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "iOS 26 이상에서 저성능 렌더링 기능을 강제로 사용합니다."
+            "value": "iOS 26 이상에서 저전력 렌더링 기능을 강제로 사용합니다."
           }
         },
         "ru": {
@@ -17653,6 +19165,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "开关机提示音"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نغمة التشغيل والإيقاف"
           }
         },
         "es": {
@@ -17725,6 +19243,12 @@
             "value": "显示开关机提示音功能。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إتاحة قدرة صوت التشغيل والإيقاف."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17793,6 +19317,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "充电上限"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حد الشحن"
           }
         },
         "es": {
@@ -17865,6 +19395,12 @@
             "value": "显示充电上限设置，实际充电控制仍取决于硬件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار إعدادات حد الشحن. أما التحكم الفعلي في الشحن فيعتمد على العتاد."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -17933,6 +19469,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "轻点唤醒"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللمس للإيقاظ"
           }
         },
         "es": {
@@ -18005,6 +19547,12 @@
             "value": "在隐藏此功能的设备上显示轻点唤醒选项。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إتاحة اللمس للإيقاظ على الأجهزة التي تكون فيه مخفية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18073,6 +19621,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "相机控制"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زر التحكم بالكاميرا"
           }
         },
         "es": {
@@ -18145,6 +19699,12 @@
             "value": "显示相机控制设置，不会为设备增加实体按钮。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار إعدادات التحكم بالكاميرا. ولا يضيف زرًا فعليًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18213,6 +19773,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "操作按钮"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زر الإجراء"
           }
         },
         "es": {
@@ -18285,6 +19851,12 @@
             "value": "显示操作按钮设置页面。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار صفحة إعدادات زر الإجراء."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18350,6 +19922,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Pencil"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "Apple Pencil"
@@ -18425,6 +20003,12 @@
             "value": "显示 Apple Pencil 设置，仍需要硬件支持。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إتاحة إعدادات Apple Pencil. ولا يزال دعم العتاد مطلوبًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18493,6 +20077,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "台前调度"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stage Manager"
           }
         },
         "es": {
@@ -18565,6 +20155,12 @@
             "value": "显示台前调度功能，布局效果因设备而异。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إتاحة دعم Stage Manager. ويختلف سلوك التخطيط باختلاف الجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18633,6 +20229,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPad 应用兼容性"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توافق تطبيقات iPad"
           }
         },
         "es": {
@@ -18705,6 +20307,12 @@
             "value": "允许 iPhone 使用 iPad 应用兼容类型。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح بأنواع توافق تطبيقات iPad على iPhone."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18773,6 +20381,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple 智能功能标记"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قدرة Apple Intelligence"
           }
         },
         "es": {
@@ -18845,6 +20459,12 @@
             "value": "设置生成式模型功能标记，可用性仍取决于硬件、地区与 Apple 服务。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ضبط قدرة النماذج التوليدية. ويتوقف توفرها أيضًا على العتاد والمنطقة وخدمات Apple."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18913,6 +20533,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple 内部功能"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ميزات Apple الداخلية"
           }
         },
         "es": {
@@ -18985,6 +20611,12 @@
             "value": "显示内部菜单，部分系统服务的行为可能发生变化。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إتاحة القوائم الداخلية. وقد تتصرف بعض خدمات النظام بشكل مختلف."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19053,6 +20685,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "内部存储视图"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض التخزين الداخلي"
           }
         },
         "es": {
@@ -19125,6 +20763,12 @@
             "value": "显示内部存储分类，在 iPad 上属于实验性功能。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار فئات التخزين الداخلية. تجريبي على iPad."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19193,6 +20837,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "安全研究设备"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جهاز أبحاث الأمان"
           }
         },
         "es": {
@@ -19265,6 +20915,12 @@
             "value": "更改 SRD 功能标记，不会将设备变成 Apple 官方安全研究设备。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير علم قدرة SRD. ولا يحوّل هذا الجهاز إلى SRD من Apple."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19333,6 +20989,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "美国"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الولايات المتحدة"
           }
         },
         "es": {
@@ -19405,6 +21067,12 @@
             "value": "中国香港"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هونغ كونغ"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19473,6 +21141,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "日本"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليابان"
           }
         },
         "es": {
@@ -19545,6 +21219,12 @@
             "value": "中国大陆"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصين (البر الرئيسي)"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19613,6 +21293,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "中国台湾"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تايوان"
           }
         },
         "es": {
@@ -19685,6 +21371,12 @@
             "value": "英国"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المملكة المتحدة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19753,6 +21445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "连接设备或打开 plist。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصل بجهازك أو افتح ملف plist."
           }
         },
         "es": {
@@ -19825,6 +21523,12 @@
             "value": "正在检查设备访问权限…"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التحقق من الوصول إلى الجهاز…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -19893,6 +21597,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "设备已连接"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم الاتصال بالجهاز"
           }
         },
         "es": {
@@ -19965,6 +21675,12 @@
             "value": "无法访问设备"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوصول إلى الجهاز غير متاح"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20033,6 +21749,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已打开本地文件"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم فتح الملف المحلي"
           }
         },
         "es": {
@@ -20105,6 +21827,12 @@
             "value": "本机更改已验证"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التحقق من التغييرات على الجهاز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20173,6 +21901,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "本地更改已保存"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ التغييرات المحلية"
           }
         },
         "es": {
@@ -20245,6 +21979,12 @@
             "value": "本机更改已验证，可执行注销以刷新受支持的功能。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التحقق من التغييرات على الجهاز. أعد تحميل الواجهة لتحديث الميزات المدعومة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20313,6 +22053,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "本地更改已保存，请导出 plist 以保留副本。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ التغييرات المحلية. صدّر ملف plist للاحتفاظ بنسخة."
           }
         },
         "es": {
@@ -20385,6 +22131,12 @@
             "value": "备份已保存"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حفظ النسخة الاحتياطية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20453,6 +22205,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "备份已恢复并通过验证。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت استعادة النسخة الاحتياطية والتحقق منها."
           }
         },
         "es": {
@@ -20525,6 +22283,12 @@
             "value": "此备份已与设备一致，未作任何更改。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه النسخة الاحتياطية مطابقة للجهاز بالفعل، ولم تُجرَ تغييرات."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20593,6 +22357,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已将备份打开为本地文稿。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فُتحت النسخة الاحتياطية كمستند محلي."
           }
         },
         "es": {
@@ -20665,6 +22435,12 @@
             "value": "手动备份"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخة احتياطية يدوية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20733,6 +22509,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "编辑前备份"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبل التعديل"
           }
         },
         "es": {
@@ -20805,6 +22587,12 @@
             "value": "应用前备份"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبل التطبيق"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -20873,6 +22661,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "恢复前备份"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبل الاستعادة"
           }
         },
         "es": {
@@ -20945,6 +22739,12 @@
             "value": "请输入有效的整数。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل عددًا صحيحًا صالحًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21013,6 +22813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请输入有限的十进制数。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل عددًا عشريًا محدودًا."
           }
         },
         "es": {
@@ -21085,6 +22891,12 @@
             "value": "布尔值请输入 true 或 false。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدم true أو false لقيمة منطقية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21153,6 +22965,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请输入有效的 Base64 数据。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل بيانات Base64 صالحة."
           }
         },
         "es": {
@@ -21225,6 +23043,12 @@
             "value": "请输入有效的 XML plist 数组或字典片段。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل جزءًا من مصفوفة أو قاموس plist بصيغة XML."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21293,6 +23117,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请选择包含 CacheExtra 字典的 MobileGestalt plist。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر ملف MobileGestalt بصيغة plist يحتوي على قاموس CacheExtra."
           }
         },
         "es": {
@@ -21365,6 +23195,12 @@
             "value": "编辑后的文稿不是有效的属性列表。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المستند المعدّل ليس قائمة خصائص صالحة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21433,6 +23269,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "MobileGestalt 访问被拒绝，请检查系统版本与 App Group 签名。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رُفض الوصول إلى MobileGestalt. تحقق من إصدار النظام وتوقيع App Group."
           }
         },
         "es": {
@@ -21505,6 +23347,12 @@
             "value": "备份验证失败，未开始写入系统文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر التحقق من النسخة الاحتياطية، ولم تبدأ أي كتابة في النظام."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21573,6 +23421,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "此备份不属于当前设备，请将其作为本地文件打开。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه النسخة الاحتياطية لا تخص هذا الجهاز. افتحها كملف محلي بدلًا من ذلك."
           }
         },
         "es": {
@@ -21645,6 +23499,12 @@
             "value": "MobileGestalt 已在加载后发生变化，请刷新后再应用更改。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيّر MobileGestalt بعد تحميله. حدّث قبل تطبيق تعديلاتك."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21713,6 +23573,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "写入内容与回读结果不一致。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تطابق الكتابة ما قُرئ بعدها."
           }
         },
         "es": {
@@ -21785,6 +23651,12 @@
             "value": "无法恢复原始文件。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت استعادة الملف الأصلي."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21806,7 +23678,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "알 수 없는 오류로 인해 원본 파일을 복원할 수 없습니다."
+            "value": "원본 파일을 복원할 수 없습니다."
           }
         },
         "ru": {
@@ -21853,6 +23725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "写入验证与恢复均失败。请保留备份，恢复设备文件后再尝试。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل التحقق من الكتابة والاستعادة. احتفظ بالنسخة الاحتياطية واستعد ملف الجهاز قبل المحاولة مجددًا."
           }
         },
         "es": {
@@ -21925,6 +23803,12 @@
             "value": "写入失败，之前的文件已恢复并通过验证。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشلت الكتابة. وقد استُعيد الملف السابق وتم التحقق منه."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -21993,6 +23877,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "模拟器无法访问设备文件，你可以打开 plist 体验 GestaltX。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوصول إلى الجهاز غير متاح في المحاكي. افتح ملف plist لاستكشاف GestaltX."
           }
         },
         "es": {
@@ -22065,6 +23955,12 @@
             "value": "当前签名没有可用的 App Group，请启用对应能力后重新签名。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يملك التطبيق الموقّع App Group صالحًا للاستخدام. فعّل قدرة App Group فيه ووقّعه مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22133,6 +24029,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请选择小于 16 MB 的 plist。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر ملف plist أصغر من 16 ميغابايت."
           }
         },
         "es": {
@@ -22205,6 +24107,12 @@
             "value": "请输入字段键名。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل مفتاح الحقل."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22273,6 +24181,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请先加载文稿。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حمّل مستندًا أولًا."
           }
         },
         "es": {
@@ -22345,6 +24259,12 @@
             "value": "此键名已存在，请直接编辑已有字段。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا المفتاح موجود بالفعل. عدّل الحقل الموجود بدلًا من ذلك."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22413,6 +24333,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请先输入机型名称再应用。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل اسم طراز قبل التطبيق."
           }
         },
         "es": {
@@ -22485,6 +24411,12 @@
             "value": "多一点可能。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحة أكبر من الاحتمالات."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22553,6 +24485,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "huamidev 的更多项目"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشاريع أخرى من huamidev"
           }
         },
         "es": {
@@ -22625,6 +24563,12 @@
             "value": "支持系统"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنظمة التشغيل المدعومة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22693,6 +24637,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "语言"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللغات"
           }
         },
         "es": {
@@ -22765,6 +24715,12 @@
             "value": "兼容性"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التوافق"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22833,6 +24789,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "鸣谢"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشكر"
           }
         },
         "es": {
@@ -22905,6 +24867,12 @@
             "value": "worse_query 沙盒逃逸原语"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استغلال الخروج من وضع الحماية worse_query"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -22973,6 +24941,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "原始 WebKit 注销方法"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقنية إعادة تحميل الواجهة الأصلية عبر WebKit"
           }
         },
         "es": {
@@ -23045,6 +25019,12 @@
             "value": "注销方法的 Swift 实现"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنفيذ Swift لتقنية إعادة تحميل الواجهة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23113,6 +25093,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "NeoSpring 项目与注销研究"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مشروع NeoSpring وأبحاث إعادة تحميل الواجهة"
           }
         },
         "es": {
@@ -23185,6 +25171,12 @@
             "value": "采用 GPL 许可的注销适配实现"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخة معدّلة من تقنية إعادة التحميل برخصة GPL"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23253,6 +25245,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "MobileGestalt 键名研究"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أبحاث مفاتيح MobileGestalt"
           }
         },
         "es": {
@@ -23325,6 +25323,12 @@
             "value": "MobileGestalt 预设研究"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أبحاث الإعدادات الجاهزة لـ MobileGestalt"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23393,6 +25397,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "MobileGestalt 工作流参考"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرجع سير عمل MobileGestalt"
           }
         },
         "es": {
@@ -23465,6 +25475,12 @@
             "value": "开源许可"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مفتوح المصدر"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23533,6 +25549,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "第三方声明"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إشعارات الأطراف الثالثة"
           }
         },
         "es": {
@@ -23605,6 +25627,12 @@
             "value": "GestaltX 是独立软件，与 Apple 及鸣谢项目没有隶属关系。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX برنامج مستقل، وليس تابعًا لـ Apple ولا للمشاريع المذكورة في الشكر."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23670,6 +25698,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "worse_query"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "worse_query"
@@ -23745,6 +25779,12 @@
             "value": "可访问的路径及 MobileGestalt 预设因设备与系统版本而异。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تختلف المسارات المتاحة وإعدادات MobileGestalt الجاهزة باختلاف الجهاز وإصدار النظام."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23813,6 +25853,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "查看上游兼容性说明"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قراءة توافق المصدر الأصلي"
           }
         },
         "es": {
@@ -23885,6 +25931,12 @@
             "value": "MobileGestalt 访问"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوصول إلى MobileGestalt"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -23953,6 +26005,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iOS 27：通过本机实际探测访问权限。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 27: يُتحقق من الوصول على الجهاز."
           }
         },
         "es": {
@@ -24025,6 +26083,12 @@
             "value": "iOS 26：上游未声明支持 SystemGroup 访问，可编辑本地 plist。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 26: لا يؤكد المصدر الأصلي إتاحة الوصول إلى SystemGroup. وتعديل ملفات plist المحلية متاح."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24095,6 +26159,12 @@
             "value": "需要正确配置并签名 App Group。能够打开的文稿均可导出与备份。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلزم App Group مهيّأ بشكل صحيح. والتصدير والنسخ الاحتياطي متاحان لأي مستند يمكنك فتحه."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24160,6 +26230,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoSpring"
+          }
+        },
+        "ar": {
           "stringUnit": {
             "state": "translated",
             "value": "NeoSpring"
@@ -24235,6 +26311,12 @@
             "value": "NeoSpring 使用 WebKit 尝试刷新 SpringBoard，效果因系统版本而异。部分 MobileGestalt 更改仍可能需要手动重新启动设备。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحاول NeoSpring تحديث SpringBoard باستخدام WebKit، وتختلف فعاليته باختلاف إصدار النظام. وقد تظل بعض تغييرات MobileGestalt بحاجة إلى إعادة تشغيل يدوية للجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24303,6 +26385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法加载许可文本。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر تحميل نص الترخيص."
           }
         },
         "es": {
@@ -24375,6 +26463,12 @@
             "value": "注销未完成。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تكتمل إعادة تحميل الواجهة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24443,6 +26537,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在刷新 SpringBoard…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ تحديث SpringBoard…"
           }
         },
         "es": {
@@ -24515,6 +26615,12 @@
             "value": "当前系统版本可能不支持此方法。你可以关闭此页面，稍后手动重新启动设备。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد لا يدعم إصدار النظام هذا هذه التقنية. يمكنك إغلاق هذه الشاشة وتجربة إعادة تشغيل يدوية لاحقًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24583,6 +26689,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "设备可能会短暂返回锁定屏幕。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يعود جهازك إلى شاشة القفل لفترة وجيزة."
           }
         },
         "es": {
@@ -24655,6 +26767,12 @@
             "value": "缓存布局或数值与此预设不符。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخطيط الذاكرة المؤقتة أو قيمها لا يطابق هذا الإعداد الجاهز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24723,6 +26841,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "原值属于不同的缓存布局，需要匹配的备份才能恢复。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القيمة الأصلية تخص تخطيط ذاكرة مؤقتة آخر، ويلزم وجود نسخة احتياطية مطابقة لاستعادتها."
           }
         },
         "es": {
@@ -24795,6 +26919,12 @@
             "value": "此预设更改了无关的缓存字节。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يغيّر هذا الإعداد الجاهز بايتات غير ذات صلة في الذاكرة المؤقتة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -24863,6 +26993,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法解析此设备的 MobileGestalt 缓存布局。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر تحديد تخطيط ذاكرة MobileGestalt المؤقتة لهذا الجهاز."
           }
         },
         "es": {
@@ -24935,6 +27071,12 @@
             "value": "正在导入 plist…"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ استيراد plist…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25003,6 +27145,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请每次分享一个 MobileGestalt plist 文件。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شارك ملف MobileGestalt بصيغة plist واحدًا في كل مرة."
           }
         },
         "es": {
@@ -25075,6 +27223,12 @@
             "value": "请为 GestaltX 和分享扩展签入同一个 App Group 后重试。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وقّع GestaltX وامتداد المشاركة الخاص به بنفس App Group، ثم حاول مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25143,6 +27297,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法读取分享的 plist，请重新分享。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت قراءة ملف plist المشترك. شاركه مرة أخرى."
           }
         },
         "es": {
@@ -25215,6 +27375,12 @@
             "value": "有分享的 plist 等待导入，请先保存或放弃当前更改。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هناك ملف plist مشترك في الانتظار. احفظ تغييراتك الحالية أو تجاهلها، ثم استورده."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25283,6 +27449,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请先保存或放弃当前更改，再打开另一个 plist。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احفظ تغييراتك الحالية أو تجاهلها قبل فتح ملف plist آخر."
           }
         },
         "es": {
@@ -25355,6 +27527,12 @@
             "value": "导入"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25423,6 +27601,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "请打开 GestaltX 确认导入 plist。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح GestaltX لتأكيد استيراد ملف plist."
           }
         },
         "es": {
@@ -25495,6 +27679,12 @@
             "value": "无法核验本机身份，请先读取本机 MobileGestalt 后重新分享。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر التحقق من هوية هذا الجهاز. اقرأ MobileGestalt على هذا الجهاز ثم حاول المشاركة مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25516,7 +27706,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 기기의 식별 정보를 교차 검증할 수 없습니다. 이 기기에서 먼저 MobileGestalt를 성공적으로 읽어들인 다음 다시 공유를 시도해 보십시오."
+            "value": "이 기기의 식별 정보를 교차 검증할 수 없습니다. 이 기기에서 먼저 MobileGestalt를 성공적으로 읽어 들인 다음 다시 공유를 시도해 보십시오."
           }
         },
         "ru": {
@@ -25563,6 +27753,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "此 plist 的设备标识与本机不符，无法导入。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف plist هذا يخص جهازًا آخر ولا يمكن استيراده."
           }
         },
         "es": {
@@ -25635,6 +27831,12 @@
             "value": "此 plist 缺少足够的设备标识，无法确认属于本机。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يحتوي ملف plist هذا على معرّفات كافية للجهاز للتحقق من الملكية."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25703,6 +27905,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "附加选项"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خيارات إضافية"
           }
         },
         "es": {
@@ -25775,6 +27983,12 @@
             "value": "MG 控制"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحكم MG"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25843,6 +28057,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在工具中读取 MobileGestalt，或将本机 plist 分享到 GestaltX。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرأ MobileGestalt من الأدوات، أو شارك ملف plist الخاص بهذا الجهاز مع GestaltX."
           }
         },
         "es": {
@@ -25915,6 +28135,12 @@
             "value": "已核验此 plist 属于本机，是否导入？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم التحقق من ملف plist هذا لهذا الجهاز. أتريد استيراده؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -25983,6 +28209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法在本机验证此 plist 的设备凭证。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر التحقق من إثبات الجهاز في ملف plist هذا على هذا الجهاز."
           }
         },
         "es": {
@@ -26055,6 +28287,12 @@
             "value": "设备凭证暂时不可用。请解锁此设备后重试。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إثبات الجهاز غير متاح مؤقتًا. افتح قفل هذا الجهاز وحاول مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26076,7 +28314,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기기 증명을 일시적으로 사용할 수 없습니다. 이 기기의 잠금을 해제한 후 다시 시도하세요."
+            "value": "기기 증명을 일시적으로 사용할 수 없습니다. 이 기기의 잠금을 해제한 후 다시 시도하십시오."
           }
         },
         "ru": {
@@ -26123,6 +28361,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "此 plist 的系统缓存布局与本机不符，无法恢复。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم ملف plist هذا تخطيط ذاكرة مؤقتة آخر للنظام ولا يمكن استعادته."
           }
         },
         "es": {
@@ -26195,6 +28439,12 @@
             "value": "恢复导入的 plist"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة ملف plist المستورد"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26263,6 +28513,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "恢复前会备份当前设备文件，完成后请重启设备。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيُنسخ ملف الجهاز الحالي احتياطيًا قبل الاستعادة، ثم أعد تشغيل الجهاز بعدها."
           }
         },
         "es": {
@@ -26335,6 +28591,12 @@
             "value": "现在可将本机 plist 分享到 GestaltX，核验后导入、增删改键值并恢复。建议先从 GestaltX 导出一份带本机校验凭证的备份。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شارك ملف plist الخاص بهذا الجهاز مع GestaltX لتعديل مفاتيحه وقيمه أو لاستعادة نسخة احتياطية متحقق منها. صدّر نسخة من GestaltX أولًا للاحتفاظ بإثبات مرتبط بالجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26403,6 +28665,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "加拿大"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كندا"
           }
         },
         "es": {
@@ -26475,6 +28743,12 @@
             "value": "型号号码"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم الطراز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26543,6 +28817,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "修改型号号码后可能需要重启设备。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قد يلزم إعادة تشغيل الجهاز بعد تغيير رقم الطراز."
           }
         },
         "es": {
@@ -26615,6 +28895,12 @@
             "value": "以下号码仅适用于 iPhone Air、iPhone 18 Pro 和 iPhone 18 Pro Max。选择与硬件不符的号码，可能导致验机工具报告不匹配。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنطبق القيم المدرجة على iPhone Air وiPhone 18 Pro وiPhone 18 Pro Max فقط. واختيار رقم طراز لا يطابق عتادك قد يجعل أدوات التحقق تبلغ عن عدم تطابق."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26683,6 +28969,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A3260 — Air · 美国／加拿大"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3260 — Air · الولايات المتحدة / كندا"
           }
         },
         "es": {
@@ -26755,6 +29047,12 @@
             "value": "A3516 — Air · 日本"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3516 — Air · اليابان"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26823,6 +29121,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A3517 — Air · 其他地区"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3517 — Air · مناطق أخرى"
           }
         },
         "es": {
@@ -26895,6 +29199,12 @@
             "value": "A3518 — Air · 中国大陆"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3518 — Air · البر الرئيسي للصين"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -26963,6 +29273,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A3472 — 18 Pro · 美国"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3472 — 18 Pro · الولايات المتحدة"
           }
         },
         "es": {
@@ -27035,6 +29351,12 @@
             "value": "A3713 — 18 Pro · 加拿大／日本"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3713 — 18 Pro · كندا / اليابان"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27103,6 +29425,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A3714 — 18 Pro · 其他地区"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3714 — 18 Pro · مناطق أخرى"
           }
         },
         "es": {
@@ -27175,6 +29503,12 @@
             "value": "A3715 — 18 Pro · 中国大陆"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3715 — 18 Pro · البر الرئيسي للصين"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27243,6 +29577,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A3473 — 18 Pro Max · 美国"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3473 — 18 Pro Max · الولايات المتحدة"
           }
         },
         "es": {
@@ -27315,6 +29655,12 @@
             "value": "A3716 — 18 Pro Max · 加拿大／日本"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3716 — 18 Pro Max · كندا / اليابان"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27383,6 +29729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A3717 — 18 Pro Max · 其他地区"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3717 — 18 Pro Max · مناطق أخرى"
           }
         },
         "es": {
@@ -27455,6 +29807,12 @@
             "value": "A3718 — 18 Pro Max · 中国大陆"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A3718 — 18 Pro Max · البر الرئيسي للصين"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27523,6 +29881,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "artwork 字段不是字典，请先在 MG 控制中编辑此字段，再使用这些预设。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حقل artwork ليس قاموسًا. عدّله في تحكم MG قبل استخدام هذه الإعدادات الجاهزة."
           }
         },
         "es": {
@@ -27595,6 +29959,12 @@
             "value": "高亮度始终显示"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاشة Always-On عالية السطوع"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27663,6 +30033,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "允许“始终显示”达到更高亮度。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح لشاشة Always-On ببلوغ مستوى سطوع أعلى."
           }
         },
         "es": {
@@ -27735,6 +30111,12 @@
             "value": "始终显示翻页组件"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دفتر صور شاشة Always-On"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27803,6 +30185,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在锁屏上启用 AOD 翻页小组件。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل ودجات دفتر الصور الخاص بـ AOD على شاشة القفل."
           }
         },
         "es": {
@@ -27875,6 +30263,12 @@
             "value": "AOD 翻页数量"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد صور دفتر AOD"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -27943,6 +30337,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "设置允许的 AOD 翻页条目数量。实验性功能，可用范围因系统版本而异。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدّد عدد مدخلات دفتر AOD المسموح بها. تجريبي؛ ويختلف النطاق المقبول باختلاف الإصدار."
           }
         },
         "es": {
@@ -28015,6 +30415,12 @@
             "value": "关闭壁纸视差"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعطيل تحرك الخلفية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28083,6 +30489,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "停止壁纸随设备移动产生位移。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيقاف حركة الخلفية مع حركة الجهاز."
           }
         },
         "es": {
@@ -28155,6 +30567,12 @@
             "value": "HDR 照片显示"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض الصور بتقنية HDR"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28223,6 +30641,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "为照片启用真正的 HDR 渲染。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل عرض HDR الحقيقي للصور."
           }
         },
         "es": {
@@ -28295,6 +30719,12 @@
             "value": "脉宽调制 (PWM)"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تضمين عرض النبضة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28363,6 +30793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明支持 PWM 调光。实际调光行为取决于屏幕面板。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن دعم شاشة PWM. أما سلوك التعتيم الفعلي فيعتمد على الشاشة."
           }
         },
         "es": {
@@ -28435,6 +30871,12 @@
             "value": "DisplayPort 输出"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إخراج DisplayPort"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28503,6 +30945,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明支持 DisplayPort 输出，仍需要兼容硬件。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن دعم إخراج DisplayPort. ولا يزال العتاد المتوافق مطلوبًا."
           }
         },
         "es": {
@@ -28575,6 +31023,12 @@
             "value": "车祸检测 SOS"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOS للتصادم"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28643,6 +31097,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在“紧急 SOS”设置中显示车祸检测，仍需要硬件支持。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار كشف التصادم في إعدادات SOS للطوارئ. ولا يزال دعم العتاد مطلوبًا."
           }
         },
         "es": {
@@ -28715,6 +31175,12 @@
             "value": "音频混音"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مزج الصوت"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28783,6 +31249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "为支持的媒体启用音频混音能力。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل قدرة مزج الصوت للوسائط المدعومة."
           }
         },
         "es": {
@@ -28855,6 +31327,12 @@
             "value": "FaceTime 空间音频"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صوت FaceTime المكاني"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -28923,6 +31401,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "为 FaceTime 启用空间音频播放。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل تشغيل الصوت المكاني في FaceTime."
           }
         },
         "es": {
@@ -28995,6 +31479,12 @@
             "value": "内部设置包"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حزمة الإعدادات الداخلية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29063,6 +31553,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "显示 Apple 内部设置包。部分系统服务可能表现异常。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إتاحة حزمة الإعدادات الداخلية من Apple. وقد تتصرف بعض خدمات النظام بشكل مختلف."
           }
         },
         "es": {
@@ -29135,6 +31631,12 @@
             "value": "端侧 Siri"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siri على الجهاز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29203,6 +31705,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Siri 使用机型相关的能力类型。修改此类型可能影响 Apple 智能 Siri 界面。请选择保持当前值或还原已记录的原始值。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Siri نوع قدرة خاصًا بالجهاز. وقد يؤثر تغييره في واجهة Siri ضمن Apple Intelligence. أبقِ القيمة الحالية أو استعد الأصل المسجل."
           }
         },
         "es": {
@@ -29275,6 +31783,12 @@
             "value": "音频智能"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذكاء الصوت"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29343,6 +31857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明 iOS 27 音频智能能力。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن قدرة ذكاء الصوت في iOS 27."
           }
         },
         "es": {
@@ -29415,6 +31935,12 @@
             "value": "个人翻译"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المترجم الشخصي"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29483,6 +32009,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明个人翻译能力。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن قدرة المترجم الشخصي."
           }
         },
         "es": {
@@ -29555,6 +32087,12 @@
             "value": "照片消除"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنظيف الصور"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29623,6 +32161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明照片物体清除与修复功能。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن قدرة إعادة رسم الصور (تنظيف)."
           }
         },
         "es": {
@@ -29695,6 +32239,12 @@
             "value": "手写合成"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توليف الكتابة اليدوية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29763,6 +32313,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明手写合成模型能力。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن قدرة نموذج توليف الكتابة اليدوية."
           }
         },
         "es": {
@@ -29835,6 +32391,12 @@
             "value": "常听 Hey Siri"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hey Siri دائم الاستماع"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -29903,6 +32465,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "声明支持常听 Hey Siri。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعلان عن دعم Hey Siri دائم الاستماع."
           }
         },
         "es": {
@@ -29975,6 +32543,12 @@
             "value": "内部构建"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إصدار داخلي"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30043,6 +32617,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "修改系统全局的 InternalBuild 标记，并非仅调整存储信息。系统服务的行为可能发生变化。“还原”会恢复已记录的原始值。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يغيّر علم InternalBuild على مستوى النظام، لا معلومات التخزين فقط. وقد تتصرف خدمات النظام بشكل مختلف. ويعيد «تراجع» القيمة الأصلية المسجلة."
           }
         },
         "es": {
@@ -30115,6 +32695,12 @@
             "value": "启用内部构建？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد تفعيل الإصدار الداخلي؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30136,7 +32722,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "내부 빌드를 활성화할까요?"
+            "value": "내부 빌드를 활성화하겠습니까?"
           }
         },
         "ru": {
@@ -30183,6 +32769,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "这会暂存系统全局的 InternalBuild 标记变更。它可能影响存储页面以外的系统服务。你可以在应用前检查这项变更。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ هذا علم InternalBuild على مستوى النظام مؤقتًا، وقد يؤثر في خدمات نظام تتجاوز شاشة التخزين. ويمكنك مراجعة التغيير قبل تطبيقه."
           }
         },
         "es": {
@@ -30255,6 +32847,12 @@
             "value": "锁屏底部文字"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نص شاشة القفل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30323,6 +32921,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "在锁屏底部显示自定义文字。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف نصك الخاص أسفل شاشة القفل."
           }
         },
         "es": {
@@ -30395,6 +32999,12 @@
             "value": "系统默认"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتراضي النظام"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30463,6 +33073,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "空"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فارغ"
           }
         },
         "es": {
@@ -30535,6 +33151,12 @@
             "value": "当前值"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القيمة الحالية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30603,6 +33225,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法访问"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير متاح"
           }
         },
         "es": {
@@ -30675,6 +33303,12 @@
             "value": "输入锁屏文字"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نص شاشة القفل الخاص بك"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30745,6 +33379,12 @@
             "value": "写入前会保存原值，原本不存在的键会在还原时移除。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُحفظ القيم الأصلية قبل الكتابة. ويزيل «تراجع» المفاتيح التي كانت غائبة في الأصل."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30766,7 +33406,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "쓰기 전에 원래 값을 저장합니다. 원래 없던 키는 복원 시 제거됩니다."
+            "value": "쓰기 전에 원래 값을 저장합니다. 되돌리기를 실행하면 원래 없던 키는 제거됩니다."
           }
         },
         "ru": {
@@ -30813,6 +33453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "写入前会备份相关设置文件，之后可逐项还原。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستُنسخ ملفات الإعدادات المتأثرة احتياطيًا قبل الكتابة، ويمكنك استعادة كل خيار بعدها."
           }
         },
         "es": {
@@ -30885,6 +33531,12 @@
             "value": "系统设置文件不是有效的字典，已停止操作。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف إعدادات النظام ليس قاموسًا صالحًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30906,7 +33558,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "시스템 설정 파일이 유효한 사전 형식이 아닙니다. 작업을 중단했습니다."
+            "value": "시스템 설정 파일이 유효한 딕셔너리 형식이 아닙니다."
           }
         },
         "ru": {
@@ -30955,6 +33607,12 @@
             "value": "系统设置已发生变化，请重新读取后再应用。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيّرت إعدادات النظام. أعد قراءتها قبل التطبيق."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -30976,7 +33634,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "시스템 설정이 변경되었습니다. 적용하기 전에 다시 읽어 주세요."
+            "value": "시스템 설정이 변경되었습니다. 변경 사항을 적용하기 전에 최신 데이터를 다시 읽어 오십시오."
           }
         },
         "ru": {
@@ -31025,6 +33683,12 @@
             "value": "请输入单行文字，最多 256 个字符。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدم سطرًا واحدًا لا يزيد على 256 حرفًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31046,7 +33710,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "최대 256자의 한 줄 문구를 입력하세요."
+            "value": "줄바꿈 없는 최대 256자의 문구를 입력하십시오."
           }
         },
         "ru": {
@@ -31093,6 +33757,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法验证设置备份，未应用任何更改。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر التحقق من النسخة الاحتياطية للإعدادات، ولم تُطبَّق أي تغييرات."
           }
         },
         "es": {
@@ -31165,6 +33835,12 @@
             "value": "写入后无法验证系统设置。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر التحقق من إعدادات النظام بعد الكتابة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31186,7 +33862,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "쓰기 후 시스템 설정을 확인할 수 없습니다."
+            "value": "쓰기 작업 후 시스템 설정을 검증할 수 없습니다."
           }
         },
         "ru": {
@@ -31235,6 +33911,12 @@
             "value": "部分设置未能自动恢复，请重新读取并使用“还原”。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت استعادة بعض الإعدادات تلقائيًا. أعد قراءتها واستخدم «تراجع»."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31256,7 +33938,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "일부 설정을 자동으로 복원하지 못했습니다. 다시 읽은 후 복원을 사용하세요."
+            "value": "일부 설정을 자동으로 복원하지 못했습니다. 다시 읽어 들인 후 '되돌리기'를 사용하십시오."
           }
         },
         "ru": {
@@ -31303,6 +33985,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "当前设备无法访问这些系统设置。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن الوصول إلى إعدادات النظام هذه على هذا الجهاز."
           }
         },
         "es": {
@@ -31375,6 +34063,12 @@
             "value": "锁屏文字已更新。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تحديث نص شاشة القفل."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31443,6 +34137,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "采集"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الالتقاط"
           }
         },
         "es": {
@@ -31515,6 +34215,12 @@
             "value": "配对"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاقتران"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31583,6 +34289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "配对码"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز الاقتران"
           }
         },
         "es": {
@@ -31655,6 +34367,12 @@
             "value": "配对失败。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل الاقتران."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31723,6 +34441,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "开始配对"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدء الاقتران"
           }
         },
         "es": {
@@ -31795,6 +34519,12 @@
             "value": "解除配对"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسيان الاقتران"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -31816,7 +34546,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "페어링 삭제"
+            "value": "페어링 해제"
           }
         },
         "ru": {
@@ -31863,6 +34593,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "开始采集"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بدء الالتقاط"
           }
         },
         "es": {
@@ -31935,6 +34671,12 @@
             "value": "停止采集"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيقاف الالتقاط"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32003,6 +34745,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "采集已停止。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إيقاف الالتقاط."
           }
         },
         "es": {
@@ -32075,6 +34823,12 @@
             "value": "正在采集…"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ الالتقاط…"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32143,6 +34897,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已采集"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملتقَط"
           }
         },
         "es": {
@@ -32215,6 +34975,12 @@
             "value": "已采集的通知音"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أصوات الإشعارات الملتقطة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32283,6 +35049,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "文件"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الملف"
           }
         },
         "es": {
@@ -32355,6 +35127,12 @@
             "value": "来源"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المصدر"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32423,6 +35201,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "系统默认（不可替换）"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتراضي النظام (غير قابل للاستبدال)"
           }
         },
         "es": {
@@ -32495,6 +35279,12 @@
             "value": "在设备上输入这串配对码即可完成配对。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل هذا الرمز على الجهاز لتأكيد الاقتران."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32516,7 +35306,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기기에 이 코드를 입력해 페어링을 확인하세요."
+            "value": "기기에 이 코드를 입력하여 페어링을 승인하십시오."
           }
         },
         "ru": {
@@ -32563,6 +35353,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "已有配对或采集正在进行。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هناك عملية اقتران أو التقاط أخرى قيد التشغيل."
           }
         },
         "es": {
@@ -32635,6 +35431,12 @@
             "value": "此版本未启用设备控制台。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وحدة تحكم الجهاز غير متاحة في هذا الإصدار."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32703,6 +35505,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "需要构建并启用 GXDeviceConsole 库后才能配对和采集。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابنِ مكتبة GXDeviceConsole وفعّلها لاستخدام الاقتران والالتقاط."
           }
         },
         "es": {
@@ -32775,6 +35583,12 @@
             "value": "在“设置 › 隐私与安全性 › 开发者模式 › 与广播的主机配对”中配对一次。具体路径因 iOS 版本而异。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرن هذا الجهاز مرة واحدة من الإعدادات › الخصوصية والأمان › وضع المطوّر › الاقتران بمضيف البث. وقد يختلف المسار الدقيق باختلاف إصدار iOS."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32796,7 +35610,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "‘설정 › 개인정보 보호 및 보안 › 개발자 모드 › 브로드캐스트 호스트와 페어링’에서 한 번 페어링하세요. 정확한 경로는 iOS 버전에 따라 다를 수 있습니다."
+            "value": "'설정 › 개인정보 보호 및 보안 › 개발자 모드 › 브로드캐스트 호스트와 페어링'에서 기기를 최초 1회 페어링하십시오. 정확한 메뉴 경로는 iOS 버전에 따라 다를 수 있습니다."
           }
         },
         "ru": {
@@ -32845,6 +35659,12 @@
             "value": "先打开回路 VPN（如 LocalDevVPN），再开始采集，然后在目标 App 里触发一条通知。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ شبكة VPN ارتدادية (مثل LocalDevVPN)، ثم ابدأ الالتقاط وأطلق إشعارًا في التطبيق المستهدف."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32866,7 +35686,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "먼저 루프백 VPN(예: LocalDevVPN)을 켠 뒤 캡처를 시작하고 대상 앱에서 알림을 발생시키세요."
+            "value": "루프백 VPN(예: LocalDevVPN)을 먼저 켠 뒤 캡처를 시작하고 대상 앱에서 알림을 발생시키십시오."
           }
         },
         "ru": {
@@ -32915,6 +35735,12 @@
             "value": "这些文件名来自通知采集。添加同名音频即可覆盖。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التُقطت أسماء الملفات هذه من الإشعارات. أضف صوتًا بالاسم نفسه لتجاوزها."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32936,7 +35762,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 파일 이름은 알림에서 캡처되었습니다. 같은 이름의 오디오를 추가하면 대체됩니다."
+            "value": "알림에서 캡처된 파일 이름입니다. 같은 이름의 오디오 파일을 추가하면 기존 알림음을 덮어씁니다."
           }
         },
         "ru": {
@@ -32985,6 +35811,12 @@
             "value": "会在该 App 的 Library/Sounds 写入同名音频，系统会优先使用它，而不是包内音频。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيُكتب صوت بالاسم نفسه في Library/Sounds الخاص بهذا التطبيق ليستخدمه النظام بدلًا من الصوت المضمّن."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33006,7 +35838,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 앱의 Library/Sounds에 같은 이름의 오디오를 기록해 시스템이 번들 사운드 대신 그것을 사용하도록 합니다."
+            "value": "이 앱의 Library/Sounds 경로에 같은 이름의 오디오 파일을 저장하여 시스템이 기본 내장 사운드 대신 해당 오디오를 재생하도록 합니다."
           }
         },
         "ru": {
@@ -33055,6 +35887,12 @@
             "value": "还原原始音频"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة الصوت الأصلي"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33076,7 +35914,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "원래 오디오 복원"
+            "value": "원본 오디오 복원"
           }
         },
         "ru": {
@@ -33123,6 +35961,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "还原音频"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة الصوت"
           }
         },
         "es": {
@@ -33195,6 +36039,12 @@
             "value": "回路 VPN"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شبكة VPN ارتدادية"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33263,6 +36113,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "打开 LocalDevVPN"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح LocalDevVPN"
           }
         },
         "es": {
@@ -33335,6 +36191,12 @@
             "value": "尚未检测"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُتحقق"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33356,7 +36218,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "확인 안 함"
+            "value": "미확인"
           }
         },
         "ru": {
@@ -33403,6 +36265,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在检测…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التحقق…"
           }
         },
         "es": {
@@ -33475,6 +36343,12 @@
             "value": "不可达"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن الوصول"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33496,7 +36370,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "연결할 수 없음"
+            "value": "연결 불가"
           }
         },
         "ru": {
@@ -33545,6 +36419,12 @@
             "value": "回路 VPN 不可达。请打开 LocalDevVPN，等它连接成功后重试。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن الوصول إلى شبكة VPN الارتدادية. افتح LocalDevVPN وانتظر حتى تتصل، ثم حاول مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33566,7 +36446,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "루프백 VPN에 연결할 수 없습니다. LocalDevVPN을 열고 연결될 때까지 기다린 후 다시 시도하세요."
+            "value": "루프백 VPN에 연결할 수 없습니다. LocalDevVPN을 실행하고 연결될 때까지 기다린 후 다시 시도하십시오."
           }
         },
         "ru": {
@@ -33615,6 +36495,12 @@
             "value": "配对文件不见了，请重新配对这个 iPhone 再开始采集。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملف الاقتران المحفوظ مفقود. اقرن هذا iPhone مرة أخرى قبل الالتقاط."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33636,7 +36522,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "저장된 페어링 파일이 없습니다. 캡처하기 전에 이 iPhone을 다시 페어링하세요."
+            "value": "저장된 페어링 파일이 없습니다. 캡처하기 전에 이 iPhone을 다시 페어링하십시오."
           }
         },
         "ru": {
@@ -33683,6 +36569,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "设备配对"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقتران الجهاز"
           }
         },
         "es": {
@@ -33755,6 +36647,12 @@
             "value": "配对与设备连接"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاقتران والاتصال بالجهاز"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33825,6 +36723,12 @@
             "value": "应用音频库"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مكتبة أصوات التطبيقات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33846,7 +36750,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "App 오디오 라이브러리"
+            "value": "앱 오디오 라이브러리"
           }
         },
         "ru": {
@@ -33895,6 +36799,12 @@
             "value": "这里列出包含通知音或音频文件的 App"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التطبيقات التي لديها أصوات إشعارات أو ملفات صوت بالفعل"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -33916,7 +36826,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "알림음 또는 오디오 파일이 있는 App"
+            "value": "알림음 또는 오디오 파일이 있는 앱"
           }
         },
         "ru": {
@@ -33963,6 +36873,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "采集通知音"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقاط أصوات الإشعارات"
           }
         },
         "es": {
@@ -34035,6 +36951,12 @@
             "value": "正在配对，请到「工具 → 设备配对」里完成。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاقتران قيد التنفيذ. أكمله من الأدوات → اقتران الجهاز."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34056,7 +36978,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "페어링이 진행 중입니다. 도구 → 기기 페어링에서 완료하세요."
+            "value": "페어링이 진행 중입니다. 도구 → 기기 페어링에서 완료하십시오."
           }
         },
         "ru": {
@@ -34103,6 +37025,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "去设备配对"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح اقتران الجهاز"
           }
         },
         "es": {
@@ -34175,6 +37103,12 @@
             "value": "已有音频"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصوت الموجود"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34245,6 +37179,12 @@
             "value": "已采集的 App"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التطبيقات الملتقطة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34266,7 +37206,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "캡처한 App"
+            "value": "캡처한 앱"
           }
         },
         "ru": {
@@ -34313,6 +37253,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "删除采集记录"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الالتقاط"
           }
         },
         "es": {
@@ -34385,6 +37331,12 @@
             "value": "找不到这个音频的原始备份，App 可能在编辑后替换了它。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُعثر على أصل محفوظ لهذا الصوت. وقد يكون التطبيق قد استبدله بعد آخر تعديل."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34406,7 +37358,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 사운드의 원본 백업을 찾을 수 없습니다. 마지막 편집 후 App이 파일을 교체했을 수 있습니다."
+            "value": "이 사운드의 저장된 원본을 찾을 수 없습니다. 마지막 편집 후 앱이 파일을 교체했을 수 있습니다."
           }
         },
         "ru": {
@@ -34455,6 +37407,12 @@
             "value": "采集前先配对一次。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرن مرة واحدة قبل الالتقاط."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34476,7 +37434,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "캡처하기 전에 한 번 페어링하세요."
+            "value": "캡처하기 전에 먼저 페어링하십시오."
           }
         },
         "ru": {
@@ -34523,6 +37481,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "GestaltX 配对"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقتران GestaltX"
           }
         },
         "es": {
@@ -34595,6 +37559,12 @@
             "value": "GestaltX 正在广播"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البث باسم GestaltX"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34663,6 +37633,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "隐私与安全性 → 开发者模式"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخصوصية والأمان → وضع المطوّر"
           }
         },
         "es": {
@@ -34735,6 +37711,12 @@
             "value": "前往设置"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح الإعدادات"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34805,6 +37787,12 @@
             "value": "这台 iPhone 只需配对一次"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرن هذا iPhone مرة واحدة"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34826,7 +37814,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 iPhone을 한 번 페어링"
+            "value": "이 iPhone 최초 1회 페어링"
           }
         },
         "ru": {
@@ -34875,6 +37863,12 @@
             "value": "点按“与 GestaltX 配对”"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اضغط «الاقتران بـ GestaltX»"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34896,7 +37890,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "GestaltX와 페어링을 탭하세요"
+            "value": "'GestaltX와 페어링'을 탭하십시오"
           }
         },
         "ru": {
@@ -34945,6 +37939,12 @@
             "value": "输入下方、灵动岛或通知里显示的 6 位配对码"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل الرمز المكوّن من 6 أرقام الظاهر أدناه، أو في الجزيرة الديناميكية، أو في الإشعار"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -34966,7 +37966,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "아래, Dynamic Island 또는 알림에 표시되는 6자리 코드를 입력하세요"
+            "value": "아래 화면, Dynamic Island 또는 알림에 표시된 6자리 코드를 입력하십시오"
           }
         },
         "ru": {
@@ -35015,6 +38015,12 @@
             "value": "配对码会显示在这里，也会出现在灵动岛和通知里。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يظهر رمز الاقتران هنا، وفي الجزيرة الديناميكية، وكإشعار."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35036,7 +38042,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "페어링 코드는 여기, Dynamic Island 및 알림에 표시됩니다."
+            "value": "페어링 코드는 이 화면과 Dynamic Island 및 알림에 표시됩니다."
           }
         },
         "ru": {
@@ -35085,6 +38091,12 @@
             "value": "在“设置”里输入这串配对码即可完成配对。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل هذا الرمز في الإعدادات لإكمال الاقتران."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35106,7 +38118,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "설정에서 이 코드를 입력하면 페어링이 완료됩니다."
+            "value": "설정에서 이 코드를 입력하여 페어링을 완료합니다."
           }
         },
         "ru": {
@@ -35153,6 +38165,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "复制配对码"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ الرمز"
           }
         },
         "es": {
@@ -35225,6 +38243,12 @@
             "value": "已复制"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم النسخ"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35293,6 +38317,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "灵动岛 + 通知"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجزيرة الديناميكية + إشعار"
           }
         },
         "es": {
@@ -35365,6 +38395,12 @@
             "value": "iOS 没能启动后台配对任务。请保持 GestaltX 在前台，或稍后重试。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر على iOS بدء مهمة الاقتران في الخلفية. أبقِ GestaltX مفتوحًا، أو حاول مرة أخرى بعد لحظات."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35386,7 +38422,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "iOS가 백그라운드 페어링 작업을 시작하지 못했습니다. GestaltX를 열어 두거나 잠시 후 다시 시도하세요."
+            "value": "iOS가 백그라운드 페어링 작업을 시작하지 못했습니다. GestaltX를 열어 두거나 잠시 후 다시 시도하십시오."
           }
         },
         "ru": {
@@ -35433,6 +38469,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Siri AI 模式"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضع Siri AI"
           }
         },
         "es": {
@@ -35505,6 +38547,12 @@
             "value": "将 SiriMode 设为 2，不伪装硬件。此功能为实验性质，不保证资源下载或功能可用。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يضبط SiriMode على 2 دون انتحال هوية العتاد. تجريبي؛ ولا يُضمن تنزيل الموارد ولا توفرها."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35575,6 +38623,12 @@
             "value": "恢复硬件身份"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة هوية العتاد"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35596,7 +38650,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "하드웨어 ID 복원"
+            "value": "하드웨어 식별 정보 복원"
           }
         },
         "ru": {
@@ -35645,6 +38699,12 @@
             "value": "仅从此备份恢复原始产品标识、板号、CPU 和监管型号，保留 AI 与地区设置。随后请完整重启并测试 Face ID 与听写。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستعيد من هذه النسخة الاحتياطية المنتج واللوحة والمعالج ورقم الطراز الأصلي فقط. وتبقى إعدادات الذكاء الاصطناعي والمنطقة كما هي. أعد التشغيل واختبر Face ID والإملاء بعدها."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35666,7 +38726,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 백업에서 원래 제품, 보드, CPU 및 모델 번호만 복원합니다. AI 및 지역 설정은 유지됩니다. 재시동 후 Face ID와 받아쓰기를 테스트하세요."
+            "value": "이 백업에서 원본 제품, 보드, CPU 및 모델 번호만 복원합니다. AI 및 지역 설정은 유지됩니다. 기기를 재시동한 후 Face ID와 받아쓰기를 테스트하십시오."
           }
         },
         "ru": {
@@ -35713,6 +38773,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "需要经过验证且与当前设备和缓存匹配的原始硬件备份。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلزم وجود نسخة احتياطية أصلية متحقق منها للعتاد تطابق هذا الجهاز والذاكرة المؤقتة."
           }
         },
         "es": {
@@ -35785,6 +38851,12 @@
             "value": "只从 GestaltX 删除导入包，已应用的壁纸会保留。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحذف هذا الحزمة المستوردة من GestaltX فقط، وستبقى الخلفيات المطبقة."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35855,6 +38927,12 @@
             "value": "删除导入的壁纸包？"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد حذف حزمة الخلفيات المستوردة؟"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -35876,7 +38954,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "가져온 배경화면 팩을 삭제할까요?"
+            "value": "가져온 배경화면 팩을 삭제하겠습니까?"
           }
         },
         "ru": {
@@ -35923,6 +39001,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "喜欢 GestaltX 吗？"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل يعجبك GestaltX؟"
           }
         },
         "es": {
@@ -35995,6 +39079,12 @@
             "value": "如果它对你有帮助，去 GitHub 点个 Star 支持一下。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إن كان GestaltX مفيدًا لك، فنجمة على GitHub تساعد كثيرًا."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36016,7 +39106,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "유용하게 쓰고 계시다면 GitHub에서 스타를 눌러 주세요."
+            "value": "GestaltX가 유용하다면 GitHub에서 Star를 눌러주세요."
           }
         },
         "ru": {
@@ -36065,6 +39155,12 @@
             "value": "去 GitHub 点 Star"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة نجمة على GitHub"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36086,7 +39182,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "GitHub에서 스타 누르기"
+            "value": "GitHub에서 Star 누르기"
           }
         },
         "ru": {
@@ -36133,6 +39229,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "以后再说"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ربما لاحقًا"
           }
         },
         "es": {
@@ -36205,6 +39307,12 @@
             "value": "不再提醒"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدم السؤال مجددًا"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36275,6 +39383,12 @@
             "value": "无法连接设备控制台。请打开 LocalDevVPN，等它连接成功后重试。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر الوصول إلى وحدة تحكم الجهاز. افتح LocalDevVPN وانتظر حتى تتصل، ثم حاول مرة أخرى."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36296,7 +39410,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "기기 콘솔에 연결할 수 없습니다. LocalDevVPN을 열고 연결될 때까지 기다린 후 다시 시도하세요."
+            "value": "기기 콘솔에 연결할 수 없습니다. LocalDevVPN을 열고 연결될 때까지 기다린 후 다시 시도하십시오."
           }
         },
         "ru": {
@@ -36345,6 +39459,12 @@
             "value": "如果一直停在这里，请打开 LocalDevVPN，等它连接完成。"
           }
         },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إن بقيت هذه الرسالة، فافتح LocalDevVPN وانتظر حتى يكتمل الاتصال."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -36366,7 +39486,7 @@
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "여기서 멈춰 있으면 LocalDevVPN을 열고 연결이 완료될 때까지 기다리세요."
+            "value": "이 화면에서 진행되지 않으면 LocalDevVPN을 열고 연결이 완료될 때까지 기다리십시오."
           }
         },
         "ru": {
