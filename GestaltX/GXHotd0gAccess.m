@@ -15,6 +15,7 @@
 
 #import "GXHotd0gAccess.h"
 #import "GXProbeShim.h"
+#import "GXRetryCooldown.h"
 
 #import <TargetConditionals.h>
 #import <objc/runtime.h>
@@ -83,7 +84,6 @@ static NSInteger gStrategyInUse = -1;
 static NSInteger gArityOverride;
 static NSString *gMethodTypes;
 static atomic_bool gInterrupted;
-static NSDate *gNextRetry;
 static BOOL gRealProtocol;
 
 static NSLock *GXHDLock(void) {
@@ -94,6 +94,15 @@ static NSLock *GXHDLock(void) {
 }
 
 static NSMutableDictionary<NSString *, id> *gLastGrant;
+
+static const NSTimeInterval GXHDRetryInterval = 60;
+
+static GXRetryCooldown *GXHDCooldownLocked(void) {
+    static GXRetryCooldown *cooldown;
+    static dispatch_once_t once;
+    dispatch_once(&once, ^{ cooldown = [[GXRetryCooldown alloc] initWithInterval:GXHDRetryInterval]; });
+    return cooldown;
+}
 
 static NSString *GXHDNormalizedPath(NSString *path) {
     if (![path isKindOfClass:NSString.class] || !path.length) return @"";
@@ -548,9 +557,11 @@ static BOOL GXHDConnectStrategyLocked(NSInteger strategy) {
     return YES;
 }
 
-/// One synchronous resolve. Returns YES when a scope token came back.
+/// One synchronous resolve. Returns YES when a scope token came back. `outAnswered`
+/// reports whether the daemon replied at all, even if it replied with an error.
 static BOOL GXHDResolveLocked(NSData *bookmark, NSString **outURL, NSData **outScope,
-                              NSString **outError, NSTimeInterval timeout) {
+                              NSString **outError, BOOL *outAnswered, NSTimeInterval timeout) {
+    if (outAnswered) *outAnswered = NO;
     if (!gProxy) {
         if (outError) *outError = @"no proxy";
         return NO;
@@ -601,6 +612,7 @@ static BOOL GXHDResolveLocked(NSData *bookmark, NSString **outURL, NSData **outS
         if (outError) *outError = [NSString stringWithFormat:@"no reply within %.1fs", timeout];
         return NO;
     }
+    if (outAnswered) *outAnswered = YES;
     if (outURL) *outURL = url;
     if (outScope) *outScope = scope;
     if (outError) *outError = failure;
@@ -662,7 +674,7 @@ static BOOL GXHDCarriersLocked(void) {
     if (bootstrap.length && gProxy) {
         NSString *url = nil, *failure = nil;
         NSData *scope = nil;
-        if (GXHDResolveLocked(bootstrap, &url, &scope, &failure, 6)) {
+        if (GXHDResolveLocked(bootstrap, &url, &scope, &failure, NULL, 6)) {
             int64_t handle = GXHDConsumeToken(scope);
             GXHLog(@"bootstrap %@ -> %@ handle=%lld", documents, url ?: @"?", (long long)handle);
         } else {
@@ -813,7 +825,7 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
     gInodeMisses = nil;
     gLastGrant = nil;
     gStrategyInUse = -1;
-    gNextRetry = nil;
+    [GXHDCooldownLocked() reset];
     atomic_store(&gInterrupted, false);
     [lock unlock];
 }
@@ -871,9 +883,15 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
 
     NSLock *lock = GXHDLock();
     [lock lock];
-    if (gNextRetry && [gNextRetry timeIntervalSinceNow] > 0) {
+    NSDate *now = [NSDate date];
+    if ([GXHDCooldownLocked() blocksServiceAtDate:now]) {
         [lock unlock];
         return GXHotd0gErrorConnect;
+    }
+    if ([GXHDCooldownLocked() blocksPath:canonical atDate:now]) {
+        [lock unlock];
+        GXHLog(@"skip %@: the daemon refused this path recently", canonical);
+        return GXHotd0gErrorRefused;
     }
     if (!GXHDCarriersLocked()) {
         [lock unlock];
@@ -900,6 +918,7 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
     NSData *scope = nil;
     int64_t failureCode = GXHotd0gErrorRefused;
     NSInteger start = gStrategyInUse >= 0 ? gStrategyInUse : 0;
+    NSInteger answeredStrategy = -1;
     // A service that kills even a bare message will not care about arity or options;
     // stop after two strategies instead of burning twenty seconds on eight.
     NSInteger strategyCount = gServiceReachable ? 8 : 2;
@@ -929,7 +948,9 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
             NSString *candidateURL = nil;
             NSString *candidateFailure = nil;
             atomic_store(&gInterrupted, false);
-            BOOL resolved = GXHDResolveLocked(forged, &candidateURL, &candidateScope, &candidateFailure, 2.5);
+            BOOL answered = NO;
+            BOOL resolved = GXHDResolveLocked(forged, &candidateURL, &candidateScope, &candidateFailure, &answered, 2.5);
+            if (answered && answeredStrategy < 0) answeredStrategy = strategy;
             if (!resolved && !candidateScope.length) {
                 GXHLog(@"strategy %ld carrier %@: %@", (long)strategy, candidate[@"anchor"],
                        candidateFailure ?: @"no scope token");
@@ -944,10 +965,18 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
             break;
         }
         if (!scope.length && atomic_load(&gInterrupted)) continue;   // daemon closed us: next strategy
+        // The daemon answered this strategy but handed back no scope: that is a policy
+        // refusal, not a transport mismatch, so a different arity/interface/privilege
+        // combination will not change it. Stop escalating strategies and let this path
+        // cool down, the same way an unreachable transport caps the strategy count above.
+        if (!scope.length && answeredStrategy >= 0) break;
     }
     if (!scope.length) {
         // Every strategy died at the same place: back off instead of stalling each read.
-        gNextRetry = [NSDate dateWithTimeIntervalSinceNow:60];
+        // A refusal says nothing about other paths, so only this one waits, and the first
+        // strategy the daemon answered is restored for the next request.
+        [GXHDCooldownLocked() recordFailureForPath:canonical serviceAnswered:answeredStrategy >= 0 atDate:[NSDate date]];
+        if (answeredStrategy >= 0) GXHDConnectStrategyLocked(answeredStrategy);
         [lock unlock];
         GXHLog(@"no scope for %@ after every strategy (%@)", canonical, failure ?: @"no reply");
         if (gMethodTypes.length) GXHLog(@"daemon protocol types: %@", gMethodTypes);
@@ -1019,7 +1048,7 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
         NSString *url = nil;
         NSString *failure = nil;
         NSData *scope = nil;
-        BOOL resolved = GXHDResolveLocked(bookmark, &url, &scope, &failure, 6);
+        BOOL resolved = GXHDResolveLocked(bookmark, &url, &scope, &failure, NULL, 6);
         if (!resolved && !scope.length) {
             GXHLog(@"direct bookmark resolve failed for %@: %@", canonical, failure ?: @"no scope token");
             return GXHotd0gErrorRefused;
