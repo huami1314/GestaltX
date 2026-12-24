@@ -47,6 +47,69 @@ final class AccessTrace: @unchecked Sendable {
         }
     }
 
+    // A capability key backed by a CacheData Boolean slot (Stage Manager is the
+    // canonical case) must dual-write the slot value and its validity flag, pass
+    // the write-gate validation, and restore exactly.
+    static func verifyFeatureSlots() throws {
+        let uuid = "A4A4A4A4-1111-2222-3333-123456789ABC"
+        let address: UInt64 = 0x180100000
+        let featureKey = "CCCCCCCCCCCCCCCCCCCCCC"   // placeholder slot at index 3
+        let keys = ["AAAAAAAAAAAAAAAAAAAAAA", DeviceCacheOptions.greenTeaKey,
+                    DeviceCacheOptions.wapiKey, featureKey,
+                    DeviceCacheOptions.notGreenTeaKey, "DDDDDDDDDDDDDDDDDDDDDD"]
+        var strings = Data((uuid + "\0").utf8)
+        var pointers: [UInt64] = []
+        for key in keys { pointers.append(address + UInt64(strings.count)); strings.append(contentsOf: (key + "\0").utf8) }
+        var descriptors = Data(repeating: 0, count: keys.count * 64)
+        func put<T: FixedWidthInteger>(_ value: T, into bytes: inout Data, at offset: Int) {
+            var little = value.littleEndian
+            withUnsafeBytes(of: &little) { bytes.replaceSubrange(offset..<(offset + $0.count), with: $0) }
+        }
+        for i in keys.indices {
+            put(pointers[i] | 0xABCD_0000_0000_0000, into: &descriptors, at: i * 64)
+            put(Int16(i), into: &descriptors, at: i * 64 + 0x3A)
+            put(UInt32(11), into: &descriptors, at: i * 64 + 0x3C)
+        }
+        let bare = try MobileGestaltCacheLayout.scan(strings: strings, stringAddress: address, constants: [descriptors])
+        try expect(bare.featureSlots.isEmpty, "Feature slots are resolved only when the capability keys are requested")
+        let layout = try MobileGestaltCacheLayout.scan(strings: strings, stringAddress: address,
+                                                       constants: [descriptors], featureKeys: [featureKey])
+        try expect(layout.slotIndex(for: featureKey) == 3, "Resolve the capability's own Boolean slot index")
+
+        var cache = Data(repeating: 0, count: layout.byteCount)
+        cache[layout.greenTeaOffset] = 1
+        cache[layout.validityOffset(for: layout.greenTeaIndex)] = 1
+        cache[layout.validityOffset(for: layout.notGreenTeaIndex)] = 1
+        // The feature slot starts absent: value 0 and validity 0.
+        let original = try GestaltDocument(data: PropertyListSerialization.data(fromPropertyList: [
+            "CacheUUID": uuid, "CacheData": cache, "CacheExtra": [String: Any]()
+        ], format: .binary, options: 0))
+
+        var enabled = original
+        enabled.set(NSNumber(value: 1), for: featureKey)
+        try enabled.setFeatureSlot(featureKey, enabled: true, using: layout)
+        let enabledData = enabled.root["CacheData"] as! Data
+        try expect(enabledData[3 * 8] == 1 && enabledData[layout.validityOffset(for: 3)] == 1,
+                   "Enabling writes both the slot value and its validity byte")
+        try DeviceCacheOptions.validateEdit(from: original, to: enabled, using: layout)
+        try expect(enabled.extra[featureKey] as? NSNumber == 1, "The CacheExtra override is kept alongside the slot")
+
+        var restored = enabled
+        restored.set(nil, for: featureKey)
+        try restored.restoreFeatureSlot(featureKey, from: original, using: layout)
+        try expect(restored.matches(original), "Restore reverts the slot value, validity and CacheExtra exactly")
+
+        var tamperedRoot = original.root
+        var tamperedCache = cache
+        tamperedCache[3 * 8] = 5
+        tamperedRoot["CacheData"] = tamperedCache
+        let tampered = try GestaltDocument(data: PropertyListSerialization.data(fromPropertyList: tamperedRoot, format: .binary, options: 0))
+        try expectThrows("A non-Boolean slot value is rejected by the write gate") {
+            try DeviceCacheOptions.validateEdit(from: original, to: tampered, using: layout)
+        }
+        print("PASS: feature-slot resolution, dual-write, write-gate allowance, restore and non-Boolean rejection.")
+    }
+
     static func verifyDynamicCacheLayout() throws {
         let uuid = "A4A4A4A4-1111-2222-3333-123456789ABC"
         let address: UInt64 = 0x180100000
@@ -371,6 +434,7 @@ final class AccessTrace: @unchecked Sendable {
         try fm.createDirectory(at: root, withIntermediateDirectories: true)
         defer { try? fm.removeItem(at: root) }
         try verifyDynamicCacheLayout()
+        try verifyFeatureSlots()
         try await verifyCachedOptions(in: root)
         try await verifyWAPI(in: root)
         let device = root.appendingPathComponent("device.plist")

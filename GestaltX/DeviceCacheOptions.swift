@@ -110,8 +110,22 @@ enum DeviceCacheOptions {
         let changed = Set(before.indices.filter { before[$0] != after[$0] })
         var allowed: Set<Int> = [layout.greenTeaOffset, layout.notGreenTeaOffset]
         if let offset = layout.wapiOffset { allowed.insert(offset) }
+        // Capability Boolean slots may change their value byte and validity flag.
+        for slot in layout.featureSlots.values where (0..<layout.slotCount).contains(slot) {
+            allowed.insert(slot * 8)
+            allowed.insert(layout.validityOffset(for: slot))
+        }
         guard changed.isSubset(of: allowed) else {
             throw GestaltFailure("This preset changes unrelated cache bytes.")
+        }
+        // A touched slot must stay a clean Boolean: value byte 0/1, upper bytes zero.
+        for slot in layout.featureSlots.values where (0..<layout.slotCount).contains(slot) {
+            let value = slot * 8
+            guard !changed.contains(value) && !changed.contains(layout.validityOffset(for: slot))
+                    || (after[value] <= 1 && after[(value + 1)..<(value + 8)].allSatisfy { $0 == 0 }
+                        && after[layout.validityOffset(for: slot)] <= 1) else {
+                throw GestaltFailure("This preset changes unrelated cache bytes.")
+            }
         }
         if !changed.isDisjoint(with: [layout.greenTeaOffset, layout.notGreenTeaOffset]) {
             _ = try validatedData(in: original, using: layout)

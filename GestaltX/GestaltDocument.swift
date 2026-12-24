@@ -141,6 +141,35 @@ struct GestaltDocument: @unchecked Sendable {
         data[offset] = enabled ? 1 : 0
         root["CacheData"] = data
     }
+    /// Write a capability's Boolean CacheData slot (value byte and its validity flag),
+    /// so libMobileGestalt serves the new value instead of short-circuiting on the
+    /// cached slot and ignoring the CacheExtra override.
+    mutating func setFeatureSlot(_ key: String, enabled: Bool, using layout: MobileGestaltCacheLayout) throws {
+        guard let slot = layout.slotIndex(for: key), (0..<layout.slotCount).contains(slot),
+              layout.matches(self), var data = root["CacheData"] as? Data, data.count == layout.byteCount else {
+            throw GestaltFailure("The cache layout or values do not match this preset.")
+        }
+        let value = slot * 8
+        data[value] = enabled ? 1 : 0
+        for i in 1..<8 { data[value + i] = 0 }
+        data[layout.validityOffset(for: slot)] = enabled ? 1 : 0
+        root["CacheData"] = data
+    }
+    /// Restore a capability's Boolean slot (value bytes and validity flag) to the
+    /// values it had in `original`, reverting an earlier slot write exactly.
+    mutating func restoreFeatureSlot(_ key: String, from original: GestaltDocument, using layout: MobileGestaltCacheLayout) throws {
+        guard let slot = layout.slotIndex(for: key), (0..<layout.slotCount).contains(slot),
+              layout.matches(self), layout.matches(original),
+              var data = root["CacheData"] as? Data, let source = original.root["CacheData"] as? Data,
+              data.count == layout.byteCount, source.count == layout.byteCount else {
+            throw GestaltFailure("The cache layout or values do not match this preset.")
+        }
+        let value = slot * 8
+        for i in 0..<8 { data[value + i] = source[value + i] }
+        let validity = layout.validityOffset(for: slot)
+        data[validity] = source[validity]
+        root["CacheData"] = data
+    }
 
     mutating func preservePendingCacheData(_ pending: Self, comparedTo original: Self) {
         // Restoring an unrelated CacheExtra preset must retain staged cache edits.
