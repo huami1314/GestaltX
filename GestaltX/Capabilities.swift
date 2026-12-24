@@ -66,9 +66,32 @@ struct Capability: Identifiable {
             case .removeAdded: document.set(nil, for: key)
             }
         }
+        // Keys libMobileGestalt serves from a CacheData Boolean slot ignore the
+        // CacheExtra override above (the _MGCacheSetValueForKey validity
+        // short-circuit), so the slot byte and its validity flag are written too.
+        // Only possible when the device's own cache layout resolves; an offline
+        // plist whose layout is unknown keeps the CacheExtra edit alone.
+        if let layout = try? MobileGestaltCacheLayout.resolve(in: document) {
+            for key in keys where layout.slotIndex(for: key) != nil {
+                switch choice {
+                case .keep: break
+                case .enable:
+                    let on = ((values?[key] ?? enabled) as? NSNumber).map { $0.intValue != 0 } ?? true
+                    try? document.setFeatureSlot(key, enabled: on, using: layout)
+                case .disable, .removeAdded:
+                    try? document.restoreFeatureSlot(key, from: snapshot.document, using: layout)
+                }
+            }
+        }
         if id == "dynamicIsland", choice == .disable || choice == .removeAdded {
             restoreDynamicIslandLayout(in: &document, from: snapshot)
         }
+    }
+
+    /// Obfuscated capability keys that may be backed by a Boolean CacheData slot.
+    /// The scanner keeps only those that actually resolve to one on the device.
+    static var cacheSlotCandidateKeys: Set<String> {
+        Set(all.flatMap(\.keys).filter { $0.count == 22 })
     }
 
     func restoreDynamicIslandLayout(in document: inout GestaltDocument, from snapshot: DocumentSnapshot) {

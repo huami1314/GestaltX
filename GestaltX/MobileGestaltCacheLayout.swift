@@ -7,7 +7,16 @@ struct MobileGestaltCacheLayout: Codable, Equatable, Sendable {
     let greenTeaIndex: Int
     let notGreenTeaIndex: Int
     var wapiIndex: Int? = nil
+    /// Obfuscated capability key → its Boolean CacheData slot index, resolved from
+    /// the device's own descriptor table. Keys libMobileGestalt serves from such a
+    /// slot ignore any CacheExtra override, so enabling them needs the slot written.
+    var featureSlots: [String: Int] = [:]
 
+    // featureSlots is derived from the live library, never persisted, so it stays
+    // out of Codable; a decoded layout starts with none and is re-resolved on use.
+    private enum CodingKeys: String, CodingKey { case uuid, slotCount, greenTeaIndex, notGreenTeaIndex, wapiIndex }
+
+    func slotIndex(for key: String) -> Int? { featureSlots[key] }
     var wapiOffset: Int? { wapiIndex.map { $0 * 8 } }
 
     var byteCount: Int { slotCount * 9 }
@@ -50,19 +59,22 @@ struct MobileGestaltCacheLayout: Codable, Equatable, Sendable {
               let constants = image["constants"] as? [Data] else {
             throw GestaltFailure("Unable to resolve this device's MobileGestalt cache layout.")
         }
-        return try scan(strings: strings, stringAddress: address.uint64Value, constants: constants)
+        return try scan(strings: strings, stringAddress: address.uint64Value, constants: constants,
+                        featureKeys: Capability.cacheSlotCandidateKeys)
     }
 
     // Modern MobileGestalt query descriptors are 64 bytes. Their first pointer
     // identifies the exact obfuscated key; +0x3A is the signed cache index and
     // +0x3C is the query type (11 = Boolean). Resolve both independently.
-    static func scan(strings: Data, stringAddress: UInt64, constants: [Data]) throws -> Self {
+    static func scan(strings: Data, stringAddress: UInt64, constants: [Data],
+                     featureKeys: Set<String> = []) throws -> Self {
         let failure = GestaltFailure("Unable to resolve this device's MobileGestalt cache layout.")
         guard !strings.isEmpty, strings.count <= 32 * 1024 * 1024,
               stringAddress <= UInt64.max - UInt64(strings.count),
               constants.count <= 8, constants.allSatisfy({ $0.count <= 32 * 1024 * 1024 }) else { throw failure }
-        enum Key: Hashable { case other, greenTea, notGreenTea, wapi }
+        enum Key: Hashable { case other, greenTea, notGreenTea, wapi, feature }
         var hashes: [UInt64: Key] = [:]
+        var featureKeyAt: [UInt64: String] = [:]
         var uuids = Set<String>()
         strings.withUnsafeBytes { (bytes: UnsafeRawBufferPointer) in
             let base = bytes.baseAddress!.assumingMemoryBound(to: UInt8.self)
@@ -75,11 +87,16 @@ struct MobileGestaltCacheLayout: Codable, Equatable, Sendable {
                     (65...90).contains($0) || (97...122).contains($0) || (48...57).contains($0) || $0 == 43 || $0 == 47
                 }) {
                     let key: Key
+                    let address = stringAddress + UInt64(start)
                     if token.elementsEqual(DeviceCacheOptions.greenTeaKey.utf8) { key = .greenTea }
                     else if token.elementsEqual(DeviceCacheOptions.notGreenTeaKey.utf8) { key = .notGreenTea }
                     else if token.elementsEqual(DeviceCacheOptions.wapiKey.utf8) { key = .wapi }
+                    else if !featureKeys.isEmpty, let text = String(bytes: token, encoding: .utf8), featureKeys.contains(text) {
+                        key = .feature
+                        featureKeyAt[address] = text
+                    }
                     else { key = .other }
-                    hashes[stringAddress + UInt64(start)] = key
+                    hashes[address] = key
                 } else if token.count == 36, let text = String(bytes: token, encoding: .utf8), let uuid = UUID(uuidString: text) {
                     uuids.insert(uuid.uuidString)
                 }
@@ -90,6 +107,7 @@ struct MobileGestaltCacheLayout: Codable, Equatable, Sendable {
         guard uuids.count == 1, let uuid = uuids.first else { throw failure }
         var indices = Set<Int>()
         var targets: [Key: Set<Int>] = [:]
+        var featureIndices: [String: Set<Int>] = [:]
         var wapiIndices = Set<Int>()
         var wapiLocations = Set<String>()
         var invalidWAPI = false
@@ -108,6 +126,10 @@ struct MobileGestaltCacheLayout: Codable, Equatable, Sendable {
                             wapiIndices.insert(index)
                             wapiLocations.insert("\(sectionID):\(offset % 64)")
                         } else { invalidWAPI = true }
+                    }
+                    if key == .feature, type == 11, (0..<16384).contains(index), let fkey = featureKeyAt[pointer] {
+                        // A capability resolved to a Boolean slot; ambiguous ones are dropped later.
+                        featureIndices[fkey, default: []].insert(index)
                     }
                     if key == .greenTea || key == .notGreenTea {
                         // Every reference to a target must be usable. Ignoring an
@@ -130,7 +152,16 @@ struct MobileGestaltCacheLayout: Codable, Equatable, Sendable {
               greenLocation == targetLocations[.notGreenTea] else { throw failure }
         let wapi = !invalidWAPI && wapiIndices.count == 1 && !wapiIndices.contains(greenIndex) && !wapiIndices.contains(notGreenIndex) && wapiLocations == greenLocation
             ? wapiIndices.first : nil
-        return Self(uuid: uuid, slotCount: maximum + 1, greenTeaIndex: greenIndex,
-                    notGreenTeaIndex: notGreenIndex, wapiIndex: wapi)
+        let slotCount = maximum + 1
+        let reserved: Set<Int> = Set([greenIndex, notGreenIndex, wapi].compactMap { $0 })
+        // Keep only keys that resolve to exactly one Boolean slot in range and do
+        // not collide with the audio/WAPI slots; anything ambiguous is left out.
+        let featureSlots = featureIndices.reduce(into: [String: Int]()) { result, entry in
+            guard entry.value.count == 1, let index = entry.value.first,
+                  (0..<slotCount).contains(index), !reserved.contains(index) else { return }
+            result[entry.key] = index
+        }
+        return Self(uuid: uuid, slotCount: slotCount, greenTeaIndex: greenIndex,
+                    notGreenTeaIndex: notGreenIndex, wapiIndex: wapi, featureSlots: featureSlots)
     }
 }
