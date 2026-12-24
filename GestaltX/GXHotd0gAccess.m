@@ -965,6 +965,11 @@ static NSNumber *GXHDInodeForPath(NSString *path) {
             break;
         }
         if (!scope.length && atomic_load(&gInterrupted)) continue;   // daemon closed us: next strategy
+        // The daemon answered this strategy but handed back no scope: that is a policy
+        // refusal, not a transport mismatch, so a different arity/interface/privilege
+        // combination will not change it. Stop escalating strategies and let this path
+        // cool down, the same way an unreachable transport caps the strategy count above.
+        if (!scope.length && answeredStrategy >= 0) break;
     }
     if (!scope.length) {
         // Every strategy died at the same place: back off instead of stalling each read.
