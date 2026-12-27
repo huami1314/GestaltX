@@ -59,7 +59,12 @@ The original files could not be backed up.	未能备份原始文件。
 This adds new wallpapers without replacing your existing ones.	将添加新壁纸，保留现有壁纸。
 This pack contains no compatible wallpapers.	此包中没有兼容的壁纸。
 This wallpaper was changed outside GestaltX. It was not removed.	壁纸已被其他方式修改，未执行移除。
-Wallpaper added. Open the wallpaper gallery to select it. If it does not appear, restart PosterBoard or respring.	壁纸已添加，请打开图库选择。若未出现，可重新启动 PosterBoard 或执行注销。
+Wallpaper added.	壁纸已添加。
+The wallpaper gallery was refreshed.	壁纸图库已刷新。
+The wallpaper gallery could not be refreshed. Pair this device and turn on the loopback VPN, then tap Refresh Wallpaper Gallery, or restart the device. A respring does not refresh it.	壁纸图库未能刷新。请先配对本机并打开回环 VPN，再点“刷新壁纸图库”；也可以重启设备。注销不会刷新图库。
+Added wallpapers are at the end of the gallery section named after your device. Featured shows only one of them.	添加的壁纸都在图库中以本机型号命名的分区末尾，“精选”只会显示其中一张。
+Refresh Wallpaper Gallery	刷新壁纸图库
+Original PosterBoard files were restored.	已恢复 PosterBoard 原始文件。
 Wallpaper Settings	壁纸设置
 WAPI	WAPI
 Disable WAPI	关闭 WAPI

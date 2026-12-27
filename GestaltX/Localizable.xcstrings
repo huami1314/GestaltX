@@ -4333,78 +4333,458 @@
         }
       }
     },
-    "Wallpaper added. Open the wallpaper gallery to select it. If it does not appear, restart PosterBoard or respring.": {
+    "Wallpaper added.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wallpaper added. Open the wallpaper gallery to select it. If it does not appear, restart PosterBoard or respring."
+            "value": "Wallpaper added."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "壁纸已添加，请打开图库选择。若未出现，可重新启动 PosterBoard 或执行注销。"
+            "value": "壁纸已添加。"
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أُضيفت الخلفية. افتح معرض الخلفيات لاختيارها. وإذا لم تظهر، فأعد تشغيل PosterBoard أو أعد تحميل الواجهة."
+            "value": "أُضيفت الخلفية."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fondo añadido. Selecciónalo en la galería. Si no aparece, reinicia PosterBoard o haz respring."
+            "value": "Fondo añadido."
           }
         },
         "fa": {
           "stringUnit": {
             "state": "translated",
-            "value": "تصویر زمینه اضافه شد. آن را در گالری انتخاب کنید. اگر نمایش داده نشد، PosterBoard یا SpringBoard را دوباره راه‌اندازی کنید."
+            "value": "تصویر زمینه اضافه شد."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "壁紙を追加しました。壁紙ギャラリーで選択してください。表示されない場合はPosterBoardを再起動するか、リスプリングしてください。"
+            "value": "壁紙を追加しました。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "추가된 배경화면을 배경화면 갤러리에서 선택하십시오. 만약 표시되지 않는다면 PosterBoard 다시 시작 또는 리스프링이 필요합니다."
+            "value": "배경화면을 추가했습니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обои добавлены. Выберите их в галерее. Если они не появились, перезапустите PosterBoard или SpringBoard."
+            "value": "Обои добавлены."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duvar kağıdı eklendi. Seçmek için duvar kağıdı galerisini açın. Görünmezse PosterBoard'u yeniden başlatın veya respring yapın."
+            "value": "Duvar kağıdı eklendi."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Đã thêm hình nền. Mở bộ sưu tập để chọn. Nếu chưa thấy, hãy khởi động lại PosterBoard hoặc respring."
+            "value": "Đã thêm hình nền."
           }
         },
         "zh-Hant-HK": {
           "stringUnit": {
             "state": "translated",
-            "value": "已新增背景圖片，請開啟圖庫選取。若未出現，可重新啟動 PosterBoard 或執行註銷。"
+            "value": "已新增背景圖片。"
           }
         },
         "zh-Hant-TW": {
           "stringUnit": {
             "state": "translated",
-            "value": "已新增背景圖片，請開啟圖庫選取。若未出現，可重新啟動 PosterBoard 或執行註銷。"
+            "value": "已新增背景圖片。"
+          }
+        }
+      }
+    },
+    "The wallpaper gallery was refreshed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The wallpaper gallery was refreshed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁纸图库已刷新。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تحديث معرض الخلفيات."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La galería de fondos se ha actualizado."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گالری تصاویر زمینه تازه‌سازی شد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁紙ギャラリーを更新しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "배경화면 갤러리를 새로 고쳤습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Галерея обоев обновлена."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duvar kağıdı galerisi yenilendi."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã làm mới bộ sưu tập hình nền."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景圖片圖庫已重新整理。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景圖片圖庫已重新整理。"
+          }
+        }
+      }
+    },
+    "The wallpaper gallery could not be refreshed. Pair this device and turn on the loopback VPN, then tap Refresh Wallpaper Gallery, or restart the device. A respring does not refresh it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The wallpaper gallery could not be refreshed. Pair this device and turn on the loopback VPN, then tap Refresh Wallpaper Gallery, or restart the device. A respring does not refresh it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁纸图库未能刷新。请先配对本机并打开回环 VPN，再点“刷新壁纸图库”；也可以重启设备。注销不会刷新图库。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر تحديث معرض الخلفيات. أقرن هذا الجهاز وشغّل VPN الاسترجاع المحلي، ثم اضغط على «تحديث معرض الخلفيات»، أو أعد تشغيل الجهاز. إعادة تشغيل الواجهة (respring) لا تحدّثه."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha podido actualizar la galería de fondos. Enlaza este dispositivo y activa la VPN de bucle local; después, toca Actualizar galería de fondos o reinicia el dispositivo. Un respring no la actualiza."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گالری تصاویر زمینه تازه‌سازی نشد. این دستگاه را جفت کنید و VPN حلقه‌بازگشت را روشن کنید، سپس روی «تازه‌سازی گالری تصاویر زمینه» بزنید یا دستگاه را راه‌اندازی مجدد کنید. ریسپرینگ آن را تازه‌سازی نمی‌کند."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁紙ギャラリーを更新できませんでした。このデバイスをペアリングしてループバックVPNをオンにし、「壁紙ギャラリーを更新」をタップするか、デバイスを再起動してください。リスプリングでは更新されません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "배경화면 갤러리를 새로 고칠 수 없습니다. 이 기기를 페어링하고 루프백 VPN을 켠 다음 ‘배경화면 갤러리 새로 고침’을 탭하거나 기기를 재시동하십시오. 리스프링으로는 새로 고쳐지지 않습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось обновить галерею обоев. Создайте пару с этим устройством и включите loopback VPN, затем нажмите «Обновить галерею обоев» или перезагрузите устройство. Респринг её не обновляет."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duvar kağıdı galerisi yenilenemedi. Bu aygıtı eşleyip geri döngü VPN'ini açın, ardından Duvar Kağıdı Galerisini Yenile'ye dokunun veya aygıtı yeniden başlatın. Respring galeriyi yenilemez."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể làm mới bộ sưu tập hình nền. Hãy ghép đôi thiết bị này và bật VPN loopback, rồi chạm Làm mới bộ sưu tập hình nền, hoặc khởi động lại thiết bị. Respring không làm mới bộ sưu tập."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法重新整理背景圖片圖庫。請先配對本機並開啟回送 VPN，再點一下「重新整理背景圖片圖庫」；也可以重新啟動裝置。註銷不會重新整理圖庫。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法重新整理背景圖片圖庫。請先配對本機並開啟回送 VPN，再點一下「重新整理背景圖片圖庫」；也可以重新啟動裝置。註銷不會重新整理圖庫。"
+          }
+        }
+      }
+    },
+    "Added wallpapers are at the end of the gallery section named after your device. Featured shows only one of them.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added wallpapers are at the end of the gallery section named after your device. Featured shows only one of them."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加的壁纸都在图库中以本机型号命名的分区末尾，“精选”只会显示其中一张。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توجد الخلفيات المضافة في نهاية قسم المعرض الذي يحمل اسم جهازك. يعرض قسم «المميزة» واحدة منها فقط."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los fondos añadidos están al final de la sección de la galería que lleva el nombre de tu dispositivo. Destacados solo muestra uno de ellos."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصاویر زمینهٔ اضافه‌شده در انتهای بخشی از گالری هستند که نام دستگاه شما را دارد. بخش «ویژه» فقط یکی از آن‌ها را نشان می‌دهد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追加した壁紙は、ギャラリー内のデバイス名のセクションの末尾にあります。「おすすめ」に表示されるのはそのうち1つだけです。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "추가한 배경화면은 갤러리에서 기기 이름으로 된 섹션의 끝에 있습니다. ‘추천’에는 그중 하나만 표시됩니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавленные обои находятся в конце раздела галереи с названием вашего устройства. В «Избранном» показываются только одни из них."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eklenen duvar kağıtları, galeride aygıtınızın adını taşıyan bölümün sonundadır. Öne Çıkanlar bunlardan yalnızca birini gösterir."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hình nền đã thêm nằm ở cuối mục mang tên thiết bị của bạn trong bộ sưu tập. Mục Nổi bật chỉ hiển thị một trong số đó."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增的背景圖片都在圖庫中以本機型號命名的區段末尾，「精選」只會顯示其中一張。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增的背景圖片都在圖庫中以本機型號命名的區段末尾，「精選」只會顯示其中一張。"
+          }
+        }
+      }
+    },
+    "Refresh Wallpaper Gallery": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh Wallpaper Gallery"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新壁纸图库"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديث معرض الخلفيات"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar galería de fondos"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تازه‌سازی گالری تصاویر زمینه"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁紙ギャラリーを更新"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "배경화면 갤러리 새로 고침"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить галерею обоев"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duvar Kağıdı Galerisini Yenile"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Làm mới bộ sưu tập hình nền"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理背景圖片圖庫"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理背景圖片圖庫"
+          }
+        }
+      }
+    },
+    "Original PosterBoard files were restored.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original PosterBoard files were restored."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已恢复 PosterBoard 原始文件。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت استعادة ملفات PosterBoard الأصلية."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se han restaurado los archivos originales de PosterBoard."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فایل‌های اصلی PosterBoard بازیابی شدند."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PosterBoardの元のファイルを復元しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PosterBoard 원본 파일을 복원했습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исходные файлы PosterBoard восстановлены."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Özgün PosterBoard dosyaları geri yüklendi."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục các tệp PosterBoard gốc."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已還原 PosterBoard 原始檔案。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已還原 PosterBoard 原始檔案。"
           }
         }
       }

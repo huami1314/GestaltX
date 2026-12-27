@@ -41,7 +41,7 @@ final class CustomizationModel: ObservableObject {
         await run {
             packs = try await store.restoreOriginalWallpapers()
             canRestoreOriginal = try await store.hasRestorableWallpapers()
-            message = L("Original PosterBoard files were restored. Force-close PosterBoard afterward.")
+            message = L("Original PosterBoard files were restored.") + "\n\n" + (await refreshGallery())
         }
     }
     @discardableResult
@@ -52,13 +52,26 @@ final class CustomizationModel: ObservableObject {
         do { packs = try await store.importWallpaper(url, id: id); await loadPreviews(); return true }
         catch { message = error.localizedDescription; return false }
     }
+    private func refreshGallery() async -> String {
+        await PosterBoardRestart.run()
+            ? L("The wallpaper gallery was refreshed.") + " " + Self.galleryLocation
+            : L("The wallpaper gallery could not be refreshed. Pair this device and turn on the loopback VPN, then tap Refresh Wallpaper Gallery, or restart the device. A respring does not refresh it.")
+    }
+    /// Featured keeps one wallpaper per provider and Collections lists fixed Apple identifiers,
+    /// so the device section is the only one that shows every added wallpaper.
+    static var galleryLocation: String {
+        L("Added wallpapers are at the end of the gallery section named after your device. Featured shows only one of them.")
+    }
+    func refreshWallpaperGallery() async {
+        await run { message = await refreshGallery() }
+    }
     func applyWallpaper(_ pack: WallpaperPack) async {
         guard !busy else { return }
         busy = true; defer { busy = false }
         do {
             packs = try await store.applyWallpaper(pack.id)
             canRestoreOriginal = try await store.hasRestorableWallpapers()
-            message = L("Wallpaper added. Open the wallpaper gallery to select it. If it does not appear, restart PosterBoard or respring.")
+            message = L("Wallpaper added.") + "\n\n" + (await refreshGallery())
         } catch is CancellationError {
         } catch {
             message = error.localizedDescription + "\n\n" + L("If this keeps failing, tap Clear Collections and try again.")
@@ -152,7 +165,7 @@ final class CustomizationModel: ObservableObject {
                 videoProgress = L("Applying…")
                 packs = try await store.applyWallpaper(id)
                 canRestoreOriginal = try await store.hasRestorableWallpapers()
-                message = L("Video wallpaper added. Open the wallpaper gallery to select it. If it does not appear, tap Clear Collections, then restart PosterBoard or respring.")
+                message = L("Wallpaper added.") + "\n\n" + (await refreshGallery())
             } else {
                 message = L("Video wallpaper saved to Wallpaper Settings. Tap Apply on it when you're ready.")
             }
@@ -279,10 +292,11 @@ struct WallpapersView: View {
                             }
                         }.padding(.vertical, 5)
                     }
-                }
+                } footer: { Text(CustomizationModel.galleryLocation) }
             }
             Section {
                 Button { model.open("com.apple.PosterBoard") } label: { Label(L("Open Wallpaper Gallery"), systemImage: "photo.on.rectangle") }
+                Button { Task { await model.refreshWallpaperGallery() } } label: { Label(L("Refresh Wallpaper Gallery"), systemImage: "arrow.clockwise") }
                 Button(role: .destructive) { pendingClear = true } label: { Label(L("Clear Collections"), systemImage: "arrow.clockwise.circle") }
                 Button { pendingRestore = true } label: { Label(L("Restore Original"), systemImage: "arrow.uturn.backward") }
                     .disabled(!model.canRestoreOriginal)
@@ -326,7 +340,7 @@ struct WallpapersView: View {
             Button(L("Cancel"), role: .cancel) {}
             Button(L("Restore"), role: .destructive) { Task { await model.restoreOriginalWallpapers() } }
         } message: {
-            Text(L("Restore only wallpaper descriptors GestaltX added, and the first PosterBoard defaults backup. Force-close PosterBoard afterward."))
+            Text(L("Restore only wallpaper descriptors GestaltX added, and the first PosterBoard defaults backup."))
         }
         .alert(L("GestaltX"), isPresented: Binding(get: { model.message != nil && !model.videosScreenOpen }, set: { if !$0 { model.message = nil } })) {
             Button(L("OK"), role: .cancel) { model.message = nil }

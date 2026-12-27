@@ -2,6 +2,18 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [Unreleased]
+
+### Fixed
+
+- Applying, creating or restoring a wallpaper now restarts PosterBoard through the device console, so the gallery shows the change without a computer or a reboot. This needs a paired device and the loopback VPN.
+- Replaced the advice to respring when a wallpaper is missing. PosterBoard keeps running through a respring, so the gallery does not reload.
+
+### Added
+
+- Refresh Wallpaper Gallery in Wallpaper Settings.
+- Wallpaper Settings now says where to find added wallpapers: at the end of the gallery section named after the device. Featured shows only one wallpaper per provider, and Collections lists only Apple's own wallpapers.
+
 ## [1.2.4] - 2026-12-23
 
 Build `12230121`.
