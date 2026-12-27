@@ -24,7 +24,7 @@ struct WallpaperVideosView: View {
             }
 
             Section {
-                ForEach($model.videos) { $video in
+                ForEach(model.videos) { video in
                     HStack(spacing: 14) {
                         LoopingVideoPlayer(url: video.url)
                             .frame(width: 70, height: 110)
@@ -33,7 +33,7 @@ struct WallpaperVideosView: View {
                         VStack(alignment: .leading, spacing: 8) {
                             Label(String(format: L("%.1f s"), video.duration), systemImage: "clock")
                                 .font(.caption).foregroundStyle(.secondary)
-                            Toggle(isOn: $video.autoReverses) {
+                            Toggle(isOn: autoReverses(video.id)) {
                                 Label(L("Loop Back and Forth"), systemImage: "arrow.left.arrow.right")
                             }
                             .font(.subheadline)
@@ -105,6 +105,18 @@ struct WallpaperVideosView: View {
         .alert(L("GestaltX"), isPresented: Binding(get: { model.message != nil && model.videosScreenOpen }, set: { if !$0 { model.message = nil } })) {
             Button(L("OK"), role: .cancel) { model.message = nil }
         } message: { Text(model.message ?? "") }
+    }
+
+    /// Looks the video up by ID. SwiftUI can still read the toggle after the video is removed,
+    /// and an index-based binding would crash there.
+    private func autoReverses(_ id: WallpaperVideo.ID) -> Binding<Bool> {
+        Binding(
+            get: { model.videos.first { $0.id == id }?.autoReverses ?? false },
+            set: { value in
+                guard let index = model.videos.firstIndex(where: { $0.id == id }) else { return }
+                model.videos[index].autoReverses = value
+            }
+        )
     }
 
     private func load(_ items: [PhotosPickerItem]) async {
