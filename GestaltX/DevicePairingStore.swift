@@ -137,6 +137,12 @@ actor DevicePairingStore {
         if FileManager.default.fileExists(atPath: importedClassicPath) {
             return importedClassicPath
         }
+        return remotePairingPath()
+    }
+
+    /// The self-pairing record only. CoreDevice services (process control) are
+    /// not reachable with a classic lockdown record.
+    func remotePairingPath() -> String? {
         load()
         guard var current = record else { return nil }
         if FileManager.default.fileExists(atPath: current.pairingFilePath) {

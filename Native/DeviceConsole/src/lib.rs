@@ -3,7 +3,8 @@
 //!
 //! Scope: on-device self-pairing (RPPairing host) and streaming the device's own
 //! `com.apple.syslog_relay` over a loopback RSD tunnel, so GestaltX can learn
-//! which app played which notification sound. It deliberately does NOT include
+//! which app played which notification sound. The same tunnel can restart
+//! PosterBoard so freshly added wallpapers are picked up. It deliberately does NOT include
 //! AirCard's Airlift file-injection exploit — only the pairing + console path.
 //!
 //! All fallible calls return an int32 (0 == OK). Heap strings returned by this
@@ -18,6 +19,8 @@ use std::ffi::{c_char, c_void, CStr, CString};
 mod session;
 #[cfg(any(feature = "device", test))]
 mod syslog_lines;
+#[cfg(any(feature = "device", test))]
+mod process_match;
 #[cfg(feature = "device")]
 mod device;
 
@@ -290,6 +293,54 @@ pub unsafe extern "C" fn gx_syslog_run(
     #[cfg(not(feature = "device"))]
     let result: Result<(), String> = {
         let _ = (pairing_path, line_cb, ctx, &token);
+        Err("device backend not built in this binary".to_owned())
+    };
+
+    session::end(generation);
+
+    match result {
+        Ok(()) => 0,
+        Err(e) => {
+            if !out_error.is_null() {
+                *out_error = cstr(e);
+            }
+            1
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Process restart
+// ---------------------------------------------------------------------------
+
+/// Send SIGTERM to every process whose executable is `bundle_and_name` (for
+/// example `PosterBoard.app/PosterBoard`); launchd starts it again on demand.
+/// BLOCKS for up to about 25 seconds. Cancel with `gx_session_cancel`. No
+/// matching process counts as success, because it reads fresh data on launch.
+/// Returns 0 on success, 1 on error, 3 if the generation is not active.
+///
+/// # Safety
+/// The string arguments must be null or valid C strings; `out_error` must be
+/// null or a writable `*mut c_char`.
+#[no_mangle]
+pub unsafe extern "C" fn gx_process_terminate(
+    generation: u64,
+    pairing_path: *const c_char,
+    bundle_and_name: *const c_char,
+    out_error: *mut *mut c_char,
+) -> i32 {
+    let Some(token) = session::claim(generation) else {
+        if !out_error.is_null() {
+            *out_error = cstr("process session is not active or already in use");
+        }
+        return 3;
+    };
+
+    #[cfg(feature = "device")]
+    let result = device::terminate_process(token, opt_str(pairing_path, ""), opt_str(bundle_and_name, ""));
+    #[cfg(not(feature = "device"))]
+    let result: Result<(), String> = {
+        let _ = (pairing_path, bundle_and_name, &token);
         Err("device backend not built in this binary".to_owned())
     };
 

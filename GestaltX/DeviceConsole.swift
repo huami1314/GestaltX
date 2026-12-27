@@ -151,6 +151,37 @@ final class DeviceConsole: @unchecked Sendable {
         #endif
     }
 
+    // MARK: - Process restart
+
+    /// Stops every process running `executable` ("Bundle.app/Name"); iOS starts
+    /// it again on demand. Needs a Remote Pairing record and a loopback VPN.
+    func terminate(executable: String, pairingPath: String) async throws {
+        #if GXDEVICECONSOLE
+        let g = gx_session_begin()
+        guard g != 0 else { throw DeviceConsoleError.busy }
+        lock.lock(); generation = g; lock.unlock()
+        defer { lock.lock(); if generation == g { generation = 0 }; lock.unlock() }
+
+        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+            DispatchQueue.global(qos: .userInitiated).async {
+                var error: UnsafeMutablePointer<CChar>?
+                let code = pairingPath.withCString { pp in executable.withCString { name in
+                    gx_process_terminate(g, pp, name, &error)
+                } }
+                defer { if let error { gx_string_free(error) } }
+                if code == 0 {
+                    continuation.resume()
+                } else {
+                    continuation.resume(throwing: DeviceConsoleError.failed(Self.string(error)))
+                }
+            }
+        }
+        #else
+        _ = (executable, pairingPath)
+        throw DeviceConsoleError.unavailable
+        #endif
+    }
+
     #if GXDEVICECONSOLE
     private static func string(_ p: UnsafeMutablePointer<CChar>?, _ fallback: String = "") -> String {
         guard let p else { return fallback }

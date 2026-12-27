@@ -111,6 +111,19 @@ char *gx_unix_diag(void);
 char *gx_unix_pair(const char *name, const char *pairing_path);
 char *gx_unix_coredevice(const char *pairing_path);
 
+// ---- Process restart -------------------------------------------------------
+
+// Send SIGTERM to every process whose executable is `bundle_and_name` (for
+// example "PosterBoard.app/PosterBoard"); the system starts it again on demand.
+// Needs a Remote Pairing record and an RSD tunnel. BLOCKS for up to about 25
+// seconds — call off the main thread. No matching process counts as success.
+// Returns 0 on success, 1 on error (out_error set), 3 if the generation is not
+// the active session.
+int32_t gx_process_terminate(uint64_t generation,
+                             const char *pairing_path,
+                             const char *bundle_and_name,
+                             char **out_error);
+
 #ifdef __cplusplus
 }
 #endif

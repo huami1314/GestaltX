@@ -32,6 +32,7 @@ idevice = { git = "https://github.com/jkcoxson/idevice.git", rev = "7bd551c16c6d
   "pair",
   "usbmuxd",
   "syslog_relay",
+  "core_device",
 ] }
 idevice-ffi = { path = "vendor/idevice-ffi", optional = true, features = ["full", "aws-lc"] }
 tokio = { version = "1", optional = true, features = ["rt-multi-thread", "net", "macros", "time", "io-util"] }

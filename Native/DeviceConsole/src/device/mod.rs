@@ -19,6 +19,7 @@ use idevice::provider::{IdeviceProvider, TcpProvider};
 use idevice::remote_pairing::{
     PairableHost, PairableHostInfo, RpPairingFile, RpPairingSocket,
 };
+use idevice::services::core_device::AppServiceClient;
 use idevice::services::lockdown::LockdownClient;
 use idevice::{Idevice, IdeviceService, ReadWrite};
 use tokio::io::AsyncReadExt;
@@ -660,4 +661,59 @@ pub fn run_syslog(
         })
     })
     .and_then(|r| r)
+}
+
+// ---------------------------------------------------------------------------
+// Process restart (CoreDevice app service)
+// ---------------------------------------------------------------------------
+
+const SIGTERM: u32 = 15;
+const TERMINATE_TIMEOUT: std::time::Duration = std::time::Duration::from_secs(25);
+
+pub fn terminate_process(
+    token: Arc<CancelToken>,
+    pairing_path: String,
+    bundle_and_name: String,
+) -> Result<(), String> {
+    run_with_large_stack("gx_process_terminate", move || {
+        idevice_ffi::run_sync_local(async move {
+            tokio::select! {
+                res = tokio::time::timeout(TERMINATE_TIMEOUT, async_terminate(&pairing_path, &bundle_and_name)) => {
+                    res.unwrap_or_else(|_| Err("timed out".to_string()))
+                }
+                _ = token.cancelled() => Err("cancelled".to_string()),
+            }
+        })
+    })
+    .and_then(|r| r)
+}
+
+async fn async_terminate(pairing_path: &str, bundle_and_name: &str) -> Result<(), String> {
+    let pairing_bytes = std::fs::read(pairing_path)
+        .map_err(|e| format!("failed to read pairing file: {e}"))?;
+    let AppDeviceTunnel::Rsd { mut adapter, mut handshake } =
+        connect_tunnel(&pairing_bytes, &Logger::silent()).await?
+    else {
+        // The CoreDevice services are only published over RSD.
+        return Err("process control needs Remote Pairing and a loopback VPN".to_string());
+    };
+    let mut apps = handshake
+        .connect::<AppServiceClient<Box<dyn ReadWrite>>>(&mut adapter)
+        .await
+        .map_err(|e| format!("app service unavailable: {e:?}"))?;
+    let processes = apps
+        .list_processes()
+        .await
+        .map_err(|e| format!("could not list processes: {e:?}"))?;
+    for process in processes {
+        let matched = process
+            .executable_url
+            .is_some_and(|url| crate::process_match::is_executable(&url.relative, bundle_and_name));
+        if matched {
+            apps.send_signal(process.pid, SIGTERM)
+                .await
+                .map_err(|e| format!("could not stop the process: {e:?}"))?;
+        }
+    }
+    Ok(())
 }
