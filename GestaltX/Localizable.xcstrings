@@ -27636,7 +27636,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Импортировать"
+            "value": "Импорт"
           }
         },
         "tr": {
@@ -41569,6 +41569,5630 @@
           "stringUnit": {
             "state": "translated",
             "value": "啟用並複製由 splork 產生的沙盒擴充 Token。其他 Bundle ID（另一份 GestaltX 或其他 hotd0g 工具）可貼上到這裡，無需符合描述檔的精確 App ID 即可執行。需要包含 com.apple.developer.siri entitlement 的簽名描述檔。"
+          }
+        }
+      }
+    },
+    "Dialer Themer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dialer Themer"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拨号键盘主题"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سمات لوحة الاتصال"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temas de teclas"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پوستهٔ شماره‌گیر"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーパッドテーマ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키패드 테마"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Темы клавиш"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş Temaları"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chủ đề phím"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撥號鍵盤主題"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撥號鍵盤主題"
+          }
+        }
+      }
+    },
+    "These wallpapers were applied on a different device. They were not removed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These wallpapers were applied on a different device. They were not removed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些壁纸是在其他设备上应用的，未执行移除。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طُبّقت هذه الخلفيات على جهاز آخر، ولم تُزل."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estos fondos se aplicaron en otro dispositivo. No se han eliminado."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "این تصاویر زمینه روی دستگاه دیگری اعمال شده‌اند و حذف نشدند."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これらの壁紙は別のデバイスで適用されたものであるため、削除しませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다른 기기에서 적용한 배경화면이므로 제거하지 않았습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эти обои были применены на другом устройстве. Они не были удалены."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu duvar kağıtları başka bir cihazda uygulanmış. Kaldırılmadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các hình nền này đã được áp dụng trên thiết bị khác nên chưa được xóa."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這些背景圖片是在其他裝置上套用的，因此未移除。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這些背景圖片是在其他裝置上套用的，因此未移除。"
+          }
+        }
+      }
+    },
+    "There is nothing to restore.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is nothing to restore."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有可恢复的内容。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد شيء لاستعادته."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay nada que restaurar."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "چیزی برای بازگردانی وجود ندارد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元に戻すものはありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복원할 항목이 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Восстанавливать нечего."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geri yüklenecek bir şey yok."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có gì để khôi phục."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有可還原的內容。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有可還原的內容。"
+          }
+        }
+      }
+    },
+    "Original PosterBoard files were restored. Force-close PosterBoard afterward.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original PosterBoard files were restored. Force-close PosterBoard afterward."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PosterBoard 原始文件已恢复，请随后强制关闭 PosterBoard。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت استعادة ملفات PosterBoard الأصلية. أغلق PosterBoard إجباريًا بعد ذلك."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se restauraron los archivos originales de PosterBoard. Después, fuerza el cierre de PosterBoard."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فایل‌های اصلی PosterBoard بازگردانی شدند. پس از آن، PosterBoard را به‌اجبار ببندید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元のPosterBoardファイルを復元しました。続けてPosterBoardを強制終了してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원본 PosterBoard 파일을 복원했습니다. 이제 PosterBoard를 강제 종료하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исходные файлы PosterBoard восстановлены. Затем принудительно закройте PosterBoard."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Özgün PosterBoard dosyaları geri yüklendi. Ardından PosterBoard'u kapanmaya zorlayın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã khôi phục các tệp PosterBoard gốc. Bây giờ hãy buộc đóng PosterBoard."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已還原 PosterBoard 原始檔案，請隨後強制關閉 PosterBoard。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已還原 PosterBoard 原始檔案，請隨後強制關閉 PosterBoard。"
+          }
+        }
+      }
+    },
+    "If this keeps failing, tap Clear Collections and try again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If this keeps failing, tap Clear Collections and try again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果一直失败，请点按“清除合集”后重试。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إذا استمر الفشل، فاضغط «مسح المجموعات» وحاول مرة أخرى."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si sigue fallando, toca Borrar colecciones y vuelve a intentarlo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اگر این خطا ادامه داشت، «پاک کردن مجموعه‌ها» را بزنید و دوباره امتحان کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗が続く場合は、「コレクションを消去」をタップしてからもう一度試してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "계속 실패하면 '컬렉션 지우기'를 탭한 후 다시 시도하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если ошибка повторяется, нажмите «Очистить коллекции» и повторите попытку."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu hata devam ederse Koleksiyonları Temizle'ye dokunun ve tekrar deneyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nếu vẫn thất bại, hãy chạm Đặt lại bộ sưu tập rồi thử lại."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果持續失敗，請點一下「清除合輯」後再試一次。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果持續失敗，請點一下「清除合輯」後再試一次。"
+          }
+        }
+      }
+    },
+    "The system language could not be read. Change the language in Settings and back to refresh collections manually.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The system language could not be read. Change the language in Settings and back to refresh collections manually."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取系统语言。请在“设置”中切换到其他语言再切换回来，以手动刷新合集。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت قراءة لغة النظام. غيّر اللغة من الإعدادات ثم أعدها كما كانت لتحديث المجموعات يدويًا."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo leer el idioma del sistema. Cambia el idioma en Ajustes y vuelve al anterior para actualizar las colecciones manualmente."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زبان سیستم خوانده نشد. برای تازه‌سازی دستی مجموعه‌ها، زبان را در تنظیمات تغییر دهید و دوباره به زبان قبلی برگردانید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムの言語を読み取れませんでした。「設定」で言語を別のものに変更してから元に戻し、コレクションを手動で更新してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 언어를 읽을 수 없습니다. 설정에서 언어를 변경했다가 다시 되돌려 컬렉션을 수동으로 새로고침하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать язык системы. Чтобы обновить коллекции вручную, смените язык в Настройках и верните прежний."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem dili okunamadı. Koleksiyonları elle yenilemek için Ayarlar'da dili değiştirip eski dile geri dönün."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể đọc ngôn ngữ hệ thống. Hãy đổi ngôn ngữ trong Cài đặt rồi đổi lại để làm mới bộ sưu tập thủ công."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法讀取系統語言。請在「設定」中切換到其他語言再切換回來，以手動重新整理合輯。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法讀取系統語言。請在「設定」中切換到其他語言再切換回來，以手動重新整理合輯。"
+          }
+        }
+      }
+    },
+    "Collections cleared. PosterBoard will refresh automatically. Apply your wallpaper again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collections cleared. PosterBoard will refresh automatically. Apply your wallpaper again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合集已清除。PosterBoard 将自动刷新，请重新应用壁纸。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مُسحت المجموعات. سيُحدَّث PosterBoard تلقائيًا. طبّق خلفيتك مرة أخرى."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colecciones borradas. PosterBoard se actualizará automáticamente. Vuelve a aplicar tu fondo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مجموعه‌ها پاک شدند. PosterBoard به‌طور خودکار تازه‌سازی می‌شود. تصویر زمینهٔ خود را دوباره اعمال کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コレクションを消去しました。PosterBoardは自動的に更新されます。壁紙をもう一度適用してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컬렉션을 지웠습니다. PosterBoard가 자동으로 새로고침됩니다. 배경화면을 다시 적용하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Коллекции очищены. PosterBoard обновится автоматически. Примените обои ещё раз."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koleksiyonlar temizlendi. PosterBoard otomatik olarak yenilenecek. Duvar kağıdınızı yeniden uygulayın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã đặt lại bộ sưu tập. PosterBoard sẽ tự động làm mới. Hãy áp dụng lại hình nền của bạn."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合輯已清除。PosterBoard 會自動重新整理，請再次套用背景圖片。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合輯已清除。PosterBoard 會自動重新整理，請再次套用背景圖片。"
+          }
+        }
+      }
+    },
+    "The language API could not be called.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The language API could not be called."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法调用语言 API。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر استدعاء واجهة API الخاصة باللغة."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo llamar a la API de idioma."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فراخوانی API زبان ممکن نشد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語APIを呼び出せませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "언어 API를 호출할 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось вызвать API языка."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dil API'si çağrılamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể gọi API ngôn ngữ."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法調用語言 API。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法呼叫語言 API。"
+          }
+        }
+      }
+    },
+    "System language code: %@. In Settings, go to General → Language & Region, switch to another language, then switch back and wait a few minutes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System language code: %@. In Settings, go to General → Language & Region, switch to another language, then switch back and wait a few minutes."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统语言代码：%@。请在“设置”中前往“通用 → 语言与地区”，切换到其他语言，再切换回来并等待几分钟。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز لغة النظام: %@. في الإعدادات، انتقل إلى عام → اللغة والمنطقة، وبدّل إلى لغة أخرى، ثم عُد إلى لغتك وانتظر بضع دقائق."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código de idioma del sistema: %@. En Ajustes, ve a General → Idioma y región, cambia a otro idioma, vuelve al anterior y espera unos minutos."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کد زبان سیستم: %@. در تنظیمات به عمومی → زبان و منطقه بروید، زبان دیگری انتخاب کنید، سپس به زبان قبلی برگردید و چند دقیقه صبر کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムの言語コード：%@。「設定」で「一般」→「言語と地域」に進み、別の言語に切り替えてから元の言語に戻し、数分待ってください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 언어 코드: %@. 설정에서 일반 → 언어 및 지역으로 이동하여 다른 언어로 전환했다가 다시 원래 언어로 되돌린 후 몇 분간 기다리십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Код языка системы: %@. В Настройках откройте «Основные → Язык и регион», переключитесь на другой язык, затем верните прежний и подождите несколько минут."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem dili kodu: %@. Ayarlar'da Genel → Dil ve Bölge bölümüne gidin, başka bir dile geçin, sonra eski dile dönün ve birkaç dakika bekleyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã ngôn ngữ hệ thống: %@. Trong Cài đặt, vào Cài đặt chung → Ngôn ngữ & Vùng, chuyển sang ngôn ngữ khác, rồi chuyển lại và đợi vài phút."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統語言代碼：%@。請在「設定」中前往「一般 → 語言與地區」，切換到其他語言，再切換回來並等待幾分鐘。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統語言代碼：%@。請在「設定」中前往「一般 → 語言與地區」，切換到其他語言，再切換回來並等待幾分鐘。"
+          }
+        }
+      }
+    },
+    "You can add up to %d videos.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can add up to %d videos."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多可添加 %d 个视频。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يمكنك إضافة ما يصل إلى %d من مقاطع الفيديو."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes añadir hasta %d videos."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حداکثر %d ویدیو می‌توانید اضافه کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオは最大%d本まで追加できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오는 최대 %d개까지 추가할 수 있습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Можно добавить не более %d видео."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En fazla %d video ekleyebilirsiniz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn có thể thêm tối đa %d video."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多可加入 %d 段影片。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多可加入 %d 部影片。"
+          }
+        }
+      }
+    },
+    "The video could not be read.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The video could not be read."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取视频。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت قراءة الفيديو."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo leer el video."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیو خوانده نشد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオを読み取れませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오를 읽을 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать видео."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video okunamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể đọc video."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法讀取影片。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法讀取影片。"
+          }
+        }
+      }
+    },
+    "The video you imported is too long! Your video must be %d seconds or less.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The video you imported is too long! Your video must be %d seconds or less."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入的视频太长！视频时长不能超过 %d 秒。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفيديو الذي استوردته طويل جدًا! يجب أن تكون مدته %d ثانية أو أقل."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡El video que importaste es demasiado largo! Debe durar %d segundos o menos."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیویی که وارد کردید خیلی طولانی است! مدت ویدیو باید %d ثانیه یا کمتر باشد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インポートしたビデオが長すぎます。ビデオは%d秒以内にしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가져온 비디오가 너무 깁니다. 비디오는 %d초 이하여야 합니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортированное видео слишком длинное! Его длительность должна быть не более %d с."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçe aktardığınız video çok uzun! Videonuz en fazla %d saniye olmalıdır."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video bạn đã nhập quá dài! Video phải dài không quá %d giây."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入的影片太長！影片長度不能超過 %d 秒。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入的影片太長！影片長度不能超過 %d 秒。"
+          }
+        }
+      }
+    },
+    "Generating video %d of %d…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generating video %d of %d…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在生成视频 %d/%d…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ إنشاء الفيديو %d من %d…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generando video %d de %d…"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در حال ساخت ویدیوی %d از %d…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオを生成中（%d/%d）…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오 생성 중(%d/%d)…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создание видео %d из %d…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video %d/%d oluşturuluyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tạo video %d/%d…"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在產生影片 %d/%d…"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在產生影片 %d/%d…"
+          }
+        }
+      }
+    },
+    "Frame %d of ~%d": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frame %d of ~%d"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %d 帧，共约 %d 帧"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإطار %d من نحو %d"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotograma %d de ~%d"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فریم %d از حدود %d"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フレーム %d/約%d"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프레임 %d/약 %d"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кадр %d из ~%d"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kare %d/~%d"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khung hình %d/~%d"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %d 個影格，共約 %d 個"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %d 個影格，共約 %d 個"
+          }
+        }
+      }
+    },
+    "Saving wallpaper pack…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving wallpaper pack…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在保存壁纸包…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ حفظ حزمة الخلفيات…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardando paquete de fondos…"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در حال ذخیرهٔ بستهٔ تصویر زمینه…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁紙パックを保存中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "배경화면 팩 저장 중…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранение набора обоев…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duvar kağıdı paketi kaydediliyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang lưu gói hình nền…"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在儲存背景圖片套件…"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在儲存背景圖片套件…"
+          }
+        }
+      }
+    },
+    "Video Wallpaper %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video Wallpaper %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频壁纸 %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خلفية فيديو %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fondo de video %@"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصویر زمینهٔ ویدیویی %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオ壁紙 %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오 배경화면 %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видеообои %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video Duvar Kağıdı %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hình nền video %@"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片背景圖片 %@"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片背景圖片 %@"
+          }
+        }
+      }
+    },
+    "Applying…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applying…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在应用…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ التطبيق…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicando…"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در حال اعمال…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "適用中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "적용 중…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применение…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulanıyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang áp dụng…"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在套用…"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在套用…"
+          }
+        }
+      }
+    },
+    "Video wallpaper added. Open the wallpaper gallery to select it. If it does not appear, tap Clear Collections, then restart PosterBoard or respring.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video wallpaper added. Open the wallpaper gallery to select it. If it does not appear, tap Clear Collections, then restart PosterBoard or respring."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频壁纸已添加，请打开壁纸图库选择。若未出现，请点按“清除合集”，然后重新启动 PosterBoard 或执行注销。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُضيفت خلفية الفيديو. افتح معرض الخلفيات لاختيارها. وإذا لم تظهر، فاضغط «مسح المجموعات»، ثم أعد تشغيل PosterBoard أو أعد تحميل الواجهة."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fondo de video añadido. Abre la galería de fondos para seleccionarlo. Si no aparece, toca Borrar colecciones y luego reinicia PosterBoard o haz respring."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصویر زمینهٔ ویدیویی اضافه شد. برای انتخاب آن، گالری تصاویر زمینه را باز کنید. اگر نمایش داده نشد، «پاک کردن مجموعه‌ها» را بزنید، سپس PosterBoard را دوباره راه‌اندازی کنید یا ری‌اسپرینگ کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオ壁紙を追加しました。壁紙ギャラリーを開いて選択してください。表示されない場合は「コレクションを消去」をタップしてから、PosterBoardを再起動するかRespringしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오 배경화면을 추가했습니다. 배경화면 갤러리를 열어 선택하십시오. 표시되지 않으면 '컬렉션 지우기'를 탭한 후 PosterBoard를 다시 시작하거나 리스프링하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видеообои добавлены. Откройте галерею обоев, чтобы выбрать их. Если они не появились, нажмите «Очистить коллекции», затем перезапустите PosterBoard или выполните респринг."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video duvar kağıdı eklendi. Seçmek için duvar kağıdı galerisini açın. Görünmezse Koleksiyonları Temizle'ye dokunun, sonra PosterBoard'u yeniden başlatın veya respring yapın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã thêm hình nền video. Mở bộ sưu tập hình nền để chọn. Nếu chưa thấy, hãy chạm Đặt lại bộ sưu tập, sau đó khởi động lại PosterBoard hoặc respring."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已新增影片背景圖片，請開啟背景圖片圖庫選取。若未出現，請點一下「清除合輯」，然後重新啟動 PosterBoard 或執行註銷。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已新增影片背景圖片，請開啟背景圖片圖庫選取。若未出現，請點一下「清除合輯」，然後重新啟動 PosterBoard 或執行登出。"
+          }
+        }
+      }
+    },
+    "Video wallpaper saved to Wallpaper Settings. Tap Apply on it when you're ready.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video wallpaper saved to Wallpaper Settings. Tap Apply on it when you're ready."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频壁纸已保存到“壁纸设置”。准备好后，请点按该壁纸的“应用”。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حُفظت خلفية الفيديو في «إعدادات الخلفية». اضغط «تطبيق» عليها عندما تكون جاهزًا."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fondo de video guardado en Ajustes de fondo de pantalla. Toca Aplicar en él cuando estés listo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصویر زمینهٔ ویدیویی در «تنظیمات تصویر زمینه» ذخیره شد. هر وقت آماده بودید، «اعمال» را برای آن بزنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオ壁紙を「壁紙設定」に保存しました。準備ができたら、その壁紙の「適用」をタップしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오 배경화면을 배경화면 설정에 저장했습니다. 준비되면 해당 배경화면의 '적용'을 탭하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видеообои сохранены в разделе «Настройки обоев». Нажмите рядом с ними «Применить», когда будете готовы."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video duvar kağıdı, Duvar Kağıdı Ayarları'na kaydedildi. Hazır olduğunuzda üzerindeki Uygula'ya dokunun."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã lưu hình nền video vào Cài đặt hình nền. Hãy chạm Áp dụng ở hình nền đó khi bạn sẵn sàng."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片背景圖片已儲存至「背景圖片設定」。準備好後，請點一下該背景圖片的「應用」。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片背景圖片已儲存至「背景圖片設定」。準備好後，請點一下該背景圖片的「應用」。"
+          }
+        }
+      }
+    },
+    "The pack was saved in Wallpaper Settings. Tap Apply on it after you Clear Collections, rather than creating it again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The pack was saved in Wallpaper Settings. Tap Apply on it after you Clear Collections, rather than creating it again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁纸包已保存在“壁纸设置”中。请先执行“清除合集”，再点按该壁纸包的“应用”，无需重新创建。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حُفظت الحزمة في «إعدادات الخلفية». اضغط «تطبيق» عليها بعد «مسح المجموعات» بدلًا من إنشائها مرة أخرى."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El paquete se guardó en Ajustes de fondo de pantalla. Toca Aplicar en él después de usar Borrar colecciones, en lugar de crearlo de nuevo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بسته در «تنظیمات تصویر زمینه» ذخیره شد. به‌جای ساخت دوبارهٔ آن، پس از «پاک کردن مجموعه‌ها»، «اعمال» را برای همان بسته بزنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パックは「壁紙設定」に保存されています。作り直さずに、「コレクションを消去」を実行してからそのパックの「適用」をタップしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "팩이 배경화면 설정에 저장되었습니다. 다시 만들지 말고 '컬렉션 지우기'를 실행한 후 해당 팩의 '적용'을 탭하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Набор сохранён в разделе «Настройки обоев». Не создавайте его заново: сначала нажмите «Очистить коллекции», а затем «Применить» рядом с набором."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paket, Duvar Kağıdı Ayarları'na kaydedildi. Yeniden oluşturmak yerine, Koleksiyonları Temizle'yi kullandıktan sonra paketteki Uygula'ya dokunun."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói đã được lưu trong Cài đặt hình nền. Hãy chạm Áp dụng ở gói đó sau khi dùng Đặt lại bộ sưu tập, thay vì tạo lại gói."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "套件已儲存在「背景圖片設定」中。請先執行「清除合輯」，再點一下該套件的「應用」，毋須重新建立。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "套件已儲存在「背景圖片設定」中。請先執行「清除合輯」，再點一下該套件的「應用」，無需重新建立。"
+          }
+        }
+      }
+    },
+    "Videos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مقاطع الفيديو"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیوها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видео"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videolar"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片"
+          }
+        }
+      }
+    },
+    "Turn up to %d short videos into a live wallpaper pack.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn up to %d short videos into a live wallpaper pack."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将最多 %d 个短视频制作成动态壁纸包。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حوّل ما يصل إلى %d من مقاطع الفيديو القصيرة إلى حزمة خلفيات متحركة."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convierte hasta %d videos cortos en un paquete de fondos animados."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حداکثر %d ویدیوی کوتاه را به یک بستهٔ تصویر زمینهٔ متحرک تبدیل کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大%d本の短いビデオをライブ壁紙パックに変換します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "짧은 비디오를 최대 %d개까지 라이브 배경화면 팩으로 만듭니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Превратите короткие видео (не более %d) в набор живых обоев."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En fazla %d kısa videoyu canlı duvar kağıdı paketine dönüştürün."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biến tối đa %d video ngắn thành một gói hình nền động."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將最多 %d 段短片製作成動態背景圖片套件。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將最多 %d 部短片製作成動態背景圖片套件。"
+          }
+        }
+      }
+    },
+    "Clear Collections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Collections"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除合集"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح المجموعات"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar colecciones"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاک کردن مجموعه‌ها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コレクションを消去"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컬렉션 지우기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить коллекции"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koleksiyonları Temizle"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại bộ sưu tập"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除合輯"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除合輯"
+          }
+        }
+      }
+    },
+    "Clear Collections is Pocket Poster's Reset Collections: it re-applies your current system language so PosterBoard rebuilds its wallpaper collections. Use it when Apply fails because a file already exists, or new wallpapers don't show up. Restore Original removes only wallpapers GestaltX added and restores the first PosterBoard defaults backup.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Collections is Pocket Poster's Reset Collections: it re-applies your current system language so PosterBoard rebuilds its wallpaper collections. Use it when Apply fails because a file already exists, or new wallpapers don't show up. Restore Original removes only wallpapers GestaltX added and restores the first PosterBoard defaults backup."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“清除合集”即 Pocket Poster 的“重置‘收藏’”：它会重新应用当前系统语言，使 PosterBoard 重建壁纸合集。当因文件已存在而应用失败，或新壁纸未显示时，请使用此功能。“恢复原值”仅移除 GestaltX 添加的壁纸，并恢复首次备份的 PosterBoard 偏好设置。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«مسح المجموعات» هو نفسه Reset Collections في Pocket Poster: يعيد تطبيق لغة النظام الحالية ليعيد PosterBoard بناء مجموعات الخلفيات. استخدمه عندما يفشل «تطبيق» بسبب وجود ملف مسبقًا، أو عندما لا تظهر الخلفيات الجديدة. أما «استعادة الأصل» فيزيل فقط الخلفيات التي أضافها GestaltX ويستعيد أول نسخة احتياطية لتفضيلات PosterBoard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar colecciones equivale a Reset Collections de Pocket Poster: vuelve a aplicar el idioma actual del sistema para que PosterBoard reconstruya sus colecciones de fondos. Úsalo cuando Aplicar falle porque un archivo ya existe o cuando no aparezcan los fondos nuevos. Restaurar original elimina solo los fondos que añadió GestaltX y restaura el primer respaldo de las preferencias de PosterBoard."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«پاک کردن مجموعه‌ها» همان Reset Collections در Pocket Poster است: زبان فعلی سیستم را دوباره اعمال می‌کند تا PosterBoard مجموعه‌های تصویر زمینهٔ خود را از نو بسازد. وقتی «اعمال» به این دلیل که فایلی از قبل وجود دارد ناموفق می‌شود یا تصاویر زمینهٔ جدید نمایش داده نمی‌شوند، از آن استفاده کنید. «بازگردانی مقدار اصلی» فقط تصاویر زمینه‌ای را که GestaltX اضافه کرده حذف می‌کند و نخستین نسخهٔ پشتیبان تنظیمات PosterBoard را بازمی‌گرداند."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「コレクションを消去」はPocket PosterのReset Collectionsと同じ機能です。現在のシステム言語を再適用し、PosterBoardに壁紙コレクションを再構築させます。ファイルがすでに存在するために「適用」が失敗する場合や、新しい壁紙が表示されない場合に使用してください。「元に戻す」は、GestaltXが追加した壁紙のみを削除し、PosterBoardの設定（defaults）の最初のバックアップを復元します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "'컬렉션 지우기'는 Pocket Poster의 Reset Collections와 같은 기능으로, 현재 시스템 언어를 다시 적용하여 PosterBoard가 배경화면 컬렉션을 다시 구성하게 합니다. 파일이 이미 존재하여 '적용'에 실패하거나 새 배경화면이 표시되지 않을 때 사용하십시오. '원본 복원'은 GestaltX가 추가한 배경화면만 제거하고 PosterBoard 설정(defaults)의 최초 백업을 복원합니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Очистить коллекции» — это функция Reset Collections из Pocket Poster: она повторно применяет текущий язык системы, чтобы PosterBoard заново создал коллекции обоев. Используйте её, если «Применить» не срабатывает из-за уже существующего файла или новые обои не появляются. «Вернуть исходное значение» удаляет только обои, добавленные GestaltX, и восстанавливает первую резервную копию настроек PosterBoard."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koleksiyonları Temizle, Pocket Poster'daki Reset Collections işlevidir: PosterBoard'un duvar kağıdı koleksiyonlarını yeniden oluşturması için geçerli sistem dilinizi yeniden uygular. Bir dosya zaten var olduğu için Uygula başarısız olduğunda veya yeni duvar kağıtları görünmediğinde kullanın. Özgünü Geri Yükle, yalnızca GestaltX'in eklediği duvar kağıtlarını kaldırır ve PosterBoard tercihlerinin ilk yedeğini geri yükler."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại bộ sưu tập chính là Reset Collections của Pocket Poster: thao tác này áp dụng lại ngôn ngữ hệ thống hiện tại để PosterBoard dựng lại các bộ sưu tập hình nền. Hãy dùng khi Áp dụng thất bại vì tệp đã tồn tại hoặc khi hình nền mới không xuất hiện. Khôi phục giá trị gốc chỉ xóa các hình nền do GestaltX thêm vào và khôi phục bản sao lưu cài đặt (defaults) đầu tiên của PosterBoard."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「清除合輯」即 Pocket Poster 的「重設收藏」：它會重新套用目前的系統語言，讓 PosterBoard 重建背景圖片合輯。若因檔案已存在而套用失敗，或新的背景圖片未顯示，請使用此功能。「還原原值」只會移除 GestaltX 新增的背景圖片，並還原首次備份的 PosterBoard 偏好設定。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「清除合輯」即 Pocket Poster 的「重設收藏」：它會重新套用目前的系統語言，讓 PosterBoard 重建背景圖片合輯。若因檔案已存在而套用失敗，或新的背景圖片未顯示，請使用此功能。「還原原值」只會移除 GestaltX 新增的背景圖片，並還原首次備份的 PosterBoard 偏好設定。"
+          }
+        }
+      }
+    },
+    "Clear Collections?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Collections?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除合集？"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد مسح المجموعات؟"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar colecciones?"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مجموعه‌ها پاک شوند؟"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コレクションを消去しますか？"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컬렉션을 지우겠습니까?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить коллекции?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koleksiyonlar temizlensin mi?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại bộ sưu tập?"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除合輯？"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除合輯？"
+          }
+        }
+      }
+    },
+    "GestaltX re-applies your current language (%@) so PosterBoard refreshes its collections. Existing wallpapers are kept; the screen may briefly refresh.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX re-applies your current language (%@) so PosterBoard refreshes its collections. Existing wallpapers are kept; the screen may briefly refresh."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX 会重新应用当前语言（%@），使 PosterBoard 刷新合集。现有壁纸会保留，屏幕可能会短暂刷新。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعيد GestaltX تطبيق لغتك الحالية (%@) ليحدّث PosterBoard مجموعاته. تبقى الخلفيات الحالية كما هي؛ وقد تُحدَّث الشاشة لفترة وجيزة."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX vuelve a aplicar tu idioma actual (%@) para que PosterBoard actualice sus colecciones. Los fondos existentes se conservan; la pantalla puede actualizarse brevemente."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX زبان فعلی شما (%@) را دوباره اعمال می‌کند تا PosterBoard مجموعه‌های خود را تازه‌سازی کند. تصاویر زمینهٔ موجود حفظ می‌شوند؛ ممکن است صفحه برای لحظه‌ای تازه‌سازی شود."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltXが現在の言語（%@）を再適用し、PosterBoardがコレクションを更新します。既存の壁紙は保持されます。画面が一時的に更新される場合があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX가 현재 언어(%@)를 다시 적용하여 PosterBoard가 컬렉션을 새로고침하게 합니다. 기존 배경화면은 유지되며, 화면이 잠시 새로고침될 수 있습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX повторно применит текущий язык (%@), чтобы PosterBoard обновил коллекции. Существующие обои сохранятся; экран может ненадолго обновиться."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX, PosterBoard'un koleksiyonlarını yenilemesi için geçerli dilinizi (%@) yeniden uygular. Mevcut duvar kağıtları korunur; ekran kısa süreliğine yenilenebilir."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX áp dụng lại ngôn ngữ hiện tại (%@) để PosterBoard làm mới các bộ sưu tập. Hình nền hiện có được giữ nguyên; màn hình có thể làm mới trong giây lát."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX 會重新套用目前的語言（%@），讓 PosterBoard 重新整理合輯。現有背景圖片會保留，螢幕可能會短暫重新整理。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX 會重新套用目前的語言（%@），讓 PosterBoard 重新整理合輯。現有背景圖片會保留，螢幕可能會短暫重新整理。"
+          }
+        }
+      }
+    },
+    "Restore only wallpaper descriptors GestaltX added, and the first PosterBoard defaults backup. Force-close PosterBoard afterward.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore only wallpaper descriptors GestaltX added, and the first PosterBoard defaults backup. Force-close PosterBoard afterward."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅移除 GestaltX 添加的壁纸描述符，并恢复首次备份的 PosterBoard 偏好设置。请随后强制关闭 PosterBoard。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لن تُزال إلا واصفات الخلفيات التي أضافها GestaltX، وستُستعاد أول نسخة احتياطية لتفضيلات PosterBoard. أغلق PosterBoard إجباريًا بعد ذلك."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo se eliminarán los descriptores de fondos que añadió GestaltX y se restaurará el primer respaldo de las preferencias de PosterBoard. Después, fuerza el cierre de PosterBoard."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فقط توصیفگرهای تصویر زمینه‌ای که GestaltX اضافه کرده حذف می‌شوند و نخستین نسخهٔ پشتیبان تنظیمات PosterBoard بازگردانی می‌شود. پس از آن، PosterBoard را به‌اجبار ببندید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltXが追加した壁紙ディスクリプタのみを元に戻し、PosterBoardの設定（defaults）の最初のバックアップを復元します。その後、PosterBoardを強制終了してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GestaltX가 추가한 배경화면 디스크립터만 되돌리고 PosterBoard 설정(defaults)의 최초 백업을 복원합니다. 복원 후 PosterBoard를 강제 종료하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будут удалены только дескрипторы обоев, добавленные GestaltX, и восстановлена первая резервная копия настроек PosterBoard. Затем принудительно закройте PosterBoard."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yalnızca GestaltX'in eklediği duvar kağıdı tanımlayıcıları kaldırılır ve PosterBoard tercihlerinin ilk yedeği geri yüklenir. Ardından PosterBoard'u kapanmaya zorlayın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ hoàn nguyên các bộ mô tả hình nền do GestaltX thêm vào và khôi phục bản sao lưu cài đặt (defaults) đầu tiên của PosterBoard. Sau đó hãy buộc đóng PosterBoard."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只移除 GestaltX 新增的背景圖片描述項，並還原首次備份的 PosterBoard 偏好設定。請隨後強制關閉 PosterBoard。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅移除 GestaltX 新增的背景圖片描述項，並還原首次備份的 PosterBoard 偏好設定。請隨後強制關閉 PosterBoard。"
+          }
+        }
+      }
+    },
+    "Classic pairing imported. Direct loopback (no VPN) is now active.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic pairing imported. Direct loopback (no VPN) is now active."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "传统配对已导入，直连回路（无 VPN）现已启用。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استُورد الاقتران التقليدي. الاتصال الارتدادي المباشر (بدون VPN) نشط الآن."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emparejamiento clásico importado. El bucle local directo (sin VPN) ya está activo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جفت‌سازی کلاسیک وارد شد. اتصال حلقه‌ای مستقیم (بدون VPN) اکنون فعال است."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "従来方式のペアリングを読み込みました。直接ループバック（VPNなし）が有効になりました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "클래식 페어링을 가져왔습니다. 이제 직접 루프백(VPN 없음)이 활성화되었습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Классическое сопряжение импортировано. Прямое петлевое подключение (без VPN) теперь активно."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klasik eşleştirme içe aktarıldı. Doğrudan loopback (VPN'siz) artık etkin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã nhập ghép nối cổ điển. Vòng lặp trực tiếp (không cần VPN) hiện đang hoạt động."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "傳統配對已匯入，直連回路（無 VPN）現已啟用。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "傳統配對已匯入，直連回路（無 VPN）現已啟用。"
+          }
+        }
+      }
+    },
+    "Imported pairing removed. Back to RemotePairing + VPN.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported pairing removed. Back to RemotePairing + VPN."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入的配对已移除，已恢复为 RemotePairing + VPN。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُزيل الاقتران المستورد. تمت العودة إلى RemotePairing + VPN."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emparejamiento importado eliminado. Se vuelve a usar RemotePairing + VPN."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جفت‌سازی واردشده حذف شد. بازگشت به RemotePairing + VPN انجام شد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読み込んだペアリングを削除しました。RemotePairing + VPNに戻ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가져온 페어링을 제거했습니다. RemotePairing + VPN으로 돌아갑니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортированное сопряжение удалено. Снова используется RemotePairing + VPN."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçe aktarılan eşleştirme kaldırıldı. RemotePairing + VPN'e dönüldü."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa ghép nối đã nhập. Quay lại RemotePairing + VPN."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入的配對已移除，已恢復為 RemotePairing + VPN。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入的配對已移除，已恢復為 RemotePairing + VPN。"
+          }
+        }
+      }
+    },
+    "Classic lockdown pairing imported — direct loopback (no VPN) is active.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic lockdown pairing imported — direct loopback (no VPN) is active."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "传统 lockdown 配对已导入，直连回路（无 VPN）已启用。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استُورد اقتران lockdown التقليدي — الاتصال الارتدادي المباشر (بدون VPN) نشط."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emparejamiento clásico de lockdown importado: el bucle local directo (sin VPN) está activo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جفت‌سازی کلاسیک lockdown وارد شد — اتصال حلقه‌ای مستقیم (بدون VPN) فعال است."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "従来方式のlockdownペアリングを読み込み済みです。直接ループバック（VPNなし）が有効です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "클래식 lockdown 페어링을 가져왔습니다. 직접 루프백(VPN 없음)이 활성화되어 있습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Классическое сопряжение lockdown импортировано — прямое петлевое подключение (без VPN) активно."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klasik lockdown eşleştirmesi içe aktarıldı — doğrudan loopback (VPN'siz) etkin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã nhập ghép nối lockdown cổ điển — vòng lặp trực tiếp (không cần VPN) đang hoạt động."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "傳統 lockdown 配對已匯入，直連回路（無 VPN）已啟用。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "傳統 lockdown 配對已匯入，直連回路（無 VPN）已啟用。"
+          }
+        }
+      }
+    },
+    "Remove Imported Pairing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Imported Pairing"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除导入的配对"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة الاقتران المستورد"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar emparejamiento importado"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف جفت‌سازی واردشده"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読み込んだペアリングを削除"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가져온 페어링 제거"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить импортированное сопряжение"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İçe Aktarılan Eşleştirmeyi Kaldır"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa ghép nối đã nhập"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除匯入的配對"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除匯入的配對"
+          }
+        }
+      }
+    },
+    "Import Mac Pairing File": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Mac Pairing File"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入 Mac 配对文件"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد ملف اقتران Mac"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar archivo de emparejamiento de Mac"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وارد کردن فایل جفت‌سازی Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Macのペアリングファイルを読み込む"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 페어링 파일 가져오기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импорт файла сопряжения с Mac"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac Eşleştirme Dosyasını İçe Aktar"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập tệp ghép nối từ máy Mac"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入 Mac 配對檔案"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入 Mac 配對檔案"
+          }
+        }
+      }
+    },
+    "Direct Loopback (No VPN)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direct Loopback (No VPN)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直连回路（无 VPN）"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال ارتدادي مباشر (بدون VPN)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bucle local directo (sin VPN)"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتصال حلقه‌ای مستقیم (بدون VPN)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直接ループバック（VPNなし）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "직접 루프백(VPN 없음)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прямое петлевое подключение (без VPN)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doğrudan Loopback (VPN'siz)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vòng lặp trực tiếp (không cần VPN)"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直連回路（無 VPN）"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直連回路（無 VPN）"
+          }
+        }
+      }
+    },
+    "Import the classic lockdown pairing record extracted on a Mac (/var/db/lockdown/<UDID>.plist). With it, GestaltX talks to lockdownd on this phone over the mapped-IPv6 loopback — no LocalDevVPN needed. Remove it to go back to RemotePairing + VPN.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import the classic lockdown pairing record extracted on a Mac (/var/db/lockdown/<UDID>.plist). With it, GestaltX talks to lockdownd on this phone over the mapped-IPv6 loopback — no LocalDevVPN needed. Remove it to go back to RemotePairing + VPN."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入从 Mac 提取的传统 lockdown 配对记录（/var/db/lockdown/<UDID>.plist）。导入后，GestaltX 会通过经映射的 IPv6 回路与本机的 lockdownd 通信，无需 LocalDevVPN。移除该记录即可恢复为 RemotePairing + VPN。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استورد سجل اقتران lockdown التقليدي المستخرج من جهاز Mac (‎/var/db/lockdown/<UDID>.plist). باستخدامه، يتواصل GestaltX مع lockdownd على هذا الهاتف عبر الاتصال الارتدادي بعنوان IPv6 المعيَّن (mapped)، دون الحاجة إلى LocalDevVPN. أزِله للعودة إلى RemotePairing + VPN."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importa el registro de emparejamiento clásico de lockdown extraído en una Mac (/var/db/lockdown/<UDID>.plist). Con él, GestaltX se comunica con lockdownd en este teléfono mediante el bucle local con IPv6 mapeado, sin necesidad de LocalDevVPN. Elimínalo para volver a RemotePairing + VPN."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رکورد جفت‌سازی کلاسیک lockdown را که روی Mac استخراج شده است (‎/var/db/lockdown/<UDID>.plist) وارد کنید. با آن، GestaltX از طریق اتصال حلقه‌ای IPv6 نگاشت‌شده (mapped) با lockdownd روی همین تلفن ارتباط برقرار می‌کند و به LocalDevVPN نیازی نیست. برای بازگشت به RemotePairing + VPN آن را حذف کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Macで抽出した従来方式のlockdownペアリングレコード（/var/db/lockdown/<UDID>.plist）を読み込みます。これにより、GestaltXはマップされたIPv6ループバック経由でこのiPhoneのlockdowndと通信でき、LocalDevVPNは不要になります。RemotePairing + VPNに戻すには、このレコードを削除してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac에서 추출한 클래식 lockdown 페어링 기록(/var/db/lockdown/<UDID>.plist)을 가져오십시오. 이 기록이 있으면 GestaltX가 매핑된 IPv6 루프백을 통해 이 iPhone의 lockdownd와 통신하므로 LocalDevVPN이 필요하지 않습니다. RemotePairing + VPN으로 돌아가려면 제거하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортируйте классическую запись сопряжения lockdown, извлечённую на Mac (/var/db/lockdown/<UDID>.plist). С ней GestaltX обращается к lockdownd на этом телефоне через петлевой интерфейс с сопоставленным адресом IPv6 — LocalDevVPN не нужен. Удалите её, чтобы вернуться к RemotePairing + VPN."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac'te çıkarılan klasik lockdown eşleştirme kaydını (/var/db/lockdown/<UDID>.plist) içe aktarın. Bu kayıtla GestaltX, bu telefondaki lockdownd ile mapped IPv6 loopback'i üzerinden iletişim kurar; LocalDevVPN gerekmez. RemotePairing + VPN'e dönmek için kaydı kaldırın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập bản ghi ghép nối lockdown cổ điển được trích xuất trên máy Mac (/var/db/lockdown/<UDID>.plist). Nhờ đó, GestaltX giao tiếp với lockdownd trên iPhone này qua vòng lặp IPv6 ánh xạ — không cần LocalDevVPN. Xóa bản ghi để quay lại RemotePairing + VPN."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入從 Mac 取出的傳統 lockdown 配對記錄（/var/db/lockdown/<UDID>.plist）。匯入後，GestaltX 會透過經映射的 IPv6 回路與本機的 lockdownd 通訊，毋須 LocalDevVPN。移除該記錄即可恢復為 RemotePairing + VPN。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入從 Mac 取出的傳統 lockdown 配對記錄（/var/db/lockdown/<UDID>.plist）。匯入後，GestaltX 會透過經映射的 IPv6 回路與本機的 lockdownd 通訊，無需 LocalDevVPN。移除該記錄即可恢復為 RemotePairing + VPN。"
+          }
+        }
+      }
+    },
+    "Locating Phone container…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locating Phone container…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在定位“电话”容器…"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ تحديد موقع حاوية تطبيق الهاتف…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando el contenedor de Teléfono…"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "در حال یافتن محفظهٔ برنامهٔ تلفن…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「電話」のコンテナを検索中…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전화 앱 컨테이너를 찾는 중…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск контейнера приложения «Телефон»…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon konteyneri aranıyor…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tìm vùng chứa của ứng dụng Điện thoại…"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在尋找「電話」容器…"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在尋找「電話」容器…"
+          }
+        }
+      }
+    },
+    "The Phone app container could not be located. Try again after the device is unlocked.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Phone app container could not be located. Try again after the device is unlocked."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能定位“电话”App 的容器，请在设备解锁后重试。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر العثور على حاوية تطبيق الهاتف. حاول مرة أخرى بعد فتح قفل الجهاز."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró el contenedor de la app Teléfono. Vuelve a intentarlo cuando el dispositivo esté desbloqueado."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفظهٔ برنامهٔ تلفن پیدا نشد. پس از باز شدن قفل دستگاه دوباره امتحان کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「電話」アプリのコンテナが見つかりませんでした。デバイスのロックを解除してから、もう一度試してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전화 앱 컨테이너를 찾을 수 없습니다. 기기의 잠금을 해제한 후 다시 시도하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось найти контейнер приложения «Телефон». Повторите попытку после разблокировки устройства."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon uygulamasının konteyneri bulunamadı. Cihazın kilidi açıldıktan sonra tekrar deneyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy vùng chứa của ứng dụng Điện thoại. Hãy thử lại sau khi mở khóa thiết bị."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法找到「電話」App 的容器，請在裝置解鎖後再試一次。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法找到「電話」App 的容器，請在裝置解鎖後再試一次。"
+          }
+        }
+      }
+    },
+    "The Phone app container could not be opened for writing.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Phone app container could not be opened for writing."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法以写入方式打开“电话”App 的容器。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر فتح حاوية تطبيق الهاتف للكتابة."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo abrir el contenedor de la app Teléfono para escribir en él."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفظهٔ برنامهٔ تلفن برای نوشتن باز نشد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「電話」アプリのコンテナを書き込み用に開けませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전화 앱 컨테이너를 쓰기용으로 열 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось открыть контейнер приложения «Телефон» для записи."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon uygulamasının konteyneri yazma için açılamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể mở vùng chứa của ứng dụng Điện thoại để ghi."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法以寫入方式開啟「電話」App 的容器。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法以寫入方式開啟「電話」App 的容器。"
+          }
+        }
+      }
+    },
+    "Some dialer keys could not be written. Try again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some dialer keys could not be written. Try again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分拨号按键无法写入，请重试。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت كتابة بعض أزرار لوحة الاتصال. حاول مرة أخرى."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron escribir algunas teclas del marcador. Vuelve a intentarlo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برخی دکمه‌های شماره‌گیر نوشته نشدند. دوباره امتحان کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーパッドの一部のキーを書き込めませんでした。もう一度試してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일부 키패드 키 쓰기에 실패했습니다. 다시 시도하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось записать некоторые клавиши номеронабирателя. Повторите попытку."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş takımındaki bazı tuşlar yazılamadı. Tekrar deneyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể ghi một số phím của bàn phím số. Hãy thử lại."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分撥號按鍵無法寫入，請再試一次。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "部分撥號按鍵無法寫入，請再試一次。"
+          }
+        }
+      }
+    },
+    "Failed to reset dialer keys.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to reset dialer keys."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置拨号按键失败。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشلت إعادة تعيين أزرار لوحة الاتصال."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron restablecer las teclas del marcador."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بازنشانی دکمه‌های شماره‌گیر ناموفق بود."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーパッドのキーをリセットできませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키패드 키를 재설정하지 못했습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось сбросить клавиши номеронабирателя."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş takımının tuşları sıfırlanamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể đặt lại các phím của bàn phím số."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法重設撥號按鍵。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法重置撥號按鍵。"
+          }
+        }
+      }
+    },
+    "The zip was opened, but no dialer keys were found.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The zip was opened, but no dialer keys were found."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已打开 zip，但未找到拨号按键。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فُتح ملف zip، لكن لم يُعثر على أي أزرار للوحة الاتصال."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se abrió el zip, pero no se encontraron teclas del marcador."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فایل zip باز شد، اما هیچ دکمهٔ شماره‌گیری پیدا نشد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zipを開きましたが、キーパッドのキーが見つかりませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zip을 열었지만 키패드 키를 찾지 못했습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Архив zip открыт, но клавиши номеронабирателя в нём не найдены."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zip açıldı ancak tuş takımına ait tuş bulunamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã mở tệp zip nhưng không tìm thấy phím nào của bàn phím số."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已開啟 zip，但找不到撥號按鍵。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已開啟 zip，但找不到撥號按鍵。"
+          }
+        }
+      }
+    },
+    "Imported dialer theme.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported dialer theme."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入拨号键盘主题。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استُوردت سمة لوحة الاتصال."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema del marcador importado."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پوستهٔ شماره‌گیر وارد شد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーパッドテーマを読み込みました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키패드 테마를 가져왔습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тема номеронабирателя импортирована."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş takımı teması içe aktarıldı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã nhập chủ đề bàn phím số."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已匯入撥號鍵盤主題。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已匯入撥號鍵盤主題。"
+          }
+        }
+      }
+    },
+    "Failed to import dialer theme.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to import dialer theme."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入拨号键盘主题失败。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل استيراد سمة لوحة الاتصال."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo importar el tema del marcador."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وارد کردن پوستهٔ شماره‌گیر ناموفق بود."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーパッドテーマを読み込めませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키패드 테마를 가져오지 못했습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось импортировать тему номеронабирателя."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş takımı teması içe aktarılamadı."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể nhập chủ đề bàn phím số."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法匯入撥號鍵盤主題。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法匯入撥號鍵盤主題。"
+          }
+        }
+      }
+    },
+    "Mask Keys": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mask Keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将按键裁成圆形"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قص الأزرار دائريًا"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recortar teclas en círculo"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برش دایره‌ای دکمه‌ها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーを円形に切り抜く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키를 원형으로 자르기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обрезать клавиши по кругу"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuşları Daire Biçiminde Kırp"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cắt phím thành hình tròn"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將按鍵裁剪為圓形"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "將按鍵裁切為圓形"
+          }
+        }
+      }
+    },
+    "Get Current Keys": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Current Keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读取当前按键"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جلب الأزرار الحالية"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtener teclas actuales"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دریافت دکمه‌های فعلی"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のキーを取得"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 키 불러오기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузить текущие клавиши"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçerli Tuşları Al"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lấy các phím hiện tại"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取目前按鍵"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取目前按鍵"
+          }
+        }
+      }
+    },
+    "Open Phone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Phone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开“电话”"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح تطبيق الهاتف"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Teléfono"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باز کردن برنامهٔ تلفن"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「電話」を開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전화 앱 열기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть Телефон"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon'u Aç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở Điện thoại"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟「電話」"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟「電話」"
+          }
+        }
+      }
+    },
+    "Clear Keys": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空按键"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح الأزرار"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar teclas"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاک کردن دکمه‌ها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーを消去"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키 지우기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить клавиши"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuşları Temizle"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa ảnh phím"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空按鍵"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空按鍵"
+          }
+        }
+      }
+    },
+    "Menu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "菜单"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القائمة"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menú"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منو"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메뉴"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Меню"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menü"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單"
+          }
+        }
+      }
+    },
+    "Custom key size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom key size"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自定义按键大小"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حجم مخصص للأزرار"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño de tecla personalizado"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اندازهٔ سفارشی دکمه‌ها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーのカスタムサイズ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키 크기 사용자 설정"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свой размер клавиш"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Özel tuş boyutu"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kích thước phím tùy chỉnh"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂按鍵大小"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂按鍵大小"
+          }
+        }
+      }
+    },
+    "Width": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Width"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "宽度"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العرض"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幅"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "너비"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ширина"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genişlik"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiều rộng"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "闊度"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寬度"
+          }
+        }
+      }
+    },
+    "Height": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Height"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الارتفاع"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alto"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ارتفاع"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高さ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "높이"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Высота"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yükseklik"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiều cao"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高度"
+          }
+        }
+      }
+    },
+    "Set": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设定"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ضبط"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Establecer"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنظیم"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задать"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarla"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        }
+      }
+    },
+    "Enter width and height in points (50–2500).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter width and height in points (50–2500)."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请输入宽度和高度，单位为点（50–2500）。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل العرض والارتفاع بالنقاط (من 50 إلى 2500)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce el ancho y el alto en puntos (50–2500)."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض و ارتفاع را بر حسب پوینت وارد کنید (از ۵۰ تا ۲۵۰۰)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幅と高さをポイント単位で入力してください（50〜2500）。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "너비와 높이를 포인트 단위로 입력하십시오(50~2500)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите ширину и высоту в пунктах (50–2500)."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genişliği ve yüksekliği punto cinsinden girin (50–2500)."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập chiều rộng và chiều cao theo đơn vị điểm (50–2500)."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入闊度和高度，單位為點（50–2500）。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入寬度和高度，單位為點（50–2500）。"
+          }
+        }
+      }
+    },
+    "Open Phone?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Phone?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开“电话”？"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أتريد فتح تطبيق الهاتف؟"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Abrir Teléfono?"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برنامهٔ تلفن باز شود؟"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「電話」を開きますか？"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전화 앱을 열겠습니까?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть Телефон?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon açılsın mı?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở Điện thoại?"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟「電話」？"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟「電話」？"
+          }
+        }
+      }
+    },
+    "Not Now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Now"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以后"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليس الآن"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکنون نه"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今はしない"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 안 함"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не сейчас"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdi Değil"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Để sau"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "稍後"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "稍後"
+          }
+        }
+      }
+    },
+    "Key Size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key Size"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按键大小"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حجم الأزرار"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño de las teclas"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اندازهٔ دکمه‌ها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーのサイズ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키 크기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Размер клавиш"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş Boyutu"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kích thước phím"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按鍵大小"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按鍵大小"
+          }
+        }
+      }
+    },
+    "Import a TelephonyUI theme zip, preview the 12 keys, then apply. Only the dial pad keys can be themed — not the green call button.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import a TelephonyUI theme zip, preview the 12 keys, then apply. Only the dial pad keys can be themed — not the green call button."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入 TelephonyUI 主题 zip，预览 12 个按键，然后应用。仅拨号键盘上的按键可更换主题，绿色呼叫按钮不可更换。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استورد سمة TelephonyUI بصيغة zip، وعاين الأزرار الـ 12، ثم طبّقها. يمكن تخصيص أزرار لوحة الاتصال فقط، وليس زر الاتصال الأخضر."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importa un zip con un tema de TelephonyUI, previsualiza las 12 teclas y luego aplícalo. Solo se pueden personalizar las teclas del marcador, no el botón verde de llamada."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یک فایل zip پوستهٔ TelephonyUI وارد کنید، پیش‌نمایش ۱۲ دکمه را ببینید و سپس آن را اعمال کنید. فقط ظاهر دکمه‌های صفحهٔ شماره‌گیر قابل تغییر است، نه دکمهٔ سبز تماس."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TelephonyUIテーマのzipを読み込み、12個のキーをプレビューしてから適用します。テーマを適用できるのはキーパッドのキーのみで、緑色の発信ボタンは対象外です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TelephonyUI 테마 zip을 가져와 12개의 키를 미리 본 후 적용하십시오. 키패드의 키에만 테마를 적용할 수 있으며, 초록색 통화 버튼에는 적용할 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортируйте zip с темой TelephonyUI, просмотрите 12 клавиш и примените тему. Изменить можно только клавиши номеронабирателя, но не зелёную кнопку вызова."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TelephonyUI teması içeren bir zip dosyası içe aktarın, 12 tuşu önizleyin, sonra uygulayın. Yalnızca tuş takımının tuşlarına tema uygulanabilir; yeşil arama düğmesine uygulanamaz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập tệp zip chủ đề TelephonyUI, xem trước 12 phím rồi áp dụng. Chỉ có thể đổi chủ đề cho các phím của bàn phím số — không áp dụng cho nút gọi màu xanh lục."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入 TelephonyUI 主題 zip，預覽 12 個按鍵，然後套用。只有撥號鍵盤上的按鍵可更換主題，綠色通話按鈕無法更換。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯入 TelephonyUI 主題 zip，預覽 12 個按鍵，然後套用。僅撥號鍵盤上的按鍵可更換主題，綠色通話按鈕無法更換。"
+          }
+        }
+      }
+    },
+    "Apply Dialer Theme": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply Dialer Theme"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "应用拨号键盘主题"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تطبيق سمة لوحة الاتصال"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar tema del marcador"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اعمال پوستهٔ شماره‌گیر"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーパッドテーマを適用"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키패드 테마 적용"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применить тему номеронабирателя"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuş Takımı Temasını Uygula"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Áp dụng chủ đề bàn phím số"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "應用撥號鍵盤主題"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "應用撥號鍵盤主題"
+          }
+        }
+      }
+    },
+    "The write failed. The original file was left unchanged.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The write failed. The original file was left unchanged."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入失败，原始文件保持不变。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشلت الكتابة. وبقي الملف الأصلي دون تغيير."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falló la escritura. El archivo original no se modificó."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوشتن ناموفق بود. فایل اصلی بدون تغییر باقی ماند."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き込みに失敗しました。元のファイルは変更されていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "쓰기 작업에 실패했습니다. 원본 파일은 변경되지 않았습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запись не удалась. Исходный файл оставлен без изменений."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yazma başarısız oldu. Özgün dosya değiştirilmedi."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ghi thất bại. Tệp gốc được giữ nguyên."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入失敗，原始檔案保持不變。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入失敗，原始檔案保持不變。"
+          }
+        }
+      }
+    },
+    "Blocked on iOS 27.3 and later to protect LiveContainer's certificate and App Group data. Sign LiveContainer with an extra unused App Group, or install GestaltX standalone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocked on iOS 27.3 and later to protect LiveContainer's certificate and App Group data. Sign LiveContainer with an extra unused App Group, or install GestaltX standalone."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为保护 LiveContainer 的证书和 App Group 数据，GestaltX 在 iOS 27.3 及以后版本上会阻止此操作。请使用一个额外的闲置 App Group 为 LiveContainer 签名，或独立安装 GestaltX。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محظور في iOS 27.3 وما بعده لحماية شهادة LiveContainer وبيانات App Group. وقّع LiveContainer باستخدام App Group إضافي غير مستخدم، أو ثبّت GestaltX كتطبيق مستقل."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqueado en iOS 27.3 y versiones posteriores para proteger el certificado y los datos de App Group de LiveContainer. Firma LiveContainer con un App Group adicional sin usar o instala GestaltX de forma independiente."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "برای محافظت از گواهی و داده‌های App Group مربوط به LiveContainer، در iOS 27.3 و بالاتر مسدود شده است. LiveContainer را با یک App Group اضافی و استفاده‌نشده امضا کنید یا GestaltX را به‌صورت مستقل نصب کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiveContainerの証明書とApp Groupのデータを保護するため、iOS 27.3以降ではブロックされています。未使用のApp Groupを追加してLiveContainerに署名するか、GestaltXを単体でインストールしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiveContainer의 인증서와 App Group 데이터를 보호하기 위해 iOS 27.3 이상에서는 차단됩니다. 사용하지 않는 App Group을 추가하여 LiveContainer에 서명하거나 GestaltX를 단독으로 설치하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заблокировано в iOS 27.3 и новее для защиты сертификата LiveContainer и данных его App Group. Подпишите LiveContainer с дополнительной неиспользуемой App Group или установите GestaltX как отдельное приложение."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiveContainer'ın sertifikasını ve App Group verilerini korumak için iOS 27.3 ve sonraki sürümlerde engellendi. LiveContainer'ı kullanılmayan ek bir App Group ile imzalayın veya GestaltX'i bağımsız olarak yükleyin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bị chặn trên iOS 27.3 trở lên để bảo vệ chứng chỉ và dữ liệu App Group của LiveContainer. Hãy ký LiveContainer với thêm một App Group chưa sử dụng hoặc cài đặt GestaltX độc lập."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "為保護 LiveContainer 的證書和 App Group 資料，GestaltX 在 iOS 27.3 及以後版本上會阻擋此操作。請使用一個額外的閒置 App Group 為 LiveContainer 簽名，或獨立安裝 GestaltX。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "為保護 LiveContainer 的憑證和 App Group 資料，GestaltX 在 iOS 27.3 及以後版本上會阻擋此操作。請使用一個額外的閒置 App Group 為 LiveContainer 簽名，或獨立安裝 GestaltX。"
+          }
+        }
+      }
+    },
+    "MobileGestalt access was denied. Check the OS version, signing entitlements, and Session Log.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestalt access was denied. Check the OS version, signing entitlements, and Session Log."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestalt 访问被拒绝，请检查系统版本、签名 entitlement 和“操作日志”。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رُفض الوصول إلى MobileGestalt. تحقق من إصدار النظام واستحقاقات التوقيع و«سجل الجلسة»."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso a MobileGestalt denegado. Comprueba la versión del SO, los entitlements de la firma y el Registro de sesión."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دسترسی به MobileGestalt رد شد. نسخهٔ سیستم‌عامل، entitlementهای امضا و «گزارش نشست» را بررسی کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestaltへのアクセスが拒否されました。OSバージョン、署名のentitlement、セッションログを確認してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestalt 접근이 거부되었습니다. OS 버전, 서명 entitlement 및 세션 로그를 확인하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступ к MobileGestalt запрещён. Проверьте версию ОС, entitlements подписи и «Журнал сеанса»."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestalt erişimi reddedildi. İşletim sistemi sürümünü, imzalama entitlement'larını ve Oturum Günlüğü'nü kontrol edin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quyền truy cập MobileGestalt bị từ chối. Kiểm tra phiên bản hệ điều hành, entitlement của chữ ký và Nhật ký phiên."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestalt 訪問被拒絕，請檢查系統版本、簽名 entitlement 和「操作日誌」。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MobileGestalt 訪問被拒絕，請檢查系統版本、簽名 entitlement 和「操作日誌」。"
+          }
+        }
+      }
+    },
+    "The video wallpaper template is missing from this build.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The video wallpaper template is missing from this build."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此版本缺少视频壁纸模板。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قالب خلفية الفيديو مفقود من هذا الإصدار."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falta la plantilla de fondo de video en esta compilación."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الگوی تصویر زمینهٔ ویدیویی در این نسخه وجود ندارد."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このビルドにはビデオ壁紙のテンプレートが含まれていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 빌드에는 비디오 배경화면 템플릿이 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В этой сборке отсутствует шаблон видеообоев."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video duvar kağıdı şablonu bu derlemede eksik."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản dựng này thiếu mẫu hình nền video."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此版本缺少影片背景圖片範本。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此版本缺少影片背景圖片範本。"
+          }
+        }
+      }
+    },
+    "The video is too long to convert into a wallpaper.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The video is too long to convert into a wallpaper."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频太长，无法转换为壁纸。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفيديو طويل جدًا ولا يمكن تحويله إلى خلفية."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El video es demasiado largo para convertirlo en un fondo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیو برای تبدیل به تصویر زمینه خیلی طولانی است."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオが長すぎるため、壁紙に変換できません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오가 너무 길어 배경화면으로 변환할 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видео слишком длинное, чтобы преобразовать его в обои."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video, duvar kağıdına dönüştürülemeyecek kadar uzun."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video quá dài nên không thể chuyển thành hình nền."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片太長，無法轉換為背景圖片。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片太長，無法轉換為背景圖片。"
+          }
+        }
+      }
+    },
+    "Pick short videos to turn into a live wallpaper. Each video becomes one wallpaper in a new pack, added to the wallpaper gallery without replacing your existing wallpapers.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick short videos to turn into a live wallpaper. Each video becomes one wallpaper in a new pack, added to the wallpaper gallery without replacing your existing wallpapers."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择短视频制作动态壁纸。每个视频会成为新壁纸包中的一张壁纸，并添加到壁纸图库，不会替换现有壁纸。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر مقاطع فيديو قصيرة لتحويلها إلى خلفية متحركة. يصبح كل مقطع خلفية واحدة ضمن حزمة جديدة تُضاف إلى معرض الخلفيات دون استبدال خلفياتك الحالية."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige videos cortos para convertirlos en un fondo animado. Cada video se convierte en un fondo dentro de un paquete nuevo, que se añade a la galería de fondos sin reemplazar los existentes."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیوهای کوتاهی را برای تبدیل به تصویر زمینهٔ متحرک انتخاب کنید. هر ویدیو به یک تصویر زمینه در بسته‌ای جدید تبدیل می‌شود که بدون جایگزینی تصاویر زمینهٔ فعلی شما به گالری تصاویر زمینه اضافه می‌شود."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブ壁紙にする短いビデオを選択してください。各ビデオは新しいパック内の1枚の壁紙になり、既存の壁紙を置き換えずに壁紙ギャラリーに追加されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "라이브 배경화면으로 만들 짧은 비디오를 선택하십시오. 각 비디오는 새 팩의 배경화면 하나가 되며, 기존 배경화면을 대체하지 않고 배경화면 갤러리에 추가됩니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите короткие видео, чтобы превратить их в живые обои. Каждое видео станет отдельными обоями в новом наборе, который добавится в галерею обоев, не заменяя существующие."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canlı duvar kağıdına dönüştürmek için kısa videolar seçin. Her video, yeni bir pakette ayrı bir duvar kağıdı olur ve mevcut duvar kağıtlarınızın yerini almadan duvar kağıdı galerisine eklenir."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn các video ngắn để biến thành hình nền động. Mỗi video trở thành một hình nền trong gói mới, được thêm vào bộ sưu tập hình nền mà không thay thế hình nền hiện có."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇短片來製作動態背景圖片。每段影片會成為新套件中的一張背景圖片，並加入背景圖片圖庫，不會取代現有的背景圖片。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇短片來製作動態背景圖片。每部影片會成為新套件中的一張背景圖片，並加入背景圖片圖庫，不會取代現有的背景圖片。"
+          }
+        }
+      }
+    },
+    "%.1f s": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f s"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f 秒"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f ث"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f s"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f ثانیه"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f秒"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f초"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f с"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f sn"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f giây"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f 秒"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f 秒"
+          }
+        }
+      }
+    },
+    "Loop Back and Forth": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loop Back and Forth"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "往返循环播放"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تكرار ذهابًا وإيابًا"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bucle de ida y vuelta"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تکرار رفت‌وبرگشتی"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "往復ループ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앞뒤로 반복"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цикл вперёд и назад"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İleri Geri Döngü"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lặp xuôi ngược"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來回循環播放"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來回循環播放"
+          }
+        }
+      }
+    },
+    "Choose Videos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Videos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择视频"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختيار مقاطع فيديو"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir videos"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتخاب ویدیوها"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오 선택"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбрать видео"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video Seç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn video"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇影片"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇影片"
+          }
+        }
+      }
+    },
+    "Videos (%d/%d)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos (%d/%d)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频（%d/%d）"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مقاطع الفيديو (%d من %d)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos (%d/%d)"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیوها (%d از %d)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオ（%d/%d）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오(%d/%d)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видео (%d/%d)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videolar (%d/%d)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video (%d/%d)"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片（%d/%d）"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片（%d/%d）"
+          }
+        }
+      }
+    },
+    "Up to %d videos, %d seconds or less each. Swipe a video to remove it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to %d videos, %d seconds or less each. Swipe a video to remove it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多 %d 个视频，每个不超过 %d 秒。轻扫视频即可移除。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما يصل إلى %d من مقاطع الفيديو، مدة كل منها %d ثانية أو أقل. اسحب مقطع فيديو لإزالته."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasta %d videos, de %d segundos o menos cada uno. Desliza un video para eliminarlo."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حداکثر %d ویدیو، هرکدام %d ثانیه یا کمتر. برای حذف یک ویدیو، آن را به کنار بکشید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大%d本、各%d秒以内のビデオを追加できます。削除するにはビデオをスワイプしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오 최대 %d개, 각 %d초 이하. 제거하려면 비디오를 쓸어넘기십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не более %d видео, каждое не длиннее %d с. Чтобы удалить видео, смахните его."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En fazla %d video, her biri en fazla %d saniye. Kaldırmak için videoyu kaydırın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tối đa %d video, mỗi video không quá %d giây. Vuốt một video để xóa."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多 %d 段影片，每段不超過 %d 秒。掃動影片即可移除。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多 %d 部影片，每部不超過 %d 秒。滑動影片即可移除。"
+          }
+        }
+      }
+    },
+    "Ignore 12-Second Limit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore 12-Second Limit"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略 12 秒限制"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجاهل حد الـ 12 ثانية"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorar límite de 12 segundos"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نادیده گرفتن محدودیت ۱۲ ثانیه‌ای"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12秒の制限を無視"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12초 제한 무시"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Игнорировать лимит в 12 секунд"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12 Saniye Sınırını Yok Say"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bỏ qua giới hạn 12 giây"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略 12 秒限制"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略 12 秒限制"
+          }
+        }
+      }
+    },
+    "Allows videos up to %d seconds. Longer videos create much larger wallpapers and may fail to load in PosterBoard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allows videos up to %d seconds. Longer videos create much larger wallpapers and may fail to load in PosterBoard."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许使用最长 %d 秒的视频。较长的视频会生成大得多的壁纸，且可能无法在 PosterBoard 中加载。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يسمح بمقاطع فيديو تصل مدتها إلى %d ثانية. تُنتج المقاطع الأطول خلفيات أكبر حجمًا بكثير، وقد يفشل تحميلها في PosterBoard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite videos de hasta %d segundos. Los videos más largos crean fondos mucho más pesados y es posible que no se carguen en PosterBoard."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیوهای حداکثر %d ثانیه‌ای را مجاز می‌کند. ویدیوهای طولانی‌تر تصاویر زمینهٔ بسیار حجیم‌تری می‌سازند و ممکن است در PosterBoard بارگذاری نشوند."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最長%d秒のビデオを許可します。長いビデオでは壁紙のサイズが大幅に大きくなり、PosterBoardで読み込めない場合があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최대 %d초 길이의 비디오를 허용합니다. 비디오가 길수록 배경화면 용량이 훨씬 커지며 PosterBoard에서 로드하지 못할 수 있습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешает видео длительностью до %d с. Более длинные видео создают обои гораздо большего размера, которые могут не загрузиться в PosterBoard."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En fazla %d saniyelik videolara izin verir. Daha uzun videolar çok daha büyük duvar kağıtları oluşturur ve PosterBoard'da yüklenemeyebilir."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép video dài tối đa %d giây. Video dài hơn tạo ra hình nền có dung lượng lớn hơn nhiều và có thể không tải được trong PosterBoard."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許使用最長 %d 秒的影片。較長的影片會產生大得多的背景圖片，且可能無法在 PosterBoard 中載入。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許使用最長 %d 秒的影片。較長的影片會產生大得多的背景圖片，且可能無法在 PosterBoard 中載入。"
+          }
+        }
+      }
+    },
+    "Create & Apply": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create & Apply"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建并应用"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء وتطبيق"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear y aplicar"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساخت و اعمال"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作成して適用"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "생성 및 적용"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создать и применить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oluştur ve Uygula"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tạo và áp dụng"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建立並應用"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建立並應用"
+          }
+        }
+      }
+    },
+    "Save to Wallpaper List": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save to Wallpaper List"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存到壁纸列表"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ في قائمة الخلفيات"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar en la lista de fondos"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذخیره در فهرست تصاویر زمینه"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "壁紙リストに保存"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "배경화면 목록에 저장"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить в список обоев"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duvar Kağıdı Listesine Kaydet"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu vào danh sách hình nền"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存至背景圖片列表"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存至背景圖片列表"
+          }
+        }
+      }
+    },
+    "Videos are converted into frame-by-frame wallpapers (up to 30 fps). If a wallpaper does not appear, use Clear Collections in Wallpaper Settings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos are converted into frame-by-frame wallpapers (up to 30 fps). If a wallpaper does not appear, use Clear Collections in Wallpaper Settings."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "视频会转换为逐帧壁纸（最高 30 fps）。如果壁纸未出现，请使用“壁纸设置”中的“清除合集”。"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُحوَّل مقاطع الفيديو إلى خلفيات تُعرض إطارًا بإطار (حتى 30 fps). إذا لم تظهر إحدى الخلفيات، فاستخدم «مسح المجموعات» في «إعدادات الخلفية»."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los videos se convierten en fondos fotograma a fotograma (hasta 30 fps). Si un fondo no aparece, usa Borrar colecciones en Ajustes de fondo de pantalla."
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ویدیوها به تصاویر زمینهٔ فریم‌به‌فریم (حداکثر ۳۰ fps) تبدیل می‌شوند. اگر تصویر زمینه‌ای نمایش داده نشد، از «پاک کردن مجموعه‌ها» در «تنظیمات تصویر زمینه» استفاده کنید."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオはフレーム単位の壁紙に変換されます（最大30 fps）。壁紙が表示されない場合は、「壁紙設定」の「コレクションを消去」を使用してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오는 프레임 단위 배경화면으로 변환됩니다(최대 30 fps). 배경화면이 표시되지 않으면 배경화면 설정의 '컬렉션 지우기'를 사용하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видео преобразуются в покадровые обои (до 30 fps). Если обои не появились, нажмите «Очистить коллекции» в разделе «Настройки обоев»."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videolar kare kare oynatılan duvar kağıtlarına dönüştürülür (en fazla 30 fps). Bir duvar kağıdı görünmezse Duvar Kağıdı Ayarları'nda Koleksiyonları Temizle'yi kullanın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video được chuyển thành hình nền theo từng khung hình (tối đa 30 fps). Nếu hình nền không xuất hiện, hãy dùng Đặt lại bộ sưu tập trong Cài đặt hình nền."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片會轉換為逐格背景圖片（最高 30 fps）。如果背景圖片未出現，請使用「背景圖片設定」中的「清除合輯」。"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片會轉換為逐格背景圖片（最高 30 fps）。如果背景圖片未出現，請使用「背景圖片設定」中的「清除合輯」。"
+          }
+        }
+      }
+    },
+    "Failed to Import Video": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Import Video"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入视频失败"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل استيراد الفيديو"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo importar el video"
+          }
+        },
+        "fa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وارد کردن ویدیو ناموفق بود"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオをインポートできませんでした"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "비디오를 가져오지 못함"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось импортировать видео"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video İçe Aktarılamadı"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể nhập video"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法匯入影片"
+          }
+        },
+        "zh-Hant-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法匯入影片"
           }
         }
       }

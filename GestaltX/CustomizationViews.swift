@@ -75,7 +75,7 @@ final class CustomizationModel: ObservableObject {
         if PosterCollections.reset(language: language) {
             message = L("Collections cleared. PosterBoard will refresh automatically. Apply your wallpaper again.")
         } else {
-            message = String(format: L("The language API could not be called.\nSystem language code: %@. In Settings, go to General → Language & Region, switch to another language, then switch back and wait a few minutes."), language)
+            message = L("The language API could not be called.") + "\n" + String(format: L("System language code: %@. In Settings, go to General → Language & Region, switch to another language, then switch back and wait a few minutes."), language)
         }
     }
 
