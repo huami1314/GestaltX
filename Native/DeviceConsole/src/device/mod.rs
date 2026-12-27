@@ -379,6 +379,15 @@ async fn try_lockdown(
     None
 }
 
+/// Every address is tried, so keep each failure: the last one alone hides why
+/// the real gateway was refused.
+fn note_error(errors: &mut String, error: String) {
+    if !errors.is_empty() {
+        errors.push_str("; ");
+    }
+    errors.push_str(&error);
+}
+
 async fn try_rsd(
     target_ips: &[String],
     mut rpf: RpPairingFile,
@@ -409,7 +418,7 @@ async fn try_rsd(
                 return Some(AppDeviceTunnel::Rsd { adapter, handshake });
             }
             Ok(Err(failure)) => {
-                *last_err = format!("{ip_str}:{RSD_PORT}: {:?} ({:?})", failure.error, failure.kind);
+                note_error(last_err, format!("{ip_str}:{RSD_PORT}: {:?} ({:?})", failure.error, failure.kind));
                 if failure.kind != idevice_ffi::tunnel_provider::TunnelFailureKind::TunnelFailureRsdUnreachable {
                     logger.log(format!("console: fallback raw RPPairing on {ip_str}:{RSD_PORT}..."));
                     match tokio::time::timeout(
@@ -429,13 +438,13 @@ async fn try_rsd(
                             } else {
                                 ""
                             };
-                            *last_err = format!("{ip_str}:{RSD_PORT}: {:?}{hint}", raw.kind);
+                            note_error(last_err, format!("{ip_str}:{RSD_PORT}: {:?}{hint}", raw.kind));
                         }
-                        Err(_) => *last_err = format!("{ip_str}:{RSD_PORT}: raw RPPairing timed out"),
+                        Err(_) => note_error(last_err, format!("{ip_str}:{RSD_PORT}: raw RPPairing timed out")),
                     }
                 }
             }
-            Err(_) => *last_err = format!("{ip_str}:{RSD_PORT}: RemoteXPC timed out"),
+            Err(_) => note_error(last_err, format!("{ip_str}:{RSD_PORT}: RemoteXPC timed out")),
         }
     }
     None

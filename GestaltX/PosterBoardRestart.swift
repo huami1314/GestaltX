@@ -9,11 +9,14 @@ enum PosterBoardRestart {
     static func run() async -> Bool {
         let store = DevicePairingStore(directory: DeviceConsolePaths.pairing, device: DeviceConsolePaths.deviceIdentifier)
         guard DeviceConsole.shared.isAvailable,
-              let pairing = await store.remotePairingPath(),
-              let host = await LoopbackRoute.firstReachable(in: LoopbackRoute.candidateHosts(userConfigured: [])) else {
+              let pairing = await store.remotePairingPath() else {
             return false
         }
-        DeviceConsole.shared.setTargetHosts([host])
+        let hosts = LoopbackRoute.candidateHosts(userConfigured: [])
+        guard await LoopbackRoute.firstReachable(in: hosts) != nil else { return false }
+        // A proxy or router can accept the port on an address that is not this
+        // device, so let the handshake decide between the candidates.
+        DeviceConsole.shared.setTargetHosts(hosts)
         do {
             try await DeviceConsole.shared.terminate(executable: "PosterBoard.app/PosterBoard", pairingPath: pairing)
             return true
