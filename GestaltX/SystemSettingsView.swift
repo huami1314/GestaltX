@@ -70,7 +70,7 @@ final class SystemSettingsModel: ObservableObject {
             message = L("Lock screen text updated.")
         } catch {
             message = error.localizedDescription
-            if let updated = try? await store.load() { snapshot = updated }
+            if let updated = try? await store.load() { accept(updated, clearing: []) }
         }
     }
     func applyChanges() async { await apply(staged) }
@@ -97,8 +97,15 @@ struct SystemSettingsView: View {
                             TextField(L("Your lock screen text"), text: Binding(get: { model.lockScreenText }, set: model.stageText))
                                 .accessibilityIdentifier("system-lock-screen-text")
                             Text(L(setting.detail)).font(.caption).foregroundStyle(.secondary)
-                            Text(L("Current Value") + ": " + value.display)
-                                .lineLimit(3).font(.caption).foregroundStyle(.secondary)
+                            HStack(alignment: .firstTextBaseline) {
+                                Text(L("Current Value") + ": " + value.display)
+                                    .lineLimit(3).font(.caption).foregroundStyle(.secondary)
+                                Spacer(minLength: 8)
+                                Button(L("Revert")) { Task { await model.restore(setting) } }
+                                    .font(.caption).buttonStyle(.borderless)
+                                    .disabled(!model.canRestore(setting))
+                                    .accessibilityIdentifier("system-lock-screen-text-revert")
+                            }
                         } else {
                             LabeledContent(L(setting.title), value: L(model.snapshot == nil ? "Not Loaded" : "Unavailable"))
                             if let error = model.snapshot?.errors[setting.file] {
